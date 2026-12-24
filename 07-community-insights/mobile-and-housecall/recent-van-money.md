@@ -56,7 +56,7 @@ He adds about 20% for surprises. His example spreads $5,000 over 100 dogs, so $5
 
 **Gas in one month.** A Charlotte owner with four groomers paid $150 more over a month ([Aug 2021](https://www.spectrumlocalnews.com/nc/charlotte/news/2021/08/30/impact-of-rising-gas-prices/)).
 
-**Fuel for four vans.** A Fresno couple spend about $4,000 a month, with gas at $5.99 a gallon and diesel at $8.21. That is about $1,000 a van (our division). They stopped serving the far edges of the county and took over a shop as well ([Sep 2026](https://www.thecooldown.com/?p=792856), a news site repeating a local TV report).
+**Fuel for four vans.** A Fresno couple spend about $4,000 a month, at a time when local gas averaged $5.99 a gallon and diesel reached $8.21. That is about $1,000 a van (our division). The article does not say which fuel the vans use, or whether generators are included. They stopped serving the far edges of the county and took over a shop as well ([Sep 2026](https://www.thecooldown.com/?p=792856), a news site repeating a local TV report).
 
 **One repair bill that kept growing.** A south Florida owner was quoted about $6,000 for engine and air-conditioning work and says she paid nearly $11,000 ([Sep 2023](https://wsvn.com/news/help-me-howard/owner-of-dog-mobile-grooming-struggles-to-retrieve-van-from-mechanic-despite-full-payment/)).
 

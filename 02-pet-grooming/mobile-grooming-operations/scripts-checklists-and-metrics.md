@@ -126,8 +126,8 @@ Daily and weekly items adapted from a mobile-groomer newsletter checklist ([The 
 
 ### If the carbon monoxide alarm sounds (post on the door)
 
-1. Dog and people out, now, into open air. Leave the door open. Leave the tools.
-2. Call 911. Say "carbon monoxide". Tell them about any headache, dizziness or sickness. The dog goes to a vet, at once if it is groggy or sick; someone who feels well drives.
+1. People out first, now, into open air. Bring the dog only if it costs no time. Leave the door open. Leave the tools. **Do not go back in.**
+2. Call 911 from outside. Say "carbon monoxide", and say if a dog is still inside. Tell them about any headache, dizziness or sickness. The dog goes to a vet, at once if it is groggy or sick; someone who feels well drives.
 3. Stop the generator only from outside.
 4. Phone the owner and the clients. The day is over; no restart until a technician has inspected and repaired the unit.
 

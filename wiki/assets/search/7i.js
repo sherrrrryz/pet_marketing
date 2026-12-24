@@ -1,1 +1,1 @@
-__wikiShard("7i",{"7if":[3040,1],"7in":[1077,1],"7independent":[1002,1],"7initial":[4113,1,4124,1],"7instagram":[269,1],"7investment":[4114,2],"7is":[1199,1]});
+__wikiShard("7i",{"7if":[3040,1],"7in":[1077,1],"7independent":[1002,1],"7initial":[4122,1,4133,1],"7instagram":[269,1],"7investment":[4123,2],"7is":[1199,1]});

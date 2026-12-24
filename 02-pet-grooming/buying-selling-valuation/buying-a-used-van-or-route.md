@@ -55,7 +55,7 @@ Get it in writing that the deposit comes back in full if the loan, the insurance
 
 ## Inspection checklist
 
-**Before you start the generator,** put a working carbon monoxide alarm of your own inside the van and check the exhaust for leaks. If the alarm sounds, everyone gets out, pets first. Never leave a dog alone in the van.
+**Before you start the generator,** put a working carbon monoxide alarm of your own inside the van and check the exhaust for leaks. If the alarm sounds: people out first. Bring the pet only if it costs no time. Call 911 from outside. Do not go back in. Never leave a dog alone in the van.
 
 Run the van for a full working day's load before paying. Test without a dog first. Bring only your own healthy dog, and only after the alarm, exhaust, electrics and climate checks pass.
 

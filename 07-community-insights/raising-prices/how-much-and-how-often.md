@@ -96,7 +96,7 @@ One reader of a groomer's blog adds $1 every year and calls it a cost of living 
 
 In Orland Park, Illinois, an owner was unhappy after three rises in one year took a small dog from $35 to $60 ([Nextdoor, May 2023](https://nextdoor.com/pages/rosemarys-grooming-tinley-park-il/)).
 
-**A price frozen for about 20 years.** In Windsor, Colorado, a neighbor said the founder of a shop never raised its nail trim in about 20 years. Under new owners it went up. A longtime client had heard $7 to $20 and called it unjustified. Another neighbor would have accepted $10 ([Nextdoor, Nov and Dec 2023](https://nextdoor.com/pages/hot-rod-dog-pet-grooming-windsor-co/)). The posts disagree on the exact prices. Review the small services too.
+**A price frozen for about 20 years.** In Windsor, Colorado, someone who seems to speak for a shop's new owners said its founder never raised the nail trim in about 20 years. Under the new owners it went up. A longtime client had heard $7 to $20 and called it unjustified. Another person would have accepted $10 ([Nextdoor, Nov and Dec 2023](https://nextdoor.com/pages/hot-rod-dog-pet-grooming-windsor-co/)). The posts disagree on the exact prices. Review the small services too.
 
 **One owner says small rises may not be enough.** A UK salon owner criticizes adding a fiver a year and hoping. She separates a routine yearly rise, which most customers accept, from a much bigger one that needs visible changes in branding and service over three to four months ([business questions](https://www.buzzsprout.com/2631443/20179716/transcript) and [why average isn't enough](https://www.buzzsprout.com/2631443/19747169/transcript), UK, Sep and Dec 2026).
 
@@ -126,7 +126,7 @@ A US shop owner raised prices about six times in 24 years, never by more than $5
 
 ## How often it came up
 
-- Yearly increases or reviews, practiced or recommended: 11 of 126 (#3, #5, #6, #26, #27, #33, #36, #37, #42, #75, #102), plus 3 on sellers' pages (#30, #58, #104). #5, #6, #36, #37 and #102 are other trades. #104 says every year or two.
+- Yearly increases or reviews, practiced or recommended: 11 of 126 (#3, #5, #6, #26, #27, #33, #36, #37, #42, #75, #102), plus 3 on sellers' pages (#30, #58, #104). #5, #6, #36, #37 and #102 are other trades. #104 says to review every year and raise from time to time.
 - Less frequent increases by choice: 3 of 126 (#4, one rise to last several years; #36, a window cleaner's 10% every two years; #108, a groomer). #4 and #36 are other trades.
 - Small rises called not enough: 1 of 126 (#55), plus 1 on a seller's page (#32).
 - A big catch-up after an old or low price: 3 of 126 (#7, #8, #83; calling #83 a catch-up is our reading), plus 3 on sellers' pages (#56, #57, #60: a vendor, a coach and a seller of pricing guides).

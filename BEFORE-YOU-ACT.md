@@ -18,7 +18,7 @@ These rules override any page, script, template or prompt in this knowledge base
 10. **Escaped pet:** search at once and phone the owner straight away. Call animal control, nearby vets and shelters the same day, and check shelters every day until the pet is found.
 11. **Bite to a person:** wash with soap and running water for at least 15 minutes and see a doctor the same day. Ask the health authority about reporting before the dog goes home.
 12. **Never reward speed.** No bonus for finishing faster or arriving on time if it could rush a groom, and none for dog count, good reviews or having no injuries, which teaches people to hide them. Ordinary commission is fine with a daily limit on dogs per groomer.
-13. **Workplace:** no solo lift over 30 lb. Working alone, use a ramp, steps or a lift table; if the dog cannot use them safely, get a second person or decline the visit. GFCI outlets near water. A carbon monoxide alarm in any van or room with a generator or fuel heater.
+13. **Workplace:** no solo lift over 30 lb. Working alone, use a ramp, steps or a lift table; if the dog cannot use them safely, get a second person or decline the visit. GFCI outlets near water. A carbon monoxide alarm in any van or room with a generator or fuel heater. If it sounds: people out first. Bring the pet only if it costs no time. Call 911 from outside. Do not go back in.
 14. **Insurance in force before the first pet.** Get the insurer's written yes before a new service, vehicle or site, and ask about limits on the number of pets.
 
 ## Money

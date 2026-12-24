@@ -1,1 +1,1 @@
-__wikiShard("nk",{"nkaverage":[344,1]});
+__wikiShard("nk",{"nkaverage":[344,1],"nky":[3991,1]});

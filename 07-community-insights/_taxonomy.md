@@ -22,7 +22,7 @@ First-hand voices of groomers, shop owners and pet owners from public forums, re
 
 | # | Type slug | Covers | Status |
 |---|---|---|---|
-| 1 | [raising-prices](raising-prices/_overview.md) | How groomers raised prices, what clients did next | deepened (101 sources) |
+| 1 | [raising-prices](raising-prices/_overview.md) | How groomers raised prices, what clients did next | deepened (126 sources) |
 | 2 | [price-setting-and-quoting](price-setting-and-quoting/_overview.md) | What to charge, phone quotes, extra fees, undercharging | deepened (109 sources) |
 | 3 | [owners-on-price-and-sticker-shock](owners-on-price-and-sticker-shock/_overview.md) | Pet owners on what grooming costs | deepened (110 sources) |
 | 4 | [tipping](tipping/_overview.md) | Who tips, tipping owners, tip prompts | deepened (111 sources) |

@@ -43,7 +43,7 @@ Our advice:
 
 **New clients first, tested by a dog-walking owner.** She put higher rates on her website and left current clients alone. She says new clients booked at the new rate ([pricing roundtable](https://maroon-capybera-65ra.squarespace.com/episodes/244), about 2021). Sitters on a booking app do this by hand for repeat clients ([Rover community](https://www.rover.com/community/question/17197/did-raising-your-rates-hurt-your-bookings), search summary only).
 
-**Holding old prices for good earns very little.** A coach for hair stylists worked it out: 10% more for new clients only adds about 1% to a year's income in her example ([loyalty pricing](https://thrivingstylist.com/podcast/episode-350-does-the-loyalty-pricing-model-work-or-fail/), about 2026). That is her arithmetic with made-up inputs. She teaches the other method, so weigh it that way.
+**Holding old prices for good earns very little.** A coach for hair stylists worked it out: 10% more for new clients only adds about half a percent to a year's income in her example, $720 on $153,600 ([loyalty pricing](https://thrivingstylist.com/podcast/episode-350-does-the-loyalty-pricing-model-work-or-fail/), about 2026). That is her arithmetic with made-up inputs. She teaches the other method, so weigh it that way.
 
 **A window cleaner regrets it.** The owner window cleaner raised prices only for new customers, kept the old ones where they were, and calls that a mistake that needs undoing: [pricing increase advice](https://community.windowcleaner.com/t/pricing-increase-advice/32554) (Window Cleaning Resource, Mar 2015). Another skips the rise for clients who book three years in a row: [price increase](https://community.windowcleaner.com/t/price-increase/53848) (same forum, Mar 2022).
 

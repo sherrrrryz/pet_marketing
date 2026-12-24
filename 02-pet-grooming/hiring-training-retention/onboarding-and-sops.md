@@ -113,7 +113,7 @@ Have an employment lawyer or HR service review it once for your state or provinc
 
 ## Mobile and multi-location notes
 
-- **Mobile, before the first solo day:** teach the heat stop. Stop at 85°F in the van, at 80°F for at-risk dogs, or when the A/C fails, and take the dog indoors ([stop rule](../mobile-grooming-operations/weather-winter-and-heat.md#stop-rule)). Never leave a dog alone in the van. If the carbon monoxide alarm sounds, get out with the dog. Your auto insurer must have approved her as a driver.
+- **Mobile, before the first solo day:** teach the heat stop. Stop at 85°F in the van, at 80°F for at-risk dogs, or when the A/C fails, and take the dog indoors ([stop rule](../mobile-grooming-operations/weather-winter-and-heat.md#stop-rule)). Never leave a dog alone in the van. If the carbon monoxide alarm sounds: people out first. Bring the pet only if it costs no time. Call 911 from outside. Do not go back in. Your auto insurer must have approved her as a driver.
 - **Mobile, also:** add a ride-along week, van systems sign-off (generator or inverter, water fill and grey-water dump, heater, securing tools), route software, parking and client-driveway rules, a breakdown procedure and a solo-worker check-in text at each stop. See [mobile grooming operations](../mobile-grooming-operations/power-and-water-systems.md).
 - **Multi-location:** one training salon and one named trainer; the same sign-off sheet everywhere; new hires spend week one at the training salon, not at the short-staffed one. See [scaling](../scaling-multi-location/manager-and-systems.md).
 

@@ -17,7 +17,7 @@ How US and North American grooming businesses can make more money. Easiest way t
 | Learn a marketing discipline | [Marketing map](01-marketing/_taxonomy.md) |
 | Use AI in the business | [AI map](04-ai/_taxonomy.md) |
 | Choose or build an agent skill | [Skill comparison](06-skills/_comparison-matrix.md), [gaps and build specs](06-skills/_gaps-and-opportunities.md) |
-| Hear groomers and owners themselves | [Community map](07-community-insights/_taxonomy.md) (anecdotes, not statistics) |
+| Hear groomers and owners themselves | [Community map](07-community-insights/_taxonomy.md): 50 topics, 5,603 listed sources (anecdotes, not statistics); [what to do first](07-community-insights/_top-actions-from-the-forums.md) |
 
 ## How far to trust this
 
@@ -31,7 +31,9 @@ Last safety audit, December 24, 2026. Agents who had edited nothing read random 
 | AI | 6 of 25 | 14 of 25 |
 | Lead conversion | 7 of 20 (11 on a stricter reading) | 15 of 20 |
 
-Problems found were fixed. Agents then read every copyable text a script could list in all five folders, 22,911 in all, and fixed about 1,160 more serious problems. Nothing has been measured since, so the remaining rate is unknown. Skills was checked on a different scale (2 of 15 in its last sample). Community and industry data had no such audit.
+Problems found were fixed. Agents then read every copyable text a script could list in all five folders, 22,911 in all, and fixed about 1,160 more serious problems. Nothing has been measured since, so the remaining rate is unknown. Skills was checked on a different scale (2 of 15 in its last sample). Community and industry data had no such audit. In Community, every topic had at least one independent fact-check, but 784 of its 5,603 sources were seen only as search summaries. Reddit blocked our tools, so its posts come mostly from press articles and search summaries.
+
+Late safety corrections made on December 24, 2026 across about 50 files (portable heaters, dryers, mat scissoring, incident footage and others) were not independently re-checked.
 
 - **Good to use for learning and planning:** topic maps, market data and worked sums, with their labels.
 - **Use with clients:** only the [master scripts](MASTER-SCRIPTS.md), and only after a vet, a lawyer and your insurer have reviewed them.
@@ -56,7 +58,7 @@ Folders use slightly different example shops, so their figures differ. All are w
 ## Before relying on it
 
 - Dollar gains are worked estimates unless a file cites a measured result. No independent, measured grooming result was found for any AI tool.
-- Some claims were seen only in search results; files mark many of these, and review is still running. Each domain's `_progress.md` lists what is weak.
+- Some claims were seen only in search results; files mark many of these. Work stopped on December 24, 2026. Each domain's `_progress.md` lists what is weak.
 - Legal, tax and consent guidance needs a professional's check for your state or province.
 
-Maintenance: [conventions](CONVENTIONS.md), [supervisor log](SUPERVISOR.md), wiki builder in `wiki-tools/`.
+Maintenance: [conventions](CONVENTIONS.md), wiki builder in `wiki-tools/`.

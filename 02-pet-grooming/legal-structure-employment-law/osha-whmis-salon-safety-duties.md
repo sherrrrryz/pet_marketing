@@ -20,7 +20,7 @@ Handling technique is in [safety and animal handling](../safety-animal-handling/
 
 | Duty | Applies when | Do this |
 |---|---|---|
-| General duty to keep a safe workplace | Any employee | Fix known hazards: bites, wet floors, lifting, cords near tubs. **Carbon monoxide:** fit and test an alarm in any van or room with a generator or fuel heater. If it sounds, everyone and every pet gets out ([van rules](../mobile-grooming-operations/power-and-water-systems.md)) |
+| General duty to keep a safe workplace | Any employee | Fix known hazards: bites, wet floors, lifting, cords near tubs. **Carbon monoxide:** fit and test an alarm in any van or room with a generator or fuel heater. If it sounds: people out first, the pet only if it costs no time, call 911 from outside, do not go back in ([van rules](../mobile-grooming-operations/power-and-water-systems.md)) |
 | Hazard communication | Hazardous chemicals in use | Written plan, labels, data sheets, training |
 | Noise | 85 dBA average over 8 hours | Hearing conservation program |
 | Report severe injury | **Every employer, any size** | 8 or 24 hours, below |

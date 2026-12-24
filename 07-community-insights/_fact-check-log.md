@@ -9622,3 +9622,135 @@ Every numbered list was checked by script for length and repeats.
 - Which Michigan dog costs $80.
 - The year of row 109, and whether the story in 105 is a real case.
 - Rows 1 to 100, which were not reopened.
+
+## Systematic pass EB, 2026-12-24
+
+Scope: `mobile-and-housecall` rows 102 to 126, added when the type grew from 101 to 126. **All 24 new FULL rows were opened again. Row 126 (EXCERPT) was searched again, twice.** No forum or news page refused us. Rows 1 to 101 were not reopened; their recorded themes were used for the counts. Web pages were read through a summarizing tool. The federal heater leaflet and two Cummins Onan manuals were read as text.
+
+| Type | Edits | Claims removed or replaced | Could not verify |
+|---|---|---|---|
+| mobile-and-housecall | 54, in 10 of 11 files | 14 | 7 |
+| top-actions page | 3 | 0 | 0 |
+| myths page | 3 | 1 | 0 |
+
+No row dropped and no access label changed (93 FULL, 33 EXCERPT).
+
+### The claims checked hardest
+
+- **Mobile company, July 2022 (102): holds. No count of lost clients is given,** and the pages now say so. The poster writes "I have a mobile pet grooming company". Nothing on the page shows a seller or franchisor. The metro area is not named. The rise came after about half the local mobile groomers closed, in a little over a year. That is the poster's own claim, and so is the groomer shortage. Both make the result harder to copy.
+- **Fresno couple (103): holds.** Four vans, about $4,000 a month, September 20, 2026, repeating a local TV report. The $1,000 a van is our division. The gas and diesel prices are area prices. The article does not say which fuel the vans use or whether generators are included.
+- **"Two groomers went back to salons": softened.** One reader (112) says only that she now prefers a salon; she does not describe going back. The columnist (113) looked for salon work after two weeks. Her second try was "midway" in her career, with no date.
+- **Two uninsured trailers: hold.** Arizona (105): hit by a pickup, damage put at over $10,000. Wyoming (106): not added when the owner changed insurers. The report gives no source for the heater as the cause. She planned to rebuild in a horse trailer; we had said she had started again.
+- **Used vans:** the fleet buyer (126) is still a search summary. It adds that three of 11 vans went to the shop on day one. Two summaries give six and nine months for the late closing, so the text says "months late".
+- **Lithium van (125): a seller's page.** The "tens of thousands of dollars" is the page's wording about older equipment, not a quote from the co-owner. No independent account exists in the sample.
+
+### Other claims removed or replaced
+
+- 104: the van sat almost two years in all, not two years after payment. The mechanic's side and the van's return are added.
+- 107: insurance "covers part" of the loss, by the owners' account.
+- 108: written as advice. We had told it as the writer's own habits.
+- 110: she does not say which habits she changed.
+- 111: 12-hour days, seven days a week were at the busiest point.
+- 115: the salon was in Old Town Alexandria, not an "old-town salon".
+- 118: the photos may be the reviewer's own, so that reason is gone. The third reviewer cancelled; "angry" is gone.
+- 119: the cat service starts at $80.
+- 123: he counts 27 vans and the title says 24. The fall from 23 to 15 is groomers, in 2022. The school has its own trainer; he does not say he trains people himself. The fleet team of three includes one mechanic.
+- 109, 114, 116, 117, 120, 121, 122 and 124 hold.
+
+### Safety
+
+- **"Do this first" still opens with the alarm.** It now has a named source. The Cummins Onan HDKAG manual (September 2024) says to test every carbon monoxide detector, and look for exhaust leaks, before every start and after every eight hours of running.
+- **Heaters:** the text allowed an unattended heater if the maker and insurer agreed. The US product safety agency says never leave a portable one unattended, and never use an extension cord. The rule is now a plain "never". The New Jersey overnight habit is marked "do not copy".
+- **Recalls:** both hold. The portable P5000iDF can push fuel out under pressure, so "fuel-leak" is now "fuel can escape and catch fire".
+- **Heat:** 85°F and 80°F are marked as our own numbers. The parked-car figure is from a search summary, because the vet association's page came back blank.
+- **Added:** someone outside should know how to open the van's lock. If you are in danger, get out, call 911 and say there is a dog inside.
+- Bites asked before a visit, addresses kept private, and no pet left alone or under a dryer are all in place.
+
+### Law lines, read December 24, 2026
+
+New York City parking (nights on residential streets, three-hour limit) and New York State wastewater are added from official pages. Toronto holds: February 1, 2027, and vans are not mentioned. The federal travel-time page holds. Everything else says to ask the city in writing.
+
+### Counts (of 126)
+
+Every numbered list was counted by script for length and repeats.
+
+| Count | Result |
+|---|---|
+| Parking | Was 5, now **6** (adds 112) |
+| Pets per day or time per pet | Was 14, now **15** (adds 123) |
+| Start-up stories | 23 holds, 22 accounts: one groomer speaks in 75 and 76 |
+| Power | 18 holds: 12 FULL, 6 EXCERPT, two fundraisers, five sellers |
+| Route or booking | 12 holds: 11 FULL, 1 EXCERPT |
+| Every other list | Holds |
+
+**How the sample leans:** 21 of the 93 opened sources are from one trade magazine. Row 116 is added to the list of people selling something. Counts are never rates.
+
+### Shared pages
+
+- `_top-actions-from-the-forums.md` line 133: 9 of 101 is now **12 of 126** (11 FULL, 1 EXCERPT). Line 136: 17 of 101 is now **18 of 126** (12 and 6; five sellers). Line 139: now three accounts.
+- `_myths-vs-reality.md` line 139: Fresno fuel added, and line 141 counts three voices on fuel. "Adjust" still fits. Line 156: "nobody gave dogs a day" was wrong; one cat groomer gives six to nine cats. "Test it yourself" still fits.
+- `_taxonomy.md` line 38 (126) holds.
+- **Strong enough for the top-actions page:** "Never leave a portable heater running in an empty van." One trailer burned, uninsured, and the federal rule is plain. It would fit line 137. Not added.
+- **For the insurance type:** the Wyoming trailer (106) is a second rig with no cover. Its list of five mobile losses does not include it.
+
+### Folder 02, read only
+
+- `../02-pet-grooming/mobile-grooming-operations/weather-winter-and-heat.md` lines 23 and 27, and `scripts-checklists-and-metrics.md` line 109: **conflict holds.** They tell the reader to run a portable heater overnight in an empty van, and line 23 allows a heavy cord. Safe wording: "Never leave a portable heater on in an empty van, and never run one from an extension cord. On freezing nights use a built-in system its maker says can run alone, park somewhere heated, or drain the tanks."
+- `weather-winter-and-heat.md` line 81: **small conflict.** It advises 6:30 or 7:00 starts in hot states; our power file says no 7 a.m. generator starts. Safe wording: "Start early only where the city's noise hours and the client's neighbors allow it."
+- `power-and-water-systems.md` line 66: **a gap.** It has the alarm test but no recall check. Safe addition: "Check your generator's model and serial number for a recall."
+
+### Not verified
+
+- How many clients the 2022 company lost, and its city.
+- Who decided that a heater caused the Wyoming fire.
+- Whether the reader in 112 went back to a salon.
+- Row 126 beyond search summaries.
+- The dates of 119, 120 and 124.
+- When the shop in 125 changed vans, and what it paid.
+- The vet association's page on pets in cars.
+- Rows 1 to 101.
+
+## Systematic pass EC, 2026-12-24
+
+Scope: `raising-prices` rows 102 to 126, added when the type grew from 101 to 126. **All 22 FULL rows were opened again (every page in 102, 104, 110 and 115), and the three EXCERPT rows (107, 108, 109) were searched again.** Rows 1 to 101 were not reopened; their recorded themes were used for the counts. Pages were read through a summarizing tool. No site refused.
+
+| Type | Lines changed | Claims removed or replaced | Could not verify |
+|---|---|---|---|
+| raising-prices | about 50 edits, in 5 of 8 files | 9 | 6 |
+| top-actions and myths pages | 8 edits, on 6 lines | 0 | 0 |
+
+No row dropped and no access label changed (106 FULL, 20 EXCERPT).
+
+### The claims checked hardest
+
+- **"No groomer gives before-and-after client and income counts": holds** for what we could read, and two more searches found none. The closest are #1 (400+ clients; counted calls, not leavers or income), #19 (a guess that about 90% stayed), #56 (two left, about twenty came; salon not confirmed) and #62 (pets a week only). "Nobody" was too wide: a seller's page (#106) gives both for one **pet sitter**, 45 to 95 clients and about $4,000 to $4,500 a month to $11,000 to $12,000, over eight months with hiring and advertising too. Now stated.
+- **No loss 13, worth it 5: hold.** 18 sources, nine of them groomers; sellers' pages add 8. The base is 126, or 107 without sellers. #114 counts only for its Michigan stylist.
+- **Upset: 24 becomes 26.** #119 and #121 complain in words and were left out. Eight are told by groomers or staff, 14 are owners' posts, four are other trades.
+- **Fewer visits 9: holds, label changed.** It said "after paying more", but #111 and #112 are surveys on living costs. Five are grooming cases.
+- **Later closed 3: holds.** No source says the rise caused the closing. #125 only "tried" to adjust prices, and #41 closed one of two shops.
+- **US vets (#110): figures hold.** One vendor's data (Vetsource). Cause is not shown. We added that a manager there calls cost of care the biggest driver, and that a vet writer says price alone is not proved.
+- **Hair stylist's 30% (#115): holds,** as her coach's account. Recovery took about 120 more days after the 90.
+- **Break-even table: all nine cells are right.** Sales column: rise / (1 + rise) = 4.8%, 9.1%, 16.7%. With 50% commission and $5 supplies: 5.4%, 10.3%, 18.6%. With a flat $40 and $5: 10.3%, 18.6%, 31.4%. All rounded down. It now says it is not a forecast. The stop point in `increases-that-went-badly.md` (one in ten, one in twenty) was past break-even on sales, so it now says 9 and 4 in 100.
+
+### Other corrections
+
+- 107: "at least one got complaints" did not show again and is out. A sitter whose bookings more than halved and income fell is in. The summaries seem to place it in a second Rover thread.
+- 114: the Toronto rise was only starting that month, so "no pushback" said little. The Utah stylist put slower bookings down to clients cutting back.
+- 115: the coach's sum on sparing old clients comes to about 0.5%, not 1%.
+- 118: about eight of 15 posts unhappy, not nine of 14, and at least two are by one person.
+- 119 and 120: the owners post from Tonawanda and Vista. Kenmore and Oceanside are where the shops are.
+- 123: the "neighbor" who defended the price writes as the shop.
+- 112: all 770 owners had bought puppies in the pandemic. 105: country not stated, so "US" is out. 104: review yearly, raise from time to time.
+
+### Shared pages
+
+- `_top-actions-from-the-forums.md` lines 19, 64 and 223, and `_myths-vs-reality.md` lines 23, 83 and 390, still said "of 101". Now 13 + 5 of 126 (15 FULL, 3 EXCERPT; 9 of 18 groomers), sellers 8, fewer visits 9; catch-up 3; no notice 8, notice 22, sellers 5; closed 3. Verdicts still fit.
+
+### Could not verify
+
+- 107, 108 and 109 beyond search summaries. For 108 the summaries differ on whether one or two groomers speak.
+- Whether the barber in 113 has almost 60 clients. The wording is unclear.
+- Whether the host in 105 sells coaching. If so, 13 becomes 12.
+- The salon in 56 and the sitter in 106.
+- The year of the two episodes in 102, and the dates of 103 to 104.
+- Rows 1 to 101.

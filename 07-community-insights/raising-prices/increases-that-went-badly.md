@@ -12,7 +12,7 @@ last_updated: 2026-12-24
 
 # Increases that went badly
 
-Nobody in our list says they raised prices and wish they had not. These are the stories that came closest. Three of the owners later closed a shop, though each gives several reasons. Failures are harder to find than successes, so a short list here does not mean they are rare.
+Nobody in our list says they raised prices and wish they had not. These are the stories that came closest. Three owners who raised prices, or tried to, later closed a shop, though each gives several reasons. Failures are harder to find than successes, so a short list here does not mean they are rare.
 
 ## What a groomer should do
 
@@ -23,7 +23,7 @@ Our advice:
 3. **Do not guess who will leave.** Tell everyone the same way.
 4. **Prepare your staff before clients hear.** Say what the rise does to their pay. Give them one sentence to say and a cheaper style to offer. Ask them not to argue. Tell them they may end any call where they are cursed at, and hand it to you. In person, they fetch you. Make the pet safe first, and never hold a pet back over a bill.
 5. **If you have just bought a shop, hold prices at first.** Our [buying guide](../../02-pet-grooming/buying-selling-valuation/client-list-and-goodwill.md) says 90 days. Four owners below were unhappy with new owners' prices.
-6. **Decide your stop point beforehand.** For a 10% rise, that is about one visit in ten gone by day 60. For a 5% rise, it is about one in twenty. At that point, call the clients who have gone quiet.
+6. **Decide your stop point beforehand.** For a 10% rise, sales start to fall once about 9 visits in 100 are gone. For a 5% rise, it is about 4 in 100. This is our sum, not a forecast. Check at day 60. At that point, call the clients who have gone quiet.
 
 **Script for an angry client**
 > "I hear you, it's more than last time. The new price is $[x]. I can do a shorter trim for $[y], or keep everything as it is. What would you like today?"
@@ -44,11 +44,11 @@ If they choose a shorter trim, get a one-line yes in writing before you clip.
 
 **First rise in nine years, and clients were insulted.** A groomer in Chicoutimi, Quebec, had about 300 regulars and sometimes worked over 60 hours a week. When product prices doubled after the first lockdown, she raised her prices for the first time in nine years. She says people were insulted. She later closed the salon and took a hospital job. Her reasons were low pay, emotional clients, difficult coats, new ideas about dog training and the pandemic. She does not say the price rise closed the salon: [she leaves the trade](https://www.lequotidien.com/2021/08/28/elle-quitte-le-monde-trop-emotif-des-animaux-ff90990407f20e27fdaf05e95775f3e7/) (Le Quotidien, Quebec, Aug 2021, in French). The article gives neither the size of the rise nor a count of clients lost.
 
-**Too much, too fast.** A hair stylist changed her price and her pricing method at the same time. Her sales fell 30% over about 90 days. Her coach says it took about 120 days to recover, and was painful: [stylist's story](https://thrivingstylist.com/podcast/284/) (Thriving Stylist, about early 2023). The coach sells help with pricing and tells it from her side. The page does not give the size of the rise. This is a second reason to change one thing at a time.
+**Too much, too fast.** A hair stylist changed her price and her pricing method at the same time. Her sales fell 30% over about 90 days. Her coach says it then took about 120 more days to recover, and was painful: [stylist's story](https://thrivingstylist.com/podcast/284/) (Thriving Stylist, about early 2023). The coach sells help with pricing and tells it from her side. The page does not give the size of the rise. This is a second reason to change one thing at a time.
 
-**A steep rise to cover fuel.** A mobile barber in South Carolina went from $85-$100 to $150-$200 a cut when a fill-up went from about $80 to $200. He had lost about six clients, and another canceled because of the price: [mobile barber](https://www.wbtv.com/2026/05/02/mobile-barber-rock-hill-adjusting-climbing-gas-prices/) (WBTV, May 2026). He is not a groomer, and the page does not say how many clients he has or whether he earns more. A van owner facing the same bill could shrink the route first ([fuel and cost surcharges](./fuel-and-cost-surcharges.md)).
+**A steep rise to cover fuel.** A mobile barber in South Carolina went from $85-$100 to $150-$200 a cut when a fill-up went from about $80 to $200. He had lost about six clients, and another canceled because of the price: [mobile barber](https://www.wbtv.com/2026/05/02/mobile-barber-rock-hill-adjusting-climbing-gas-prices/) (WBTV, May 2026). He is not a groomer, and the page does not say whether he earns more. It seems to say he has almost 60 clients, but the wording is unclear. A van owner facing the same bill could shrink the route first ([fuel and cost surcharges](./fuel-and-cost-surcharges.md)).
 
-**An Ottawa closure where price was a small part.** A dog daycare that also groomed closed in February 2023. Its owner had tried to adjust prices. Half his regulars had not come back after the pandemic, because people worked from home, and his rent rose 35%: [closing story](https://obj.ca/?p=125302) (Ottawa Business Journal). It gives no prices. When demand has gone, a higher price cannot replace it.
+**An Ottawa closure where price was a small part.** A dog daycare that also groomed closed in February 2023. Its owner had tried to adjust prices. Half his regulars had not come back after the pandemic, because people worked from home or their dogs no longer suited daycare. His rent rose 35%, and he had used up his savings: [closing story](https://obj.ca/?p=125302) (Ottawa Business Journal). It gives no prices. When demand has gone, a higher price cannot replace it.
 
 **New owners, and a jump in nail prices.** In Windsor, Colorado, a longtime client heard nail trims had gone from $7 to $20 under new owners ([Nextdoor, Nov 2023](https://nextdoor.com/pages/hot-rod-dog-pet-grooming-windsor-co/)). In Orland Park, Illinois, a new owner raised prices three times in a year ([Nextdoor, May 2023](https://nextdoor.com/pages/rosemarys-grooming-tinley-park-il/)). Both clients posted about it.
 
@@ -76,9 +76,9 @@ If they choose a shorter trim, get a one-line yes in writing before you clip.
 
 ## How often it came up
 
-- An upset client, or people refusing to pay: 24 of 126 (#11, #12, #20, #25, #36, #42, #43, #54, #61, #68, #69, #84, #85, #89, #90, #92, #93, #94, #98, #100, #101, #113, #118, #123), plus 1 on a seller's page (#21). In #36 it was one customer in 11 years. #69, #113 and #118 are other trades.
+- An upset client, or people refusing to pay: 26 of 126 (#11, #12, #20, #25, #36, #42, #43, #54, #61, #68, #69, #84, #85, #89, #90, #92, #93, #94, #98, #100, #101, #113, #118, #119, #121, #123), plus 1 on a seller's page (#21). In #36 it was one customer in 11 years. #69, #113 and #118 are other trades.
 - A large loss of clients: 2 of 126 (#20, a salon that lost "a lot"; #69, a cafe that lost nearly half its regulars). A coach's page adds 1 (#115, a hair stylist whose sales fell 30%).
-- Raised prices and later closed a shop, with other causes named: 3 of 126 (#41, #43, #125). #125 was mainly a dog daycare.
+- Raised prices, or tried to, and later closed a shop, with other causes named: 3 of 126 (#41, #43, #125). No source says the rise caused the closing. #41 closed one of two shops. #125 was mainly a dog daycare.
 - Trouble after a shop was sold and prices rose: 4 of 126 (#92, #94, #121, #123).
 - A fee added and later removed: 2 of 126 (#12, #25). In #25 it came off when gas got cheaper, then went back on.
 - Held back from a rise, or worried about one, for fear of losing clients or facing complaints: 8 of 126 (#5, #24, #25, #36, #42, #45, #70, #126), plus 2 on sellers' pages (#31, #35). #5 (a popcorn store's former owner), #36 (a window cleaner) and #126 (a dog trainer) are other trades.
