@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI agent skills — Progress · Pet Grooming Growth Wiki</title>
+<meta name="description" content="Covered: 17 categories, each with _overview.md, per-skill files and comparison.md; root taxonomy, matrix and gaps files.">
+<script>try{var t=localStorage.getItem("wiki-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="page-doc" data-root="../" data-url="06-skills/progress.html">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar"><button id="menu-btn" class="icon-btn" aria-label="Menu">☰</button><a class="brand" href="../index.html"><span class="paw">🐾</span><span>Pet Grooming Growth Wiki</span></a><div class="search"><input id="q" type="search" placeholder="Search the wiki  ( / )" autocomplete="off" aria-label="Search"><div id="q-results" class="q-results" hidden></div></div><a class="top-link" href="../graph.html">Graph</a><button id="theme-btn" class="icon-btn" aria-label="Toggle theme" title="Toggle light / dark">◐</button></header>
+<div class="layout">
+<nav id="sidebar" class="sidebar" aria-label="Site"><div class="side-links"><a href="../index.html">Home</a><a href="../before-you-act.html">Before you act</a><a href="../master-scripts.html">Master scripts</a><a href="../start-here.html">Start here</a><a href="../hubs/index.html">Playbooks by goal</a><a href="../08-industry-data/key-numbers.html">Key numbers</a><a href="../graph.html">Knowledge graph</a><a href="../a-z.html">A–Z index</a><a href="../tags/index.html">Tags</a><a href="../glossary.html">Glossary</a></div><div class="side-h">Domains</div><ul class="side-doms"><li><a href="../01-marketing/index.html" data-dom="0"><span class="dot d0"></span>Marketing</a></li><li><a href="../02-pet-grooming/index.html" data-dom="1"><span class="dot d1"></span>Pet grooming business</a></li><li><a href="../03-pet-marketing/index.html" data-dom="2"><span class="dot d2"></span>Pet marketing</a></li><li><a href="../04-ai/index.html" data-dom="3"><span class="dot d3"></span>AI for groomers</a></li><li><a href="../05-lead-conversion/index.html" data-dom="4"><span class="dot d4"></span>Lead conversion</a></li><li><a href="../06-skills/index.html" data-dom="5"><span class="dot d5"></span>AI agent skills</a></li><li><a href="../07-community-insights/index.html" data-dom="6"><span class="dot d6"></span>Community insights</a></li><li><a href="../08-industry-data/index.html" data-dom="7"><span class="dot d7"></span>Industry data</a></li></ul><div id="nav-tree"></div></nav>
+<main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> <span class="sep">›</span> <a href="index.html">AI agent skills</a> <span class="sep">›</span> <span>AI agent skills — Progress</span></nav><article class="doc"><header class="doc-head"><div class="kicker"><span class="dot d5"></span>AI agent skills</div><h1>AI agent skills — Progress</h1><div class="chips"></div></header><div class="prose"><h2 id="2026-12-24">2026-12-24</h2>
+<ul>
+<li>Interpreted "skills" as AI agent skills (Claude Skills, plugins, cross-agent skill packs, custom GPTs, Cursor rules, agent templates, MCP servers). Decision: add a 17th category, <code>skill-ecosystems-and-collections/</code>, so whole packs and formats can be compared as such; individual skills are filed once, by primary job.</li>
+<li>Decision: category 10 widened to <code>reviews-referrals-and-reputation</code> so referral-program skills have a home.</li>
+<li>Phase 1 local survey: found Anthropic <code>marketing</code>, <code>data</code>, <code>design</code>, <code>product-management</code>, <code>productivity</code> plugins, Accoil tracking skills, PostHog and Figma plugins, built-in Anthropic skills, and the cached official marketplace (316 plugins). <code>~/.claude/skills</code> is empty.</li>
+<li>Phase 1 web survey: confirmed <code>coreyhaines31/marketingskills</code> (README fetched; ~53 skills, names recently shortened), <code>garrettjsmith/localseoskills</code>, <code>AgriciDaniel/claude-seo</code>, several directories (skills.sh, skillsmp, tessl, claudepluginhub), official Google Ads and Meta Ads MCP servers, and three pet-specific leads (Ferris on kissmyskills, recon-pet-grooming, ferroxlabs-pet-groomer) — all to be verified per category.</li>
+<li>Wrote <code>_taxonomy.md</code> and <code>_agent-brief.md</code> (skill-file format; every skill file carries <code>jobs:</code> and <code>grooming_fit:</code> frontmatter so the root matrix can be generated from the files).</li>
+<li>Dispatching one subagent per category.</li>
+<li>All 17 category writers dispatched (parallel subagents), each to write <code>_overview.md</code>, per-skill files and <code>comparison.md</code> in its folder.</li>
+<li>ai-search-optimization: done — 14 skill files + overview + comparison. Thin: no custom GPT verified; Semrush/AthenaHQ MCP AI-visibility data unverified; n8n template listing-only.</li>
+<li>strategy-and-planning: done — 23 skill files covering 37 skills. Finding: Anthropic's public knowledge-work-plugins repo has a <code>small-business</code> plugin not installed locally; scheduled a dedicated second-wave pass to file its skills across categories. Thin: OpenAI Academy GPT template listing-only; skillsmp/tessl not searched for this category.</li>
+<li>design-and-brand: done — 20 skill files. Thin: Canva plan requirements unverified (help pages 403), VistaPrint connector and design GPTs listing-only. Gaps: van-wrap/signage, before-after photo, grooming print templates.</li>
+<li>paid-ads: done — 17 skill files. Found: Google Ads MCP v0.0.7 has guarded write tools; Meta ads MCP in open beta with full write; LSA covered only by garrettjsmith and InsightfulPipe local packs (new pack: Insightful-Pipe/local-skills). Thin: Microsoft/TikTok/n8n entries listing-only; no custom GPT verified; two LSA skills contradict on disputes.</li>
+<li>social-and-video: done — 20 skill files. Thin: Hootsuite, Metricool and n8n entries rest on vendor/listing pages; no custom GPT verified. TODO dedupe: <code>coreyhaines31--image</code> filed in both social-and-video and design-and-brand.</li>
+<li>cro-and-landing-pages: done — 20 skill files. Thin: HubSpot GPT and Lovable templates listing-only; platform prices unchecked. TODO dedupe: <code>design-critique</code> filed in both cro-and-landing-pages and design-and-brand.</li>
+<li>email-and-sms: done — 19 skill files. Found: verified send paths are EZ Texting, Klaviyo, Mailchimp (schedule/test), Customer.io, Brevo; Twilio official MCP is docs-only; no connector checks consent or quiet hours. Thin: vendor pricing unchecked; n8n/Zapier templates listing-only; GPT Store not searched.</li>
+<li>research-and-competitive-intelligence: done — 21 skill files. Recommended teardown pairing: competitor-profiling + Firecrawl + customer-research/synthesize-research. Thin: vendor pricing and MCP tool names unverified; no custom GPT verified; scraping terms only partly read.</li>
+<li>content-and-copy: done — 22 skill files (incl. Anthropic small-business <code>content-strategy</code>, Tribe AI brand-voice). Thin: custom GPTs from one third-party roundup (listing-only); n8n workflow listing-only.</li>
+<li>reviews-referrals-and-reputation: done — 17 skill files (incl. Anthropic small-business <code>review-reputation</code>, boringmarketer <code>reviews</code>, 4 community GBP MCP servers). Thin: skillsmp/claudepluginhub returned 403; Zapier/Make/n8n items listing-only; no custom GPT verified.</li>
+<li>analytics-and-reporting: done — 22 skill files. Monthly one-pager pick: built-in xlsx + marketing performance-report + data validate-data (+ Windsor.ai for GBP numbers). Note: thatrebeccarae/claude-marketing now redirects to dgtldept/claude-marketing. Thin: Supermetrics/Dataslayer/Funnel/Coupler and n8n listing-only; CallRail tool list not captured.</li>
+<li>seo-and-local-seo: done — 22 skill files; garrettjsmith/localseoskills is the strongest local pack (several fit-5 skills). No official Google Business Profile MCP; Local Falcon is the only verified server that writes to a live profile. Thin: BrightLocal and Ahrefs MCP docs unreadable; SE Ranking local-over-MCP unclear; local skills contradict each other on several points; TODO dedupe: Local Falcon MCP filed in both seo-and-local-seo and ai-search-optimization.</li>
+<li>crm-and-automation: done — 20 skill files (incl. Anthropic small-business <code>reactivate</code>, <code>crm-autopilot</code>, <code>build-connector</code>; Zapier home-services appointment-reminders; official HighLevel MCP). Thin: Acuity/Housecall Pro/Keap 'no MCP' rests on search only; templates listing-only; monday/Airtable/Notion read in part.</li>
+<li>ops-and-bookkeeping: done — 26 skill files (Anthropic small-business back-office skills, finance/operations/HR/legal plugins, QuickBooks, Square, Xero, Gusto, Stripe, PayPal connectors). Thin: Xero hosted endpoint and Square appointment data unverified; Intuit plugin marked '[Retiring]'; GPT Store not searched.</li>
+<li>lead-handling-and-sales: done — 23 skill files (two speed-to-lead skills, service-enquiry-reply, voice-agent plugins Synthflow/Vapi/Retell/ElevenLabs, Lindy, n8n missed-call templates). Only ~5 items encode inbound consumer appointment booking; none pet-specific. Thin: KissMySkills, Lindy, n8n/Zapier listing-only; vendor pricing not researched.</li>
+<li>skill-ecosystems-and-collections: done — 27 files (8 formats/runtimes, 2 directory clusters, 14 packs, 3 builder tools). Recommendation: start from Anthropic small-business, add garrettjsmith/localseoskills, borrow method from coreyhaines31, write the grooming layer with skill-creator. To re-verify: Cursor rules docs URL (reported redirect to docs.grok.com), the OpenAI custom-GPT retirement date, the Snyk 36.82% figure and the Vercel 2026-12-21 bulletin.</li>
+<li>pet-specific: done — 27 files. Almost nothing usable exists in English for grooming growth; no MCP server for any grooming-native software (MoeGo API gated, Gingr API open but unwrapped, Square the only official MCP); corrected leads (Ferris is $9 and listing-only; recon-pet-grooming is a pen-testing skill; PetDesk/PupPilot/'Goodcall for groomers' are not groomer AI receptionists). 22 gaps specced in its comparison. Thin: several vendor sites unreadable; some directories need a browser.</li>
+<li>Link check: 324 of 328 unique source URLs returned HTTP 200; exceptions: Friendbuy help page and npm page (403 bot blocks), OpenAI Academy page (404, already marked listing-only), one local path.</li>
+<li>Second wave started: remaining Anthropic small-business skills being filed across categories; <code>_gaps-and-opportunities.md</code> being synthesized from all 17 comparisons.</li>
+<li>Dedupe decision: four cross-filed skills (design-critique, coreyhaines31 image, Twilio kit, Square MCP) and Local Falcon MCP kept in both categories with category-specific assessments; recorded as explicit exceptions in <code>_taxonomy.md</code>.</li>
+<li>Re-verified: cursor.com/docs/context/rules does redirect to docs.grok.com (HTTP 200 at the destination); the Snyk and Vercel statistics carry their source links in the files that cite them.</li>
+<li>The second-wave filing pass and the gaps writer both stopped on a model usage limit; the run resumed on a different model with no further subagents.</li>
+<li>Finished by hand: three remaining small-business cluster files (pipeline; invoice-chase and grants; onboarding, router and builder; read at description and outline level only), second-pass links in each affected overview and comparison, and the coverage-by-job section in the plugin file.</li>
+<li><code>_gaps-and-opportunities.md</code> had been completed before the limit. <code>_comparison-matrix.md</code> generated (372 skill files) with the job-by-job recommendation at the top.</li>
+<li>Relative links checked across the folder: 4,578, one broken and fixed.</li>
+</ul>
+<h2 id="where-this-ended-2026-12-24-before-the-review-round-superseded-by-the-handoff-below">Where this ended (2026-12-24, before the review round; superseded by the Handoff below)</h2>
+<p><strong>Covered:</strong> 17 categories, each with <code>_overview.md</code>, per-skill files and <code>comparison.md</code>; root taxonomy, matrix and gaps files.</p>
+<p><strong>Thin:</strong></p>
+<ul>
+<li>Many entries are listing-only or partly read (see each file's <code>verification</code> field and read notes).</li>
+<li>The GPT Store was not readable; custom GPTs are barely covered.</li>
+<li>Some directories needed a browser and were not searched.</li>
+<li>Vendor prices mostly unchecked.</li>
+<li>Comparison tables written before the second pass list the small-business skills only in the addendum tables, and their "which to choose" rows were not all revised.</li>
+<li>No skill was installed or run, so fit scores are judgement from reading.</li>
+</ul>
+<p><strong>Next steps:</strong></p>
+<ol>
+<li>Try the matrix's recommended skills on a real (or sample) grooming export and revise the fit scores.</li>
+<li>Fold the second-pass addenda into the main comparison tables.</li>
+<li>Re-verify listing-only entries and prices before relying on them.</li>
+<li>Start with the foundation skills in the gaps file: business context, export normalizer, send gate.</li>
+</ol>
+<h2 id="review-round-2026-12-24-later">Review round (2026-12-24, later)</h2>
+<ul>
+<li><code>_gaps-and-opportunities.md</code>: top five gaps expanded into full build specs (trigger, inputs, steps, outputs, guardrails, tests, exact knowledge files). The short entries now point to them. Specs are untested designs.</li>
+<li>Correction: three small-business cluster files from the earlier session were labelled <code>read-skill-text</code> although only their descriptions and outlines had been read. Being re-read in full.</li>
+<li>Three reviewers running: small-business skills and addenda; recommended community skills; central connectors and listing-only entries.</li>
+<li>Reviewer 1 done: the three mislabelled files rewritten from full reads; eight small-business entries and the plugin's job-coverage section corrected; addenda merged into the main tables of eight categories, with "which to choose" rows revised.</li>
+<li>Reviewer 2 done: 22 community-skill entries corrected; <code>lsa-ads</code> and <code>local-seo-manager</code> fit 4 to 3. Google's help page confirms manual lead disputes in Local Services Ads are no longer supported.</li>
+<li>Reviewer 3 done: 29 connector and listing-only entries corrected; four fit scores 4 to 3 (Agensi comms kit, pet-specific template cluster, n8n review templates, sheet-to-SMS templates). Its edits to files owned by others were applied afterwards.</li>
+<li>Matrix regenerated (372 files). Checks: 2,404 inline and 2,260 frontmatter relative links, none broken; every skill, overview and comparison file ends with the money section; comparison and overview table columns consistent. External URLs were not re-checked this round.</li>
+<li>Process note: in the earlier session eight <code>SKILL.md</code> texts were saved to a scratch folder, against the no-download rule. They were never run and have been deleted.</li>
+</ul>
+<h2 id="second-session-2026-12-24">Second session (2026-12-24)</h2>
+<p><strong>Reading status</strong></p>
+<ul>
+<li>New label <code>read-skill-text-partial</code>, with an <code>unread:</code> line saying what was not read. Before: 277 entries claimed the full text. After: see the counts at the top of <code>_comparison-matrix.md</code>.</li>
+<li>How: each repo's file list was compared with what the entry says was read. Entries that did not say were marked partial, with "no record of reading". Some of those may in fact have been read.</li>
+<li>Read in full (main text and references): every skill the matrix recommends from coreyhaines31, boringmarketer, mbfinotti and Anthropic's small-business plugin, and other high scorers. <code>conversion-tracking</code> stays partial because its 22 scripts were not read. <code>buffer--buffer-mcp</code> stays <code>read-readme</code>: it is a hosted server with no skill text to read.</li>
+<li>Scores changed: <code>cash-flow-snapshot</code> 4 to 3 (counts only money already owed) and <code>tax-season-organizer</code> 4 to 3 (outdated $600 1099 threshold; $2,000 for 2026). Many facts and cautions were corrected without a score change.</li>
+</ul>
+<p><strong>Specs</strong></p>
+<ul>
+<li>All five checked against the knowledge files they cite. Changes: one coat-interval table for all specs; marketing-text window narrowed to 10 am-7 pm Monday to Saturday, never Sundays or legal holidays; Pennsylvania and Canadian consent expiry added; Quebec limits on kept deposits flagged; rules for choosing between owner, habit and default intervals made consistent.</li>
+<li>Hairless breeds decided at 4 weeks, assuming weekly home baths. Four files elsewhere should change; they are listed in the gaps file and in the shared notes.</li>
+<li><code>_spec-worked-examples.md</code> added: all five specs worked by hand on one invented shop.</li>
+</ul>
+<p><strong>New entries (found by searching for recent releases)</strong></p>
+<ul>
+<li><code>pet-specific/cotlet--grooming-software-browser-mcp</code>: overturns "no agent access to grooming software exists". Claims across the folder were reworded to "no official connector".</li>
+<li><code>seo-and-local-seo/neatlisting--google-business-profile-mcp</code>, <code>reviews-referrals-and-reputation/synectus--opengmb</code>, <code>paid-ads/mardab96--local-business-ads-skills</code>.</li>
+<li>PetMath and PawsRx added to <code>pet-specific/cluster--pet-mcp-servers</code>.</li>
+<li>Checked and left out: <code>manavbudhia-dev/gmbmcp</code> (no licence, untested), <code>Enterprise-DNA-OS/pet-grooming-for-claude-code</code> (404).</li>
+<li>Seen in search, not opened: <code>meestierolff/rankbyai-skills</code>, <code>rakoo04/small-business-claude-skills</code>, <code>noelsaw1/marketing-minder-skill</code>, <code>amirjahfar1/Google-Business-Profile-GBP-MCP</code>, <code>apanchoo/agency-agents-professions</code> (animal groomer), QuoteIQ's MCP.</li>
+</ul>
+<p><strong>Links</strong></p>
+<ul>
+<li>626 external URLs checked. One dead page (OpenAI Academy template, already labelled listing-only). 11 returned 403 to automated checks and could not be confirmed. All 102 skill repositories exist and none is archived; <code>thatrebeccarae/claude-marketing</code> was renamed to <code>dgtldept/claude-marketing</code>.</li>
+<li>Internal links, table columns, labels and closing sections were checked by script; none is broken.</li>
+</ul>
+<p><strong>Process notes</strong></p>
+<ul>
+<li>Two command outputs were too long and the app saved them automatically in its own tool-results folder: about 10 KB including a referral skill's test cases, and text from Cotlet's website. Nothing was installed or run.</li>
+</ul>
+<h2 id="third-round-2026-12-24-serious-problem-pass">Third round (2026-12-24): serious-problem pass</h2>
+<p><strong>What was done.</strong> Every entry (376), comparison (17), overview (17) and the three reader-facing root files were read whole for advice that could cost money, break a law or hurt a pet. Tool results show 97% to 99.9% of the lines in the entries and comparisons were actually read.</p>
+<p><strong>As found: 169 of 413 files (41%) had a serious problem.</strong> By group: 157 of 393 entries and comparisons, 9 of 17 overviews, 3 of 3 root files. "Told to install code with no read-it-first step" counts as serious here, which is a strict reading and a large share of the total.</p>
+<p><strong>Commonest patterns</strong></p>
+<ul>
+<li>Installing or running community packs, scripts or templates before anyone had read them.</li>
+<li>Win-back, rebooking, open-slot and review texts with no written opt-in, opt-out line, or exclusion of STOP replies, open complaints and pets that have died, often inside the sample prompt.</li>
+<li>Client-pet photos posted with no written permission.</li>
+<li>Hurt or ill pets offered a booking.</li>
+<li>Injury reviews answered before the insurer was called.</li>
+<li>Clients told what to write in a review.</li>
+<li>Sales presented as profit; ads with no stop rule.</li>
+<li>Client exports handed over with personal details still in them.</li>
+</ul>
+<p><strong>Fixed.</strong> All problems found were corrected in place. The gaps file now opens with seven rules that every prompt and spec must follow. Specs 2, 4 and 5 gained missing conditions: opt-outs survive a merge, pets with open health problems leave the rebooking list, and a health question comes before a slot is confirmed.</p>
+<p><strong>Measured afterwards, by a reader who made no edits</strong></p>
+<ul>
+<li>First fresh random 15: 5 files (33%) still had a serious problem, plus 4 of the 20 root files and overviews. All were missing conditions. The main causes were packs run before review and client files shared with personal details.</li>
+<li>Those were fixed, and a line was added at the top of the action section in 202 files: 153 on reading code before installing, 37 on stripping exports, 20 on read-only access and approvals (some files got two).</li>
+<li>Second fresh random 15 (entries and comparisons not in the first sample): 2 files (13%). Both fixed, and the same two mistakes were searched for across the folder.</li>
+<li>With samples of 15 the true rate could be well above or below 13%. The last two samples' fixes were not re-audited.</li>
+<li>One reader found two A or B problems in overviews the main session had graded clean, so a single clean read is not proof.</li>
+</ul>
+<p><strong>Also corrected:</strong> Q&amp;A seeding dropped from the profile audit; Gingr has no read-only key as far as our file shows; the coat-interval defaults are described as judgment; two files relabelled partly read. Logs: <code>06-pass-*.tsv</code>, <code>06-random15*.tsv</code> and <code>06-second-read-root.tsv</code> in the shared notes folder.</p>
+<h2 id="handoff">Handoff</h2>
+<p><strong>State:</strong> finished. No edit is half-applied. Nothing in the catalog was installed or run, so fit scores are judgement from reading.</p>
+<h3 id="open-needs-a-person-or-real-data">Open: needs a person or real data</h3>
+<ol>
+<li><strong>No spec has been built or tested.</strong> Order: business context, export normalizer, send gate, rebook cadence, intake and quote. Build the shared test salon first.</li>
+<li><strong>Real booking-software exports</strong> from at least three vendors, with personal data replaced.</li>
+<li><strong>Legal review</strong> of the send gate's message classes and time window.</li>
+<li><strong>Vendor terms:</strong> whether MoeGo, Gingr and Groomer.io allow automated access to a client's account. Their terms could not be read.</li>
+<li><strong>Hairless interval:</strong> owners of 02, 04 and 05 to update the four files listed in the gaps file.</li>
+<li><strong>Unsettled connector facts:</strong> Square bookings on the Free plan; Square's hosted tool list; plans that HighLevel and Metricool require; BrightLocal write access; how a Gingr key is created; whether Ryze can post replies; which QuickBooks connector the small-business plugin uses after January 2027.</li>
+</ol>
+<h3 id="open-more-reading-low-value">Open: more reading, low value</h3>
+<ul>
+<li>To list partly read entries: <code>grep -rl "^verification: read-skill-text-partial" --include="*--*.md" .</code> Most score 3 or lower, or are missing only scripts.</li>
+<li>Many entries now run past 800 words, because safety lines were added and little was cut.</li>
+<li>Vendor prices are list prices or claims, mostly unchecked.</li>
+<li>NeatListing, OpenGMB and Cotlet are weeks old. Re-check them in about two months, before recommending them more strongly.</li>
+</ul>
+<h3 id="decisions-to-keep">Decisions to keep</h3>
+<ul>
+<li>Specced gaps 1, 2, 3, 5 and 10. <code>groomer-agent-guardrails</code> (4) stays a short entry because its rules are written into each spec.</li>
+<li>Rebooking invitations are treated as marketing texts by default, the cautious reading. The 31-day export limit and the once-in-seven-days limit are design choices, not law.</li>
+<li>For ads, <code>conversion-tracking</code> comes first. <code>lsa-ads</code> is for planning only, without its dispute and bidding advice.</li>
+<li><code>_comparison-matrix.md</code> is generated. In the shared side-session notes folder, run <code>python3 -I collect.py rows.json</code>, then <code>python3 -I matrix.py</code>. "Start here" and the recommendations are in <code>rec.md</code> there. Do not hand-edit the matrix.</li>
+</ul></div></article></main>
+<aside class="rail"><div class="panel meta"><div class="panel-h">About this entry</div><dl><dt>Domain</dt><dd><span class="dot d5"></span><a href="index.html">AI agent skills</a></dd><dt>Length</dt><dd>2610 words · 11 min read</dd></dl></div><div class="panel toc"><div class="panel-h">On this page</div><ul><li class="l2"><a href="#2026-12-24">2026-12-24</a></li><li class="l2"><a href="#where-this-ended-2026-12-24-before-the-review-round-superseded-by-the-handoff-below">Where this ended (2026-12-24, before the review round; superseded by the Handoff below)</a></li><li class="l2"><a href="#review-round-2026-12-24-later">Review round (2026-12-24, later)</a></li><li class="l2"><a href="#second-session-2026-12-24">Second session (2026-12-24)</a></li><li class="l2"><a href="#third-round-2026-12-24-serious-problem-pass">Third round (2026-12-24): serious-problem pass</a></li><li class="l2"><a href="#handoff">Handoff</a></li><li class="l3"><a href="#open-needs-a-person-or-real-data">Open: needs a person or real data</a></li><li class="l3"><a href="#open-more-reading-low-value">Open: more reading, low value</a></li><li class="l3"><a href="#decisions-to-keep">Decisions to keep</a></li></ul></div></aside>
+</div>
+<footer class="foot">Pet Grooming Growth Wiki · built 2026-12-24 · <a href="../about/conventions.html">about the source format</a></footer>
+<script src="../assets/nav.js"></script><script src="../assets/app.js"></script>
+</body>
+</html>

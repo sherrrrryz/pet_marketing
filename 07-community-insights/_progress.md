@@ -1,0 +1,436 @@
+# Progress log: 07-community-insights
+
+## Decisions (user asleep, decided without asking)
+- 2026-12-24: Reddit refuses our crawler (search and fetch), Quora/Yelp disallow it, petgroomer.com main site returned HTTP 436. No bypass attempted (no mirrors, browser or spoofed client). Reddit only via published articles about threads.
+- VerticalScope breed and trade forums redirect bots to a TollBit toll host: search excerpts only.
+- GroomerTALK (petgroomerforums.com) is robots-permitted and indexed: main groomer source. Many threads are 2006-2020, so dollar figures are flagged as old.
+- WebFetch's shared domain check was rate-limited at the start; retry later, do not route around it.
+- Counts are tied to a thread ledger in each type's `_overview.md`.
+
+## Log
+- Round 1 started: 5 writers, about 2 types each at a time.
+- Done, first pass: pay-commission-and-booth-rent, mobile-and-housecall, owners-on-price-and-sticker-shock, tipping, no-shows-cancellations-deposits, difficult-clients-and-firing. GroomerTALK pages open blank, so groomer-side evidence is mostly search excerpts.
+- dcurbanmom.com pets forum opens and permits reference use (paraphrase + link only). It dominates the owner price type: widen in Phase 3.
+
+## Candidate conflicts with 01-06 (raw notes for `_myths-vs-reality.md`; verify before use)
+- 02 staffing-compensation/booth-rental-and-chair-rent.md: example rent $425-450/wk vs posters' $200-300 (2017).
+- 02 mobile-grooming-operations/maintenance-and-downtime.md: extension cord saves the day vs trips breakers with A/C + dryer.
+- 05 pet-industry-specifics/mobile-groomer-lead-conversion/price-justification.md: mobile premium assumed vs owners who saw similar or cheaper mobile prices.
+- 01 payments-checkout-tipping/tipping-prompts.md: omits owner-groomer tipping argument.
+- 02 no-shows-deposits/policy-design.md: waiver list omits death of a pet.
+- 02 no-shows-deposits/deposits-and-card-on-file.md: card on file as base vs declined / removed cards; prepayment preferred.
+- 02 customer-service-experience/firing-a-client.md: dismiss in writing vs a poster who says never in writing.
+- 03 launch-and-grand-opening/launch-offers.md: rarely use 20% off vs one salon that filled a week and kept most.
+- 03 marketing-budget-and-channel-mix/channel-prioritization-matrix.md: local Facebook groups mid-table vs launch stories that put them first.
+- 03 price-increases-and-communication/mistakes.md: give notice vs owners who gave none and reported no harm.
+- 02 pricing/surcharges-and-fees.md: 50% stopped-groom minimum vs groomers who charge nothing.
+- 02 pricing/mobile-and-house-call-pricing.md: travel fee vs posters who fold it into one price.
+- 05 pet-industry-specifics/switcher-leads/why-owners-switch.md: 13 reasons, none is skipped paid work (top complaint in our coded chain sample).
+- 03 pet-owner-psychology-and-humanization/trust-and-safety-anxiety.md: viewing windows ranked 7th vs owners who wanted to see in.
+- 02 hiring-training-retention/: interview-and-working-test.md (2-3 h test can miss fit), recruiting-channels-and-job-ads.md (Facebook fastest vs one fleet owner: Indeed), bather-to-groomer-apprenticeship.md (90-day gate vs one salon's year of bathing).
+- 02 software-booking-systems/vendor-comparison.md: shortlists PetExec vs a consultant's report that it is closed to new customers (unconfirmed: check vendor).
+- 02 software-booking-systems/migration-playbook.md: 60 days read-only vs a salon that later could not open its export.
+- 04 ai-x-pet-grooming/ai-receptionist-and-phone/call-flow-and-script-design.md: callers forgive upfront bots vs callers who hung up.
+- 02 customer-types-expectations/doodle-owners.md: comb test removes most disputes vs owners who call it unfair on curls; 4-6 weeks vs one curly owner fine at 10.
+- 02 service-menu/senior-and-special-needs.md: "least price-sensitive" unproven here; owner present vs groomers who say owners raise tension.
+- 02 client-policies-forms/aggression-and-muzzle-policy.md: sedated vet groom suggested vs dogs who cannot have it.
+- 02 safety-animal-handling/incident-response-protocol.md: waive groom vs a trade article that would not for minor nicks.
+- 04 ai-x-pet-marketing/ai-rebooking-and-winback/midpoint-and-maintenance-visits.md: small visits only with a full groom vs home groomers who want them standalone.
+- 05 pet-industry-specifics/cat-grooming-lead-conversion/intake-and-screening.md: "vet needs sedation" = do not book vs cats later clipped awake.
+- 02 buying-selling-valuation/deal-structure-and-financing.md + mistakes.md: secured seller notes OK vs a seller with a lien who says never finance.
+- 02 home-based-grooming/garage-or-room-conversion.md: ~$15,000 vs old posts at $7,000 or less.
+- 05 general/speed-to-lead/five-minute-playbook.md: five-minute rule vs one groomer who calls back at day's end and reports no complaints (hang-ups uncounted).
+- 03 memberships-and-subscriptions/launch-playbook.md: phased opt-in vs a salon that moved everyone, lost many and calls it a success.
+- 03 add-ons-and-upsells/mistakes.md: $5 toothbrushing signals low value vs a shop giving it away as a lure.
+- 03 reviews-and-reputation/negative-review-playbook.md: "never a client" removal flag vs regulars who say that reason alone fails.
+- 02 licensing-regulation/state-by-state-grooming-laws.md: omits El Paso, TX groomer licence and shop permit (verify, then tell kg-grooming).
+- 02 certification-education/apprenticeship-route.md: 12 months vs one excerpt's two years.
+
+## Log (cont.)
+- Round 1 complete: all 32 planned types have a first pass. Round 2 (types 33-40) in progress; cross-cutting files being written.
+- Talk Android "30 groomers who fought back" roundup states it is invented: never cite.
+- Fact-check 1: 136 risky claims, 107 supported, 28 corrected, 1 unverifiable (`_fact-check-log.md`). Error rate among risky claims too high to rely on sampling: systematic pass A/B started over all types.
+- `_myths-vs-reality.md` (35 entries) and `_voice-of-customer-phrases.md` (353 phrases) written from 32 types. Refresh both after fact-check A/B and round 2 types land.
+- 02 service-menu/puppy-intro-program.md: visit 3 haircut should depend on readiness (one tour-then-groom puppy ended brush-fearful).
+- 02 breed-coat-knowledge/double-coats-and-shave-down-debate.md: "about the same result" may oversell blow-outs.
+- 02 ancillary-revenue-lines/self-wash-stations.md: seller claims $800-$3,000/mo vs operators mostly reporting $600-$1,100 (older).
+- 02 equipment-tools-products/buying-mistakes-and-metrics.md: 2-4 yr clipper life vs old excerpts 6 mo-2 yr cordless.
+- 02 groomer-health-career/groomers-lung-and-hearing.md: says no rate exists vs an IGS survey figure of 39% (sampling undescribed).
+- Queue after fact-check A/B finish editing: deepen the types with fewest opened threads (pay-commission 2 FULL, mobile 3, price-setting 7, raising-prices 9, burnout 11); refresh the two cross-cutting files; fact-check round 2 types.
+- 02 unit-economics/owner-pay-and-profit-benchmarks.md: 28-33% margin vs two ~$800k salon listings showing 11% and 17% owner cash (strong lead: money at stake).
+- Fact-check pass A done (14 types): 530 supported, 52 corrected, 4 removed, 4 unverifiable, 58 low-risk excerpt lines not re-searched.
+- Fact-check pass B done (17 types): 696 supported, 133 corrected, 3 removed, 17 unverifiable. Unverifiable claims now flagged in the files (pay/mobile/burnout ones handed to the deepening agent). Pass D running on the four newest types. All 44 types written.
+- Fact-check pass C done (9 round 2 types): 134 lines changed, 4 removed, 7 flagged as unverified in the files. No tally of supported claims was kept.
+- Next: when pass D, pricing deepening, pay/mobile/burnout deepening and types 45-46 land: fact-check the new additions, refresh `_myths-vs-reality.md` and `_voice-of-customer-phrases.md` with types 33-46, then write `_top-actions-from-the-forums.md` (by business type).
+- Pricing deepened: price-setting 45 sources (27 FULL), raising-prices 39 (30 FULL). `_myths-vs-reality.md` entries 2 and "forums back it" still use old counts: fix in refresh.
+- 05 general/pricing-disclosure-and-quotes/publish-or-hide-prices.md: favours publishing vs one window cleaner's two-site comparison (2015) that favoured hiding.
+- 02 pricing/mobile-and-house-call-pricing.md: avoid fuel surcharges; two small operators agree, a 52-van franchise uses one.
+- Fact-check pass D done (4 newest types): about 170 supported, 53 corrected, 7 removed, 1 flagged.
+- Types 45 and 46 written (33 and 40 sources).
+- 02 service-menu/breed-standard-and-pet-trims.md: "show me with your fingers" vs a veteran who says owners who ask for one inch show at least two: add a ruler.
+- 02 capacity-scheduling/assistant-bather-leverage.md: 3-4 extra dogs per bather vs a shop (EXCERPT): the ten-month detail was misread, re-read scaling-from-solo-to-team-talk before using.
+- Pay (46), mobile (64), burnout (56 sources) deepened; needs fact-check of new rows. `_myths-vs-reality.md` entry 6 (booth rent, 6 of 24) is stale: now 17 of 46 with 2026 suite prices.
+- 02 pricing/mobile-and-house-call-pricing.md: house calls near salon price vs house-call groomers who advise matching or beating vans.
+- 02 mobile-grooming-operations/operating-costs-per-day.md: $1,609/mo loan and $4,500/yr insurance vs a franchise head's $2,300-2,600+ and about $500/mo.
+- Marketing (65) and first clients (58) deepened; new rows need a fact-check. `_myths-vs-reality.md` entry 15 count stale (now 12 of 58).
+- 03 nextdoor-and-neighborhood-groups/nextdoor-business-page.md and launch-and-grand-opening/first-100-clients.md: Nextdoor replies treated as free vs late-2026 reviewers reporting blocked replies or paid plans.
+- 03 launch-and-grand-opening/first-100-clients.md: 12-13 week target vs several owners who took far longer. buying-an-existing-book.md: speed vs one shop flat for 18 months.
+- Fact-check pass E done (pricing additions): about 20 corrected, 2 removed, 1 flagged.
+- Fact-check pass F done (types 45-46): 67 lines changed, 1 flagged.
+- Fact-check pass G done (pay, mobile, burnout additions): 58 lines changed, none unverifiable.
+- Fact-check pass H done (marketing, first clients additions): 84 lines changed, none unverifiable.
+- Retention (53), rebooking (54), add-ons (61) widened; new rows being fact-checked (pass I).
+- 03 memberships-and-subscriptions/legal-and-cancellation.md: no-contract plan example vs an operator's BBB reply citing 30 days' notice.
+- Cross-cutting files refreshed: 58 myth entries, 495 phrases. Recheck counts for hiring, going-independent, home-based, retention, rebooking, add-ons after those passes finish.
+- Hiring (53), going-independent (55), home-based (58) deepened; fact-check pass J started. Then recheck myths counts (hiring entries cite 9 and 6 of 31: now 11 and 9 of 53).
+- AI (46) and software (56) deepened; fact-check pass K started. `_myths-vs-reality.md` AI bot entry: now 11 of 46 object, 7 good calls.
+- 01 email-sms-marketing/deliverability-and-10dlc.md: 1-3 weeks for text registration vs one reviewer's three months.
+- 02 software-booking-systems/payments-and-processing-fees.md: held payouts not covered.
+- 02 software-booking-systems/software-by-business-type.md: leave paper on day one vs a 40-dog-a-day salon that ran both (2020).
+- Fact-check pass I done (retention, rebooking, add-ons additions): 12 counts changed, none unverifiable.
+- `_top-actions-from-the-forums.md` written (recheck 5 of 55 landlord count after pass J).
+- Started deepening tipping, difficult-clients, leaving-and-complaining (thinnest by pages opened).
+- Fact-check pass J done (hiring, going-independent, home-based): 71 new rows, 103 lines changed. Only one page could not be opened (Lewes, Delaware story; search summary, flagged). Three myths lines corrected to match. Older rows in these types were not re-checked in J.
+- Candidate conflict: no source here reports a groomer non-compete being enforced; the Virginia win was over defamation and stolen business identity.
+- Fact-check pass K done (AI, software): 39 new FULL pages reopened, 4 excerpts re-searched, 71 lines changed. Unverified and flagged: whether Groomify's reviews mention its phone AI. Myths entry 22 and the top-actions software line updated to match.
+- Started: fact-check of top-actions page; deepening of chains-vs-independent, wait-times, puppy types.
+- Top-actions page fact-checked against its linked files: all 26 "x of N" counts match ledgers; 33 lines corrected, 3 phrases removed. No public sources reopened in this check. Recheck lines 33, 34, 36, 177 after the current deepening jobs (180 already updated after pass K).
+- Candidate conflict: 02 first-year-timeline line 30 says order tubs the day the lease is signed; posters who lost permits point to permit first.
+- Candidate conflict: 03 add-ons staff-incentives line 50 suggests visible individual numbers; chain workers here complain about them.
+- Started: deepening of diy-grooming and phone-text types.
+- Type 47 questions-owners-ask-online written: 52 questions, each with a suggested answer, 96 sources (67 FULL). Equipment now 65 sources (30 FULL), competition 45 (34 FULL). All 47 types now exist. Pass L fact-check of these started.
+- Colorado client-list case: injunction denial (Sept 2026) added to hiring and going-independent files by cross-link.
+- Candidate conflict: 02 nails-teeth-ears-express-services line 28 lists scooting dogs as gland-expression customers; 02 health-findings ears-anal-glands page (line 48) treats repeated scooting as a stop sign.
+- Deepened: choosing 20 to 39 sources, no-shows 20 to 43, matting 28 to 50 (62 pages opened, 2 excerpts). Pass M fact-check started; it also updates myths entries 20, 34, 40, 54 and top-actions lines on matting and no-shows.
+- Candidate conflicts: 02 matted-pet-release and waivers pages ("usually ends the matter") vs three BBB complaints that went ahead despite cited forms; 02 chargebacks "worth doing" vs a stylist poll where 64% lost (respondent count not given).
+- Deepened: tipping 18 to 34 sources, difficult clients 32 to 50, leaving 24 to 51. Pass N fact-check started; it also updates the matching myths entries (tipping, complaints, firing) and top-actions lines.
+- Candidate conflicts to verify in pass N: goodbye by text (03) vs coach who says never text long-term clients; tip button levels (01) vs newsletter 20/25/30%; 7-day redo window (02) vs salons posting 24 or 72 hours; 05 switching reasons omit groomers who keep rescheduling.
+- Deepened: chains 35 to 60 sources, wait times 27 to 59, puppies 32 to 67. Many additions are salons' own pages (promises, mostly undated), not forum voices. Puppy counts use the 56 opened sources as the base. Pass O fact-check started.
+- Candidate conflicts to verify in pass O: an Indiana salon accepts titers vs 02 vaccination-requirements (rejects them for rabies; the 02 position is a legal one, one salon's page does not overturn it); a salon wanting 14 days after shots vs 02 vaccination-policy 48 hours.
+- Deepened: DIY 30 to 49 sources, phone/text/booking 36 to 57. Pass P fact-check started. Results from changing phones or booking come almost entirely from vendors.
+- Running: fact-check passes L (questions, equipment, competition), M (choosing, no-shows, matting), N (tipping, difficult, leaving), O (chains, waits, puppies), P (DIY, phone).
+- Next to deepen (still first pass): doodle, cats, senior/reactive, safety, reviews, training, lessons-from-trades, double-coated, press, income, scams, self-wash, insurance/legal, why-owners-love, filming, scaling, haircut-instructions.
+- Fact-check pass L done: 130 rows checked, 86 lines changed. Questions type holds 52 questions, not 71 (that count could not be reproduced). Unverified: date on questions #96. Multi-page threads were read on page one only. Myths and top-actions lines on the Colorado case updated.
+- Started: deepening of doodle, cat, double-coated types.
+- Fact-check pass M done (choosing, no-shows, matting): 64 rows, 59 lines changed. Myths 20, 34, 40, 54 and top actions 5 and 6 updated. Two conflicts with 02 confirmed by reading the pages (pet death missing from the waiver list; verbal consent for small mats) and put in the shared note. The "usually ends the matter" and chargeback conflicts are partial or weak: three BBB cases and a poll with no respondent count.
+- Unverified and flagged: no-shows #24 (review cut short), matting #47 (tribunal ruling not opened).
+- Started: deepening of safety, senior/reactive, insurance/tax/legal.
+- Fact-check pass N done (tipping, difficult clients, leaving): 61 rows, all reopened, 73 lines changed, nothing unverified. In 21 complaints about smaller businesses, injury claims (10) now rank first, ahead of unfinished work (9). Myths 23, 25, 58 updated. Tip-button levels in 01 kept: the newsletter's 20/25/30% shows no results.
+- Started: deepening of reviews, training, haircut-instructions.
+- Fact-check pass P done (DIY, phone): 41 new rows reopened, 63 lines changed, 3 claims removed, nothing blocked. DIY base is 31 owner sources, not 32. Myths 19 and top-actions lines updated.
+- Candidate conflict to weigh: 04 midpoint-and-maintenance-visits line 57 offers the small visit only with a full groom booked; some owners want only the small jobs.
+- Started: deepening of why-owners-love, scaling, reported-income.
+- Fact-check pass O done (chains, waits, puppies): 92 rows (76 pages) all opened, 70 lines changed, 1 claim removed, none unverified. Posted salon pages now split from people's accounts. Myths 17, 42, 44 and pickup-window lines, plus two top-actions lines, updated. Titers "conflict" with 02 does not hold; 14 days vs 48 hours is one shop's rule.
+- Passes A to P now cover every type written or deepened so far except the jobs running now (doodle/cat/double-coated, safety/senior/legal, reviews/training/haircut, loyalty/scaling/income, scams/self-wash/other trades).
+- Later: refresh `_voice-of-customer-phrases.md` from the new phrases sections once these land.
+- Deepened: doodles to 53 sources, cats to 52, double coats to 57. Pass Q fact-check started.
+- Candidate conflicts to verify in pass Q: 02 cat-grooming/economics (five cats a day ceiling) vs groomers reporting 6 to 18; a trade handout on shaving and heatstroke vs 02 double-coat guide.
+- Deepened: safety to 63 sources, senior/reactive to 70, insurance/tax/legal to 64 (seven new legal rows also appear in safety). Pass R fact-check started; it also updates myths lines near 367, 527, 568 and the matching top-actions lines.
+- Deepened: reviews to 59 sources (only 5 of the 17 new ones are pet or vet), training to 71, haircut instructions to 61. Pass S fact-check started; it also updates matching myths and top-actions lines (for example "10 of 40" and "Three of 40").
+- Deepened: scams to 58 sources, self-wash and side lines to 67, other trades to 63. Pass T fact-check started; it also updates myths near 231 and top-actions near 179.
+- Still first pass only: filming backlash, Reddit stories in the press.
+- Deepened: loyalty to 50 sources, scaling to 58, reported income to 56 (25 of them sellers or other interested sources). Pass U fact-check started.
+- Queue: fact-check results Q to U; then deepen filming backlash and Reddit press; then refresh the phrases, myths and top-actions pages as a set; then the closing review and `## Handoff`.
+- Fact-check pass Q done (doodle, cat, double-coated): 61 rows reopened, 59 lines changed, 4 claims removed, none unverified. Myths 45, 46, 49, 51 updated. The cats-per-day conflict mostly does not hold (02 plans for one person). The heatstroke point is a trade handout against 02's sourced guide; 02 stands unless a vet source says otherwise.
+- Started: deepening of filming backlash and Reddit press.
+- Fact-check pass R done (safety, senior/reactive, insurance/tax/legal): 72 new rows plus 8 older IRS decisions, 66 lines changed, 3 claims removed. Unverified: the Arizona ruling (search text only). Folder 02 is right on Colorado's contractor licence and on Texas workers' comp being optional; a trade columnist was wrong or outdated.
+- Widening: two new types started, 48 `partners-vets-rescues-and-trainers-talk` and 49 `canadian-groomers-and-owners`. Neither angle had its own type.
+- Fact-check pass S done (reviews, training, haircuts): 64 rows opened, 92 lines changed, 3 claims removed, none unverified. Six myths entries and two top-actions lines updated. Ex-employee review conflict does not hold.
+- Candidate conflict (partial): 02 certification-education/apprenticeship-route line 43 gives 12 months, an unsourced estimate; the same file cites a two-year US standard and two employers here say 21 to 24 months.
+- Started: refresh of `_voice-of-customer-phrases.md`.
+- Fact-check pass U done (loyalty, scaling, income): 63 rows (50 pages) opened, 69 lines changed, 1 claim removed. Asking multiples are 0.8 to 3.1 times owner cash (nine listings); 4.3 was on EBITDA. The margin and labour "conflicts" with 02 mostly measure different things.
+- Started: strengthening equipment, mobile and pay, the three types with the lowest share of opened pages (46%, 50%, 52%). Next lowest: price-setting 60%, burnout 63%, owners-on-price 67%.
+- Fact-check pass T done (scams, self-wash, other trades): 68 rows opened, 75 lines changed, 4 claims removed, none unverified. Neither conflict with 02 holds (self-wash takings, nail walk-ins). Myths self-wash entry and top-actions daycare line updated.
+- Started: strengthening price-setting, burnout and owners-on-price.
+- Phrases page refreshed: 495 to 603 (212 seen, 391 suggested), 114 added, 6 removed, 8 new groups. The 10 types being edited at the time still need a pass.
+- Memberships and holidays checked for a type of their own: already covered in add-ons and rebooking, so no new type.
+- Started: usability test, where a reviewer answers real owner questions using only this folder.
+- Usability test done (15 real questions): 7 pass, 7 partly, 1 fail (city letter to a home business). Applied: "Trouble today?" table on the top-actions page, zoning-letter steps and link, no-approval matting script, nick timing matched to 02, booth-renter warnings, one price-rise trigger (three weeks, two months running), opt-out lines on booking texts, deposit deadline fix, linked taxonomy.
+- Still open from the test: hands-and-wrists plan for a full book (wait for the burnout agent), January "already empty" steps, a $300 split for first clients, a yes/no van test, vet-bill cases repeated in three files.
+- `../BEFORE-YOU-ACT.md` overrides every page. Started: compliance check of all settled 07 types against it.
+- Deepened: filming to 46 sources (all opened), Reddit press to 68 (64 opened; 30 are Newsweek, so one outlet's taste shapes it). Pass V fact-check started; it also updates the two stale "6 of 26" myths lines.
+- Fact-check pass V done (filming, Reddit press): 42 new rows opened, 66 lines changed, 2 claims removed, none unverified. The Calgary 60% is an uninvolved owner's claim about a week after the video, no figures shown. Five stories sit in both types and are flagged. The consent-law tension with 03 does not hold for groomers.
+- Waiting for: compliance check, equipment/mobile/pay, pricing/burnout/owners-on-price, partners/Canada. Then: January steps, $300 split, van test, wrists plan, vet-bill duplicates, last phrases pass, final myths and top-actions recount, handoff.
+- Types 48 (partners, 50 sources) and 49 (Canada, 49 sources) written. Pass W fact-check started.
+- Candidate conflict (confirm in pass W): 02 health-findings/vet-partnerships line 104 calls referral-fee limits "unsourced" while 03 local-partnerships/vets cites the state laws.
+- Strengthened: equipment 83 sources (48 opened), mobile 101 (69 opened), pay 69 (47 opened). 25 of the 48 opened equipment sources come from one publisher. Pass X fact-check started; it also updates myths and top-actions lines for these three, adds a yes/no van test, and checks whether the nine IRS decisions overlap with the twelve in the legal type.
+- The Groomer to Groomer board began returning 429; leave it alone.
+- Strengthened: price-setting 66 sources (48 opened), burnout 74 (53 opened), owners-on-price 63 (50 opened). Pass Y fact-check started; it also updates myths and top-actions lines for these three and adds the wrists plan for a full book.
+- Candidate conflicts to verify in pass Y: 02 pricing/mobile-and-house-call-pricing line 33 (20-40% premium vs $50-$100 posters) and line 90 (no percentage discounts vs a columnist's 10%); 02 surcharges-and-fees line 71 (50% minimum for stopped grooms).
+- Compliance check done: advice in 333 files checked against BEFORE-YOU-ACT.md, 236 lines changed in 141 files. "What people say" sections were mostly keyword-searched. Leftovers in the ten folders then being edited: mobile routes 56, premiums 59 and 70, breakdowns 60; equipment tables 54 and 60 (lifts over 30 lb); burnout fewer-days 53, when-you-cannot-work 63; owners-on-price noticing 51 and 66, cutting-back 100, worth-it 81, surprise 47; price-setting discounts 61, pricing-by-time 66; Canada licensing 51. Fix after passes W, X, Y land.
+- Added a $300 split and an "already empty" pointer for January. Vet-bill repeats left: short, different purpose.
+- Fact-check pass W done (partners, Canada): 99 rows, 129 lines changed, 3 claims removed, 11 rows are excerpt only. Three findings added to the myths page under "Where the forums back the advice". Canada licensing line 51 now says phone before pickup.
+- New type started: 50 `time-per-dog-and-daily-schedule-talk` (minutes per dog and day layout had no type of their own).
+- Fact-check pass Y done (price-setting, burnout, owners-on-price): 58 rows on 67 pages opened, 170 lines changed, 3 claims removed, none unverified. Two of three conflicts with 02 do not hold. Wrists plan added.
+- Leftover safety lines in burnout, owners-on-price and price-setting confirmed fixed by pass Y. Started: second phrases pass (13 types) and a full audit of the myths page.
+- Fact-check pass X done (equipment, mobile, pay): 78 rows opened, 166 lines changed, 3 claims removed, none unverified. The nine IRS decisions in pay and the twelve in insurance do not overlap (21 in all, all "employee"); files cross-linked, sets not added on any page. Van yes/no test is in `mobile-and-housecall/how-vans-got-started.md`.
+
+## Handoff
+
+Written early so a new session can take over at any point. Update as items close.
+
+- **State (refreshed December 24, 2026):** all 50 types are written, deepened and fact-checked at least once; most now have 95 to 116 sources. Checks have run through pass DL. Passes DM (puppies), DN (chains) and DO (difficult clients) are running; look for their "done" lines at the end of this file. Phrases: 800 (269 seen, 531 suggested) after the eighteenth pass. Three usability tests done and fixed.
+- **How work is done:** agents read `_agent-brief.md` and `../BEFORE-YOU-ACT.md`; writer, then `.check.py`, then an independent fact-check, then the shared pages.
+- **Open queue (refreshed December 24, 2026):** (1) fact-check each type marked "Deepened" with no matching "Fact-check pass" line below: lessons from other trades and burnout are being deepened now; (2) nineteenth phrases pass for puppies, chains, difficult clients, lessons and burnout once checked; (3) next thinnest types: safety (94), matting (95), reported income (95), questions owners ask (96), stories in the press (96); (4) a final recount of `_top-actions-from-the-forums.md` and `_myths-vs-reality.md` against the ledgers and `_taxonomy.md`.
+- **Shared note:** corrections for folders 01 to 06 are listed there with file and line; safe wording is in `_fact-check-log.md` under the pass named. Two safety items (carbon monoxide steps, cats that bit) come first.
+- **Decisions:** Reddit, Quora, Yelp and other blocking sites are never worked around; anecdotes never overturn sourced figures; folders 01 to 06 are not edited, conflicts go to the shared note.
+- **Weak evidence:** cordless clipper life, US booth rent actually paid, $10-fee thread, Canadian voices on tipping, rent and tax, before-and-after results for deposits, phones, price rises and posting, income with take-home. Newsweek and Groomer to Groomer supply large shares of the press, equipment, pricing and partner types.
+- **Read limits:** most pages were read through a summarising tool, long threads often on page one only, and rows from before each pass were mostly recounted, not reopened.
+- Second phrases pass done: 676 phrases (225 seen, 451 suggested) from 49 of 50 types. Two old lifting lines (60 and 80 lb) corrected to the 30 lb rule.
+- Second usability test (16 new questions): 10 pass, 5 partly, card fee fails. Fixed: seven rows added to the trouble table, Canada pointer, 15 to 18 months for lease alternatives, health and bite question in reminder and breakdown texts, "see a vet today" for a limp, card-fee and third-shop links, seven broken titles.
+- **Layout change:** "What a groomer should do" now comes before "What people say" in all 366 angle files (no words changed; "above/below" wording corrected). `_agent-brief.md` updated. Type 50 still has the old order: reorder when it lands. Backup in the session scratchpad.
+- Next: plain-writing pass (row numbers in text, unexplained research terms, slogans, bold labels that do not match).
+- Myths page audit done: 58 entries checked; 37 kept (14 keep, 21 adjust, 2 test), 13 moved to "Now fixed on our own pages", 8 dropped or merged (9 with the merge into 8), entry 59 added. Second-van advice now says about 105 dogs, matching folder 02.
+- Type 50 (time per dog) written: 80 sources (65 FULL, 15 EXCERPT), six angle files, advice moved to the top. Independent fact-check, pass Z, started. Candidate conflicts with `time-standards-by-breed.md` (37, 62, 80, 101) and `speed-techniques.md:54` are being checked there.
+- Plain-writing pass part 3 done (17 types, 129 files, 729 lines; wording plus safety-question fixes). Parts 1 and 2 running.
+- `BEFORE-YOU-ACT.md` now has 37 rules, renumbered, and `MASTER-SCRIPTS.md` is new. Compliance recheck of the changed rules started on part 3 types and the shared pages; parts 1 and 2 follow when their wording pass ends.
+- Plain-writing pass part 2 done (16 types, 121 files, 898 lines). New-rules check part B started on them.
+- Plain-writing pass part 1 done (16 types, 116 files, 1,321 lines). New-rules check part C started on them.
+- New-rules check part B done (137 files read, 48 lines in 37 files). Two top-actions lines (home-based 5 and 7) and three phrases handed to the part A agent, which owns the shared pages.
+- Fact-check pass Z done (time per dog): 80 rows checked, 127 lines changed, 3 claims removed, 8 counts changed, 2 sources added (82). The eight-against-four-weeks figure is one groomer's ambiguous estimate: 35 to 70 or 20 to 40 extra minutes. To do when the part A check ends: add three findings to top actions, link type 50 from there, add its phrases, update the myths intro to 50 types.
+- New-rules check part A done (17 types and shared pages, 107 lines in 49 files). Type 50 now in top actions (Salon 9 to 11), phrases (679: 226 seen, 453 suggested, all 50 types) and the myths intro. Part C still running.
+- Round 2 deepening started: tipping, no-shows, competition. Brief: scratchpad deepen2.md (same rules as _agent-brief.md). Next: choosing-and-trusting, raising-prices (after part C), then a fact-check of all new rows.
+- New-rules check part C done (132 files, 105 lines in 65 files); all 50 types now follow the 37 rules. Five phrase rows updated. Deepening started on raising-prices and choosing-and-trusting.
+- Deepened choosing-and-trusting: 39 to 59 sources (48 FULL, 11 EXCERPT), three new files. Fact-check pass AA started. Candidate conflict: `selection-criteria.md:40` (availability).
+- Deepened raising-prices: 39 to 60 sources (47 FULL, 13 EXCERPT). Fact-check pass AB started, which also corrects the stale lines on top actions and myths. Candidate conflict: `objection-scripts.md:49` (offering 8-week visits).
+- Deepened no-shows: 43 to 63 sources (60 FULL, 3 EXCERPT), two new files. Before-and-after counts found only from sellers of the fix. Fact-check pass AC started, which also corrects the shared-page counts.
+- Deepened competition: 45 to 69 sources (57 FULL, 12 EXCERPT), one new file. Fact-check pass AD started, with the shared-page counts.
+- Deepened tipping: 34 to 65 sources (50 FULL, 15 EXCERPT), one new file. Fact-check pass AE started, with myths lines and the Canadian pages that said no Canadian tipping voice. After AA to AE land: recount shared pages, add phrases from the five types, then deepen the next thinnest (AI tools, filming, Canada, DIY, difficult clients).
+- Fact-check pass AA done (choosing): 20 new rows, 65 lines, 3 claims removed. Two findings added to top actions (Salon 12, 13). Deepening AI tools started.
+- Fact-check pass AB done (raising prices): 21 rows, 38 lines, 1 claim removed; 9 shared-page lines updated. Deepening filming and Canada next.
+- Fact-check pass AD done (competition): 24 rows, 49 lines, 3 claims removed, 1 source added (70). UK case is passing off under English law. Neither conflict with 01/03 holds.
+- Fact-check pass AC done (no-shows): 20 new rows and four policies, 50 lines, 1 claim removed. Deepening DIY started.
+- Fact-check pass AE done (tipping): 31 rows, 75 lines, 3 claims replaced. Round 2 types 1 to 5 all checked. Third phrases pass started on them. Running: deepening of AI tools, Canada, filming, DIY; each needs a fact-check (AF to AI).
+- Third phrases pass done: 706 phrases (230 seen, 476 suggested). Six missing notes added in type files. Still to add later: AI, Canada, filming, DIY phrases.
+- Deepened AI tools: 46 to 66 sources (56 FULL, 10 EXCERPT), one new file. Fact-check pass AF started, with the myths line.
+- Deepened filming and social: 46 to 68 sources (all FULL), one new file. Fact-check pass AG started, with two myths lines.
+- Deepened Canada: 49 to 76 sources (63 FULL, 13 EXCERPT). Fact-check pass AH started.
+- Fact-check pass AF done (AI): 20 rows, 72 lines, 5 claims removed or replaced. Top actions Salon 14 added. Two folder 04 problems in the shared note.
+- Deepened DIY: 49 to 81 sources (72 FULL, 9 EXCERPT; owner base 31 to 50). Fact-check pass AI started, with myths and top-actions lines. Deepening matting started.
+- Fact-check pass AG done (social media): 22 rows, 91 lines, 6 claims removed or replaced, two myths lines.
+- Deepening hiring started. Next by opened-source count: going-independent, home-based, clients-lost, phone-text.
+- Deepened difficult clients: 50 to 70 sources (57 FULL, 13 EXCERPT), two new files. Fact-check pass AJ started.
+- Fact-check pass AH done (Canada): 27 rows, 53 lines, 3 claims removed; 33 of 76 sources are friendly profiles, now stated. Toronto licence wording sent to the shared note. Deepening going-independent started.
+- Fact-check pass AI done (DIY): 32 rows, about 70 lines, 5 claims removed or replaced. Deepening home-based started. Fourth phrases pass due after pass AJ (AI, social, Canada, DIY, difficult clients).
+- Fact-check pass AJ done (difficult clients): 20 rows, 100 lines, 7 claims removed or replaced. Fourth phrases pass started.
+- Deepened matting: 50 to 74 sources (60 FULL, 14 EXCERPT), one new file. Fact-check pass AK started, with the top-actions line.
+- Deepened hiring: 53 to 80 sources (65 FULL, 15 EXCERPT). Fact-check pass AL started, with the top-actions line.
+- Fourth phrases pass done: 746 phrases (233 seen, 513 suggested). Next phrases pass: matting, hiring, going independent, home-based. Deepening clients-lost started.
+- Fact-check pass AL done (hiring): 28 rows, 35 lines, 7 claims replaced. Deepening phone-text started.
+- Deepened going-independent: 55 to 85 sources (65 FULL, 20 EXCERPT; 13 are fundraiser pages), one new file. Fact-check pass AM started, with shared-page lines.
+- Fact-check pass AK done (matting): 24 rows, 45 lines, 7 claims removed or replaced. The 27-dog study covers dogs from cruelty cases. Deepening first-clients started.
+- Deepened home-based: 58 to 89 sources (67 FULL, 22 EXCERPT; 14 new rows are promotional interviews), two new files. Fact-check pass AN started, with the top-actions line.
+- Fact-check pass AM done (going independent): 30 rows, 88 lines, 10 claims removed or replaced; four shared-page lines.
+- Top actions Salon 8 now cites three owners with 30 days to leave. Fifth agent slot: deepening chains started.
+- Deepened clients-lost: 53 to 81 sources (69 FULL, 12 EXCERPT; 9 are other trades), one new file. Fact-check pass AO started. Phrases page line 416 needs a source: phrases pass 5 must fix it.
+- Deepened phone-text: 57 to 77 sources (61 FULL, 16 EXCERPT). Fact-check pass AP started, with the top-actions line.
+- Fact-check pass AN done (home-based): 31 rows, about 50 lines, 8 claims removed or replaced; Seymour, IN was 5-0.
+- Top actions Home-based 1 now cites the Michigan garage closure. Deepening doodles started.
+- Deepened first-clients: 58 to 88 sources (73 FULL, 15 EXCERPT; 27 from local interview magazines), one new file. Fact-check pass AQ started, with shared-page lines.
+- Fact-check pass AO done (clients-lost): 28 rows, 40 lines, 9 claims removed or replaced. No change needed in 01 or 03. Deepening the haircuts type started.
+- Fact-check pass AP done (phone-text): 20 rows, 68 lines, 10 claims removed or replaced. Fifth phrases pass started (matting, hiring, going independent, home-based, clients-lost, phone-text).
+- Fifth phrases pass done: 790 phrases (237 seen, 553 suggested). Three script lines fixed in clients-lost and matting. Deepening cats started.
+- Fact-check pass AQ done (first-clients): 30 rows, about 60 lines, 8 claims removed or replaced, 4 shared-page lines. Deepening rebooking started.
+- Deepened chains: 60 to 90 sources (74 FULL, 16 EXCERPT), one new file. Fact-check pass AR started, with shared-page lines.
+- Deepened doodles: 53 to 73 sources (65 FULL, 8 EXCERPT; 8 are business pages). Fact-check pass AS started.
+- Fact-check pass AR done (chains): 31 rows, about 45 lines, 9 claims removed or replaced, 3 shared-page lines. Deepening self-wash started. Next phrases pass: first-clients, chains, doodles, haircuts, cats, rebooking, self-wash.
+- Deepened cats: 52 to 75 sources (69 FULL, 6 EXCERPT), one new file. Fact-check pass AT started, with the myths line.
+- Deepened haircuts: 61 to 84 sources (64 FULL, 20 EXCERPT; many from complaint sites). Fact-check pass AU started, with shared-page lines.
+- Fact-check pass AS done (doodles): 20 rows, about 60 lines, 11 claims removed or replaced.
+- Deepening partners (vets, rescues, trainers) started.
+- Deepened rebooking: 54 to 86 sources (76 FULL, 10 EXCERPT; 9 business pages apart), one new file. Fact-check pass AV started.
+- Fact-check pass AT done (cats): 23 rows, about 50 lines, 9 claims removed or replaced. Deepening why-owners-love started.
+- Fact-check pass AU done (haircuts): 23 rows, about 75 lines, 12 claims removed or replaced, 4 shared-page lines; redo order now matches folder 02. Deepening leaving-and-complaining started.
+- Deepened self-wash: 67 to 96 sources (69 FULL, 27 EXCERPT; 20 are car wash threads), one new file. Fact-check pass AW started, with shared-page lines.
+- Fact-check pass AV done (rebooking): 32 rows, about 65 lines, 11 claims removed or replaced, 2 shared-page lines. Deepening reported income started.
+- Deepened partners: 50 to 74 sources (68 FULL, 6 EXCERPT). Fact-check pass AX started, with myths lines.
+- Deepened why-owners-love: 50 to 74 sources (72 FULL, 2 EXCERPT). Fact-check pass AY started.
+- Fact-check pass AW done (self-wash): 29 rows, about 60 lines, 10 claims removed or corrected, 2 shared-page lines. Sixth phrases pass started (first-clients, chains, doodles, haircuts, cats, rebooking, self-wash).
+- Fact-check pass AX done (partners): 24 rows, about 65 lines, 9 claims removed or replaced, 2 myths lines. Deepening software opinions started.
+- Deepened leaving-and-complaining: 51 to 81 sources (77 FULL, 4 EXCERPT), three new files. Fact-check pass AZ started, with shared-page lines.
+- Fact-check pass AY done (why-owners-love): 24 rows, about 55 lines, 9 claims removed or replaced. Deepening double-coated breeds started.
+- Sixth phrases pass done: 796 phrases (238 seen, 558 suggested), 34 near-duplicates dropped. Next pass: partners, why-owners-love, leaving, income, software, double-coated. Deepening scaling talk started.
+- Deepened reported income: 56 to 75 sources (62 FULL, 13 EXCERPT; sellers and fundraisers counted apart), one new file. Fact-check pass BA started.
+- Fact-check pass AZ done (leaving-and-complaining): 30 rows, about 88 lines, 11 claims removed or replaced, 2 shared-page lines. Deepening scams started.
+- Fact-check pass BA done (reported income): 19 rows, about 85 lines, 9 claims removed or replaced. Deepening reviews started.
+- Deepened software: 56 to 78 sources (67 FULL, 11 EXCERPT; 5 seller stories apart), two new files. Fact-check pass BB started, with shared-page lines.
+- Deepened double-coated: 57 to 87 sources (75 FULL, 12 EXCERPT), one new file. Fact-check pass BC started, with myth 46.
+- Deepened scaling talk: 58 to 85 sources (80 FULL, 5 EXCERPT; 13 are sellers' claims), one new file. Fact-check pass BD started, with the top-actions line.
+- Deepened scams: 58 to 83 sources (74 FULL, 9 EXCERPT), one new Canada file. Fact-check pass BE started.
+- Fact-check pass BC done (double-coated): 30 rows, about 70 lines, 10 claims removed or replaced, myth 46 updated. Deepening choosing-and-trusting (round 3, reasons after 2022) not started; wait-times started.
+- Fact-check pass BB done (software): 27 rows, about 45 lines, 11 claims removed or replaced, 3 shared-page lines. Deepening add-ons started.
+- Fact-check pass BD done (scaling): 27 rows, about 75 lines, 11 claims removed or replaced, 2 shared-page lines. Seventh phrases pass started (partners, why-owners-love, leaving, income, software, double-coated, scaling).
+- Deepened reviews: 59 to 84 sources (71 FULL, 13 EXCERPT). Fact-check pass BF started, with the myths line.
+- Seventh phrases pass done: 798 phrases (241 seen, 557 suggested).
+- Fact-check pass BE done (scams): 25 rows, about 55 lines, 9 claims removed or corrected, 3 shared-page lines.
+- Deepened wait-times: 59 to 89 sources (81 FULL, 8 EXCERPT), one new file. Fact-check pass BG started, with the myths line.
+- Deepened add-ons: 61 to 87 sources (73 FULL, 14 EXCERPT; 3 sellers apart). Fact-check pass BH started, with shared-page lines.
+- Fact-check pass BF done (reviews): 25 rows, about 45 lines, 12 claims removed or corrected, 1 myths line. Third usability test started (read-only).
+- Third usability test done (18 questions): 12 pass, 6 partly, 0 fail; all ten fixes made except 'Do first' links in the taxonomy (added a pointer instead). Overviews still open with findings, not steps: a pass to add one 'Do this first' line to each is started.
+- Fact-check pass BG done (wait-times): 30 rows, about 75 lines, 9 claims removed or replaced, 2 shared-page lines. Late-pickup policy line now matches folder 02. Deepening safety incidents started.
+- Fact-check pass BH done (add-ons): 26 rows, about 60 lines, 11 claims removed or replaced, 2 shared-page lines. Deepening owners-on-price started.
+- Deepened other trades: 63 to 91 sources (80 FULL, 11 EXCERPT; 15 sellers flagged), five new files. Fact-check pass BI started.
+- 'Do this first' added to 47 overviews (AI already had steps). Still to do: choosing, other trades, after their fact-checks. Prepayment script now says half is kept at most. Eighth phrases pass started (scams, reviews, wait-times, add-ons).
+- Eighth phrases pass done: 800 phrases (243 seen, 557 suggested). Insurer-first notes added in two types. Deepening marketing-that-worked started.
+- Deepened choosing: 59 to 102 sources (90 FULL, 12 EXCERPT; 30 are Nextdoor business pages), two new files. Fact-check pass BJ started, with shared-page lines and 'Do this first'.
+- Fact-check pass BI done (other trades): 31 rows, about 105 lines, 9 claims removed or replaced; all 11 small tests kept with a time span and stop point.
+- Top actions now links the eleven small tests. 'Do this first' is on all overviews except choosing (pass BJ adds it). Deepening insurance, tax and legal talk started.
+- Fact-check pass BJ done (choosing): 43 rows, about 45 lines, 11 claims removed or replaced, 3 shared-page lines.
+- Top action 7 now adds a same-day answer to every inquiry (12 of 102; 3 plainly got no reply). Deepening puppy first groom threads started. Running: safety, owners-on-price, marketing, insurance/tax, puppy. Next: fact-check each, then a phrases pass for choosing, other trades and these five, then price-setting (66), AI (66), reddit-in-press (68), social (68).
+- Deepened safety incidents: 63 to 94 sources (80 FULL, 14 EXCERPT; 37 are news), four new files. Fact-check pass BK started, with shared-page lines and 'Do this first'.
+- Deepened owners on price: 63 to 85 sources (71 FULL, 14 EXCERPT), two new files; fact-check pass BL started. 'Trouble today?' gained a carbon monoxide row.
+- Deepened insurance, tax and legal: 64 to 88 sources (77 FULL, 11 EXCERPT), one new file. Fact-check pass BM started; conflicts for folder 02 go to the shared note after it confirms them.
+- Fact-check pass BL done (owners on price): 29 rows reopened, about 50 lines, 10 claims removed, 2 shared-page lines. Deepening price-setting started.
+- Deepened marketing that worked: 65 to 89 sources (70 FULL, 19 EXCERPT; six sellers' case studies apart), two new files. Fact-check pass BN started.
+- Fact-check pass BK done (safety): 31 rows, about 80 lines, 15 claims removed or replaced. Carbon monoxide steps now put people first on every 07 page; alarm added at the top of the Mobile section. Folder 02 fixes flagged as a safety item in the shared note. Next deepening: AI tools (66).
+- Deepened puppy first groom: 67 to 90 sources (77 FULL, 13 EXCERPT). Fact-check pass BO started.
+- Fact-check pass BM done (insurance, tax, legal): 24 rows, about 30 lines, 6 claims removed or replaced. Van cover question added to Mobile 5; Toronto survey split fixed on the Canada page. Deepening social-media started.
+- Fact-check pass BO done (puppy): 23 rows, about 45 lines, 7 claims corrected, 2 shared-page lines. Ninth phrases pass started (choosing, other trades, safety, owners-on-price, insurance, puppy).
+- Fact-check pass BN done (marketing): 24 rows, about 60 lines, 9 claims removed or replaced, 4 shared-page lines. Second deepening of raising-prices (60) started.
+- Deepened price setting: 66 to 84 sources (66 FULL, 18 EXCERPT; 17 posted price pages apart), one new file. Fact-check pass BP started.
+- Ninth phrases pass done: 800 phrases (246 seen, 554 suggested); three scripts gained the health and bite question. Second deepening of no-shows (63) started.
+- Deepened AI tools: 66 to 90 sources (79 FULL, 11 EXCERPT; four sellers' stories apart). Fact-check pass BQ started.
+- Fact-check pass BP done (price setting): 18 rows and 17 price pages, 46 lines, 10 claims removed or replaced, 2 shared-page lines. Deepening pay, commission and booth rent (69) started.
+- Fact-check pass BQ done (AI): 24 rows, about 50 lines, 10 claims removed or replaced, 2 shared-page lines. Deepening reddit-stories-in-the-press (68) started.
+- Deepened social media and filming: 68 to 96 sources (95 FULL, 1 EXCERPT), one new file. Fact-check pass BR started.
+- Deepened raising prices again: 60 to 74 sources (58 FULL, 16 EXCERPT; 13 sellers' pages flagged). Fact-check pass BS started.
+- Fact-check pass BR done (social media): 28 rows and 8 follow-up links, 38 lines, 9 claims removed or replaced, 2 shared-page lines. Deepening competition (70) started.
+- Fact-check pass BS done (raising prices): 42 rows, about 65 lines, 9 claims removed or replaced, 10 shared-page lines. Deepening difficult clients (70) started.
+- Deepened no-shows again: 63 to 84 sources (80 FULL, 4 EXCERPT; 11 posted policies apart), one new file. Fact-check pass BT started. Still no grooming shop's own before-and-after count.
+- Deepened Reddit stories in the press: 68 to 96 sources (89 FULL, 7 EXCERPT), one new file. Fact-check pass BU started.
+- Deepened pay, commission and booth rent: 69 to 89 sources (66 FULL, 23 EXCERPT), two new files. Fact-check pass BV started.
+- Fact-check pass BT done (no-shows): 21 rows, 11 policies and 8 older pages, 44 lines, 11 claims removed or replaced, shared lines updated. Second deepening of tipping (65) started.
+- Fact-check pass BU done (Reddit in the press): 34 rows, 40 lines, 13 claims removed or replaced. Added Salon 15 (match owner and dog). Doodle row 33 softened. Deepening senior and reactive dogs (70) started.
+- Deepened competition: 70 to 91 sources (77 FULL, 14 EXCERPT; seven sellers' pages apart). Fact-check pass BW started.
+- Fact-check pass BV done (pay): 20 rows, 59 lines, 8 claims removed or replaced; now 67 FULL, 22 EXCERPT; 27 separate IRS decisions across two folders. Tenth phrases pass started.
+- Deepened difficult clients: 70 to 91 sources (75 FULL, 16 EXCERPT). Fact-check pass BX started.
+- Tenth phrases pass done: 800 phrases (248 seen, 552 suggested). Deepening training and licensing (71) started.
+- Fact-check pass BW done (competition): 22 rows, 43 lines, 8 claims removed or replaced. Deepening doodles again (73) started.
+- Fact-check pass BX done (difficult clients): 34 rows, 49 edits, 12 claims removed or replaced. 'Never rehome' corrected: follow the state's legal process. Deepening reported income (75) started, aimed at the sales, costs, hours and take-home gap.
+- Deepened tipping again: 65 to 89 sources (69 FULL, 20 EXCERPT). Fact-check pass BY started.
+- Deepened senior and reactive dogs: 70 to 104 sources (84 FULL, 20 EXCERPT; about 25 business and clinic pages listed apart), one new file. Fact-check pass BZ started.
+- Fact-check pass BY done (tipping): 31 rows, 58 lines, 12 claims removed or replaced, 4 shared-page lines. Third deepening of matting (74) started.
+- Fact-check pass BZ done (senior and reactive): 34 rows, 25 business pages, about 63 lines, 14 claims removed or corrected. Deepening burnout (74) started.
+- Deepened doodles again: 73 to 100 sources (93 FULL, 7 EXCERPT). Fact-check pass CA started.
+- Deepened training and licensing: 71 to 103 sources (85 FULL, 18 EXCERPT), one new file. Fact-check pass CB started; California repayment date (2026 or 2027) is the main point to settle.
+- Partners deepening (74) queued, not started: it was stopped at once to stay within five agents. Launch it when a slot opens.
+- Deepened reported income: 75 to 95 sources (82 FULL, 13 EXCERPT; 42 have something to sell). One report marked confidential was left out on purpose. Fact-check pass CC started.
+- Fact-check pass CC done (reported income): 25 rows, 44 edits, 9 claims removed or replaced. Decision: two SEC filings are public records stamped 'do not copy or distribute'; we link to the SEC and state a few facts, no quotes and no copies. The user can ask to drop them. Partners deepening (74) now started.
+- Fact-check pass CA done (doodles): 28 rows, 55 lines, 15 claims removed or replaced. Deepening why owners love their groomer (74) started.
+- Fact-check pass CB done (training): 32 rows, 48 edits, 9 claims removed or replaced; California date settled at January 1, 2027 (six law firms; state page refused). Eleventh phrases pass started.
+- Deepened matting again: 74 to 95 sources (79 FULL, 16 EXCERPT), one new file on welfare cases. Fact-check pass CD started.
+- Eleventh phrases pass done: 800 phrases (249 seen, 551 suggested). Deepening Canadian groomers and owners (76) started.
+- Deepened burnout and injury: 74 to 92 sources (67 FULL, 25 EXCERPT; five sellers' pages apart). Fact-check pass CE started.
+- Fact-check pass CD done (matting): 21 rows, 34 edits, 5 claims replaced. Deepening cats again (75) started.
+- Deepened why owners love their groomer: 74 to 101 sources (98 FULL, 3 EXCERPT; 45 lean favorable). Fact-check pass CF started.
+- Deepened partners: 74 to 102 sources (91 FULL, 11 EXCERPT; 17 Canadian). Fact-check pass CG started.
+- Fact-check pass CE done (burnout): 69 lines changed, 3 shared lines, 12 claims removed or replaced. Deepening phone, text and booking (77) started.
+- Fact-check pass CF done (why owners stay): 27 rows, about 56 lines, 9 claims removed or replaced. Deepening software opinions (78) started.
+- Deepened Canada: 76 to 97 sources (84 FULL, 13 EXCERPT; 20 of 21 new to the folder). Fact-check pass CH started.
+- Fact-check pass CG done (partners): 28 rows, 46 edits, 11 claims removed or replaced. Deepening raising prices (74) started.
+- Deepened cats: 75 to 103 sources (96 FULL, 7 EXCERPT). Fact-check pass CI started.
+- Fact-check pass CH done (Canada): 22 rows, 60 lines, 20 claims removed or replaced. Zoning check added to top actions. Quebec no-show rule kept, but its official page covers care treatments, not grooming. Deepening hiring (80) started.
+- Fact-check pass CI done (cats): 28 rows, 57 edits, 11 claims removed or replaced. Twelfth phrases pass started (burnout, partners, why owners love, Canada, cats, matting).
+- Deepened phone, text and booking: 77 to 108 sources (92 FULL, 16 EXCERPT). Fact-check pass CJ started.
+- Deepened raising prices: 74 to 101 sources (84 FULL, 17 EXCERPT; 15 new rows are Nextdoor pages). Fact-check pass CK started.
+- Twelfth phrases pass done: 800 phrases (250 seen, 550 suggested). Deepening clients lost and kept (81) started.
+- Deepened software: 78 to 97 sources (84 FULL, 13 EXCERPT), three new files. Fact-check pass CL started.
+- Fact-check pass CJ done (phone): 40 pages, 33 edits, 6 claims removed or replaced. 'Ring your own number' added to top action 7. Deepening DIY grooming (81) started.
+- Fact-check pass CK done (raising prices): 27 rows, 59 edits, 9 claims removed or replaced. Price at drop-off added to top action 1. Deepening time per dog (82) started.
+- Deepened hiring: 80 to 103 sources (87 FULL, 16 EXCERPT), one new file on firing and agency rulings. Fact-check pass CM started.
+- Fact-check pass CL done (software): 19 rows, 52 edits, 11 claims removed or replaced. Deepening equipment and supplies (83) started.
+- Deepened clients lost and kept: 81 to 106 sources (94 FULL, 12 EXCERPT), one new file. Fact-check pass CN started.
+- Fact-check pass CM done (hiring): 23 rows, 61 edits, 9 claims removed or replaced. Staff-complaint row added to Trouble today. Deepening leaving and complaining (81) started.
+- Deepened time per dog: 82 to 107 sources (92 FULL, 15 EXCERPT), one new file. Fact-check pass CO started.
+- Deepened DIY grooming: 81 to 106 sources (96 FULL, 10 EXCERPT; 60 owner sources). Fact-check pass CP started.
+- Fact-check pass CN done (clients lost): 20 of 25 rows reopened, 51 edits, 11 claims removed or replaced. Rows 82, 86 to 89 not rechecked (Nextdoor refused). 'Only way in' reworded on three pages. Deepening scams (83) started.
+- Fact-check pass CO done (time per dog): 28 rows, about 43 edits, 9 claims removed or replaced; five matching lines fixed in rebooking, burnout and raising prices. Deepening haircut instructions (84) started.
+- Fact-check pass CP done (DIY): 25 rows, 52 lines, 10 claims removed or replaced. Thirteenth phrases pass started (phone, software, raising prices, hiring, clients lost, time per dog, DIY).
+- Deepened equipment: 83 to 108 sources (72 FULL, 36 EXCERPT), two new files. Fact-check pass CQ started.
+- Thirteenth phrases pass done: 800 phrases (250 seen, 550 suggested). Deepening reviews and reputation (84) started.
+- Deepened scams: 83 to 108 sources (96 FULL, 12 EXCERPT), two new files. Fact-check pass CR started.
+- Deepened leaving and complaining: 81 to 106 sources (102 FULL, 4 EXCERPT), new file the-first-answer.md. Fact-check pass CS started.
+- Fact-check pass CQ done (equipment): 31 rows, 67 lines, 11 claims removed or replaced; two generator recalls added. Deepening no-shows (84) started.
+- Fact-check pass CR done (scams): 25 rows, 58 lines, 10 claims removed or replaced. Deepening price setting (84) started.
+- Deepened haircut instructions: 84 to 108 sources (88 FULL, 20 EXCERPT), new file owners-who-felt-heard.md. Fact-check pass CT started.
+- Fact-check pass CS done (complaints): 25 rows, 50 edits, 13 claims removed or replaced. Deepening going independent (85) started.
+- Deepened reviews: 84 to 109 sources (93 FULL, 16 EXCERPT). Fact-check pass CU started.
+- Deepened no-shows: 84 to 106 sources (97 FULL, 9 EXCERPT), new file late-arrivals-and-bad-weather.md. Fact-check pass CV started.
+- Fact-check pass CT done (haircuts): 32 rows, 35 lines, 8 claims removed or softened. Deepening scaling from solo to team (85) started.
+- Fact-check pass CU done (reviews): 25 rows, 34 edits, 15 claims removed or replaced. Deepening rebooking and slow season (86) started.
+- Deepened price setting: 84 to 109 sources (89 FULL, 20 EXCERPT). Fact-check pass CW started.
+- Fact-check pass CV done (no-shows): 22 rows, 48 edits, 13 claims removed or replaced. Fourteenth phrases pass started (equipment, complaints, scams, haircuts, reviews, no-shows).
+- Deepened going independent: 85 to 110 sources (88 FULL, 22 EXCERPT; 18 fundraisers, 9 interested pages apart). Fact-check pass CX started.
+- Fact-check pass CW done (price setting): 25 rows, 44 lines, 12 claims removed or replaced. Deepening owners on price (85) started.
+- Fourteenth phrases pass done: 800 phrases (251 seen, 549 suggested). One sample public reply reworded so it confirms no visit. Third usability test started (report only).
+- Fact-check pass CX done (going independent): 25 rows, 49 edits, 13 claims removed or corrected. Deepening add-ons and packages (87) started.
+- Deepened scaling: 85 to 108 sources (103 FULL, 5 EXCERPT). Fact-check pass CY started. Full folder backup in the session scratchpad (backup-1224-1207).
+- Third usability test done (20 questions): 9 pass, 11 partly, 0 fail. Fixes being applied; the January one waits for the rebooking agent.
+- Usability fixes applied: 18 lines in 14 files. Deepened rebooking: 86 to 107 sources (97 FULL, 10 EXCERPT). Fact-check pass CZ started.
+- Deepening first clients (88) started.
+- Fact-check pass CY done (scaling): 34 rows, 43 edits, 9 claims removed or replaced. Deepening insurance, taxes and legal (88) started. Phrases still to refresh: price setting, going independent, scaling, rebooking.
+- Fact-check pass CZ done (rebooking): 23 pages, about 43 edits, 11 claims removed or softened. Fifteenth phrases pass started (price setting, going independent, scaling, rebooking).
+- Fifteenth phrases pass done: 800 (252 seen, 548 suggested). Three gaps it found in type files being fixed. Deepening double-coated breeds (87) started.
+- Deepened add-ons, retail and packages: 87 to 112 sources (98 FULL, 14 EXCERPT). Fact-check pass DA started for it; owners-on-price will be pass DB.
+- Deepened owners on price: 85 to 110 sources (96 FULL, 14 EXCERPT). Fact-check pass DB started.
+- Deepened insurance, taxes and legal: 88 to 111 sources (100 FULL, 11 EXCERPT). Fact-check pass DC started.
+- Fact-check pass DA done (add-ons): 30 pages, 72 edits, 15 claims removed or reworded. Deepening pay, commission and booth rent (89) started.
+- Deepened first clients: 88 to 113 sources (96 FULL, 17 EXCERPT). Fact-check pass DD started.
+- Fact-check pass DB done (owners on price): 25 rows, 49 edits, 13 claims removed or reworded. Deepening marketing (89) started.
+- Fact-check pass DC done (insurance and legal): 23 rows, about 40 edits, about 18 claims removed or replaced. Deepening tipping (89) started.
+- Fact-check pass DD done (first clients): 28 rows, 48 edits, 13 claims removed or replaced. Sixteenth phrases pass started (add-ons, owners on price, insurance and legal, first clients).
+- Deepened double-coated breeds: 87 to 112 sources (97 FULL, 15 EXCERPT; seven are posted pages). Fact-check pass DE started.
+- Sixteenth phrases pass done: 800 (257 seen, 543 suggested). One mobile script no longer gives a client's house number. Deepening home-based groomers (89) started.
+- Deepened pay, commission and booth rent: 89 to 114 sources (88 FULL, 26 EXCERPT). Fact-check pass DF started.
+- Fact-check pass DE done (double-coated): 37 rows, about 78 edits, 14 claims removed or replaced. Deepening wait times, drop-off and pickup (89) started.
+- Deepened marketing: 89 to 111 sources (91 FULL, 20 EXCERPT). Fact-check pass DG started.
+- Deepened tipping: 89 to 111 sources (89 FULL, 22 EXCERPT). Fact-check pass DH started.
+- Fact-check pass DF done (pay): 25 rows plus all 30 IRS decisions, 39 edits, 14 claims removed or replaced.
+- Fact-check pass DG done (marketing): 24 rows, about 45 edits, 13 claims removed or replaced. Time records added to top actions. Deepening AI tools (90) and competition (91) started.
+- Deepened home-based groomers: 89 to 112 sources (90 FULL, 22 EXCERPT). Fact-check pass DI started.
+- Deepened wait times: 89 to 114 sources (102 FULL, 12 EXCERPT). Fact-check pass DJ started.
+- Handover step in reddit-stories fixed: staff ask for the dog's name and never say it first.
+- Fact-check pass DH done (tipping): 22 rows, 48 edits, 8 claims removed or replaced. Seventeenth phrases pass started (double-coated, pay, marketing, tipping).
+- Fact-check pass DI done (home-based): 24 rows, about 65 edits, 19 claims removed or replaced. Deepening chains and franchises (90) started.
+- Seventeenth phrases pass done: 800 (259 seen, 541 suggested). Three type-file lines fixed; Connecticut case added to top actions. Deepening puppy first grooms (90) started.
+- Fact-check pass DJ done (wait times): 32 rows, about 45 edits, 12 claims removed or replaced. Deepening difficult clients (91) started.
+- Deepened AI tools: 90 to 110 sources (100 FULL, 10 EXCERPT). Fact-check pass DK started.
+- Deepened competition: 91 to 116 sources (102 FULL, 14 EXCERPT). Fact-check pass DL started.
+- Fact-check pass DL done (competition): 26 rows, about 45 edits, 16 claims removed or replaced. Deepening lessons from other trades (91) started.
+- Fact-check pass DK done (AI tools): 22 rows, 49 edits, 18 claims removed or reworded. AI phone test added to top actions.
+- Deepened puppy first grooms: 90 to 115 sources (103 FULL, 12 EXCERPT). Fact-check pass DM started.
+- Deepened chains and franchises: 90 to 114 sources (96 FULL, 18 EXCERPT). Fact-check pass DN started.
+- Deepened difficult clients: 91 to 115 sources (96 FULL, 19 EXCERPT). Fact-check pass DO started.
+- Eighteenth phrases pass done: 800 (269 seen, 531 suggested). Deepening burnout and injury (92) started.
+- Fact-check pass DM done (puppies): 30 rows, 31 edits, 12 claims removed or corrected. Puppy row added to the trouble table. Deepening safety (94) started.
+- Fact-check pass DN done (chains): 27 rows, 22 claims removed or replaced. Deepening reported income (95) started.
+- Fact-check pass DO done (difficult clients): 27 rows, 19 claims removed or replaced. Stalking row added to the trouble table. Deepening matting (95) started.
+- Deepened lessons from other trades: 91 to 116 sources (103 FULL, 13 EXCERPT). Fact-check pass DP started.
+- Deepened burnout and injury: 92 to 116 sources (88 FULL, 28 EXCERPT). Fact-check pass DQ started.
+- Fact-check pass DP done (other trades): 25 rows, about 57 edits, 11 claims removed or replaced. Nineteenth phrases pass started (puppies, chains, difficult clients, other trades).
+- Deepened safety: 94 to 119 sources (105 FULL, 14 EXCERPT). Fact-check pass DR started.
+- Nineteenth phrases pass done: 800 (281 seen, 519 suggested). Deepening questions owners ask (96) started.
+- Fact-check pass DQ done (burnout): 24 rows, 46 edits, 14 claims removed or corrected. Deepening Canada (97) started.
+- Deepened matting: 95 to 120 sources (102 FULL, 18 EXCERPT). Fact-check pass DS started.
+- Deepened reported income: 95 to 118 sources (105 FULL, 13 EXCERPT). Fact-check pass DT started.
+- Fact-check pass DT done (reported income): 24 rows, 61 edits, 11 claims removed or corrected. Deepening software (97) started.
+- Fact-check pass DR done (safety): 26 rows, about 50 edits, 14 claims removed or replaced. Loop check added to top actions. Two possible new rows for a later round: Nova Scotia charges and a Michigan crate death, both 2026. Deepening stories in the press (96) started.
+- Fact-check pass DS done (matting): 25 rows and 18 shop pages, about 38 edits, 7 claims removed or replaced. Twentieth phrases pass started (burnout, safety, reported income, matting).
+- Deepened Canada: 97 to 119 sources (106 FULL, 13 EXCERPT). Fact-check pass DU started.
+- Twentieth phrases pass done: 800 (292 seen, 508 suggested). Recount of top actions and myths against every ledger started.
+- Fact-check pass DU done (Canada): 22 rows, 40 edits, 8 claims removed or replaced. Deepening self-serve wash (96) started.
+- Shared-page recount done: 86 counts and 50 totals, none wrong; ten of the coordinator's December 24 rows corrected or given limits. Handover step in the hiring type now starts days after notice, not on the last day. Deepening social media and filming (96) started. Recheck later: software counts, press stories, Canada lines, questions status.
+- Deepened questions owners ask: 96 to 125 sources (92 FULL, 33 EXCERPT); 52 to 69 questions. Fact-check pass DV started.
+- Deepened stories in the press: 96 to 121 sources (112 FULL, 9 EXCERPT). Fact-check pass DW started.
+- Deepened software: 97 to 116 sources (101 FULL, 15 EXCERPT). Fact-check pass DX started.
+- Fact-check pass DV done (questions owners ask): 29 rows, 81 edits, 15 claims removed or replaced. Pickup warning signs added to top actions. Deepening doodles (100) started.
+- Fact-check passes DW (press stories: 25 rows, 48 edits, 10 claims removed or replaced) and DX (software: 39 lines, 10 claims) done. Trouble-today row added: client won't pay at pickup. Deepening mobile (101) and twenty-first phrases pass (questions, Canada, software, press stories) started.
+- Deepened self-serve wash: 96 to 121 sources (95 FULL, 26 EXCERPT). Fact-check pass DY started.
+- Deepened social media and filming: 96 to 121 sources (119 FULL, 2 EXCERPT). Fact-check pass DZ started.
+- Twenty-first phrases pass done: 800 (313 seen, 487 suggested). Deepening raising prices (101) started.
+- Fact-check pass DY done (self-serve wash): 26 rows plus 8 older, about 70 edits, 14 claims removed or replaced. Deepening why owners love their groomer (101) started.
+- WRAP-UP requested by the starting session (the user is ending the project). No new types, searches, phrases passes or deepenings. The search on why owners love their groomer was stopped before it changed any file; that type stays at 101 sources. Still to finish: fact-check DZ (social media); deepenings of doodles, mobile and raising prices, then their fact-checks EA, EB, EC; final recount of the shared pages.
+- Deepened doodles: 100 to 125 sources (118 FULL, 7 EXCERPT). Fact-check pass EA started.
+- Fact-check pass DZ done (social media and filming): 25 rows, about 55 edits, 13 claims removed or replaced.
+- Deepened mobile: 101 to 126 sources (93 FULL, 33 EXCERPT). Fact-check pass EB started.
+- Fact-check pass EA done (doodles): 25 rows, about 30 edits, 9 claims removed or replaced.

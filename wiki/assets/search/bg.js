@@ -1,0 +1,1 @@
+__wikiShard("bg",{"bg":[2227,1,2236,1,2243,1,3284,1],"bgapaverage":[1273,1],"bglite":[2227,1],"bglossgenius":[2367,1],"bgreen":[820,1],"bgroom":[319,1],"bgroomer":[1321,1,1676,1],"bgroup":[689,1],"bgsee":[2232,1]});

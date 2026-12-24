@@ -1,0 +1,1 @@
+__wikiShard("ay",{"ay":[4133,1],"aye":[3296,1],"ayelp":[2113,1],"ayesyesyesdoodle":[2992,1],"ayou":[1690,1],"ayrshare":[3337,1,3518,46,3524,5,3534,5,4275,1],"ayrshareayrshareclaude":[3196,1],"ayuda":[1400,2],"ayudar":[1400,1],"ayudaremo":[1394,1],"ayudarle":[2071,1]});

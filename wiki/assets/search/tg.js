@@ -1,0 +1,1 @@
+__wikiShard("tg",{"tgoogle":[116,1]});

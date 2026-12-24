@@ -1,0 +1,1 @@
+__wikiShard("iz",{"izquierda":[1400,1]});

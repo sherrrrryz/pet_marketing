@@ -1,0 +1,1 @@
+__wikiShard("7s",{"7salon":[1682,1],"7same":[1864,1],"7samefranchise":[4112,1],"7search":[870,1],"7shaving":[903,1],"7shop":[966,1],"7show":[2966,1,3042,1],"7sm":[336,1],"7specialtywho":[2172,1],"7standard":[446,1],"7standing":[937,1],"7supply":[1344,1],"7switch":[1737,1]});

@@ -1,0 +1,1 @@
+__wikiShard("6r",{"6r":[2947,1],"6ramp":[291,1],"6rate50":[1000,1],"6reception":[1535,1],"6recommendation":[2840,1],"6regular":[1648,1,1863,1],"6rent":[1259,1],"6resource":[306,1],"6revenue":[1187,1],"6review":[1585,1],"6ring":[498,1],"6roverwire":[345,1],"6ruby200":[2750,1],"6run":[1752,1]});

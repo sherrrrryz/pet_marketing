@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompts and templates for no-show analysis, scoring, policy and messages · Pet Grooming Growth Wiki</title>
+<meta name="description" content="Copy-paste prompts for a general chat assistant (ChatGPT, Claude, Gemini or similar). Prompts 1-3 and 8 need a plan with file upload and a data-analysis (code-running) tool. Replace everything in [BRA">
+<script>try{var t=localStorage.getItem("wiki-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body class="page-doc" data-root="../../../" data-url="04-ai/ai-x-pet-grooming/no-show-prediction-and-prevention/prompts-and-templates.html">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar"><button id="menu-btn" class="icon-btn" aria-label="Menu">☰</button><a class="brand" href="../../../index.html"><span class="paw">🐾</span><span>Pet Grooming Growth Wiki</span></a><div class="search"><input id="q" type="search" placeholder="Search the wiki  ( / )" autocomplete="off" aria-label="Search"><div id="q-results" class="q-results" hidden></div></div><a class="top-link" href="../../../graph.html">Graph</a><button id="theme-btn" class="icon-btn" aria-label="Toggle theme" title="Toggle light / dark">◐</button></header>
+<div class="layout">
+<nav id="sidebar" class="sidebar" aria-label="Site"><div class="side-links"><a href="../../../index.html">Home</a><a href="../../../before-you-act.html">Before you act</a><a href="../../../master-scripts.html">Master scripts</a><a href="../../../start-here.html">Start here</a><a href="../../../hubs/index.html">Playbooks by goal</a><a href="../../../08-industry-data/key-numbers.html">Key numbers</a><a href="../../../graph.html">Knowledge graph</a><a href="../../../a-z.html">A–Z index</a><a href="../../../tags/index.html">Tags</a><a href="../../../glossary.html">Glossary</a></div><div class="side-h">Domains</div><ul class="side-doms"><li><a href="../../../01-marketing/index.html" data-dom="0"><span class="dot d0"></span>Marketing</a></li><li><a href="../../../02-pet-grooming/index.html" data-dom="1"><span class="dot d1"></span>Pet grooming business</a></li><li><a href="../../../03-pet-marketing/index.html" data-dom="2"><span class="dot d2"></span>Pet marketing</a></li><li><a href="../../../04-ai/index.html" data-dom="3"><span class="dot d3"></span>AI for groomers</a></li><li><a href="../../../05-lead-conversion/index.html" data-dom="4"><span class="dot d4"></span>Lead conversion</a></li><li><a href="../../../06-skills/index.html" data-dom="5"><span class="dot d5"></span>AI agent skills</a></li><li><a href="../../../07-community-insights/index.html" data-dom="6"><span class="dot d6"></span>Community insights</a></li><li><a href="../../../08-industry-data/index.html" data-dom="7"><span class="dot d7"></span>Industry data</a></li></ul><div id="nav-tree"></div></nav>
+<main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../../index.html">Home</a> <span class="sep">›</span> <a href="../../index.html">AI for groomers</a> <span class="sep">›</span> <a href="../index.html">AI × pet grooming</a> <span class="sep">›</span> <a href="index.html">No-show prediction and prevention</a> <span class="sep">›</span> <span>Prompts and templates for no-show analysis, scoring, policy and messages</span></nav><article class="doc"><header class="doc-head"><div class="kicker"><span class="dot d3"></span>AI for groomers · <a href="index.html">No-show prediction and prevention</a></div><h1>Prompts and templates for no-show analysis, scoring, policy and messages</h1><div class="chips"><a class="chip lever-capacity" href="../../../tags/lever-capacity.html">capacity</a><a class="chip biz" href="../../../tags/business-salon.html">salon</a><a class="chip biz" href="../../../tags/business-mobile.html">mobile</a><a class="chip biz" href="../../../tags/business-home-based.html">home-based</a><a class="chip biz" href="../../../tags/business-multi-location.html">multi-location</a></div></header><p class="act-line"><a href="../../../before-you-act.html">Before you act</a>: these rules override this page. No vet, lawyer or insurer has reviewed this content. <span class="act-scripts">Scripts on this page are reference only. Use the <a href="../../../master-scripts.html">master scripts</a> with real clients.</span></p><aside class="act-box" aria-label="Rules that apply to this page"><div class="act-h">Rules for this topic</div><ul><li><a class="act-n" href="../../../before-you-act.html#rule-16" title="Rule 16">16</a><span><strong>No-show fees:</strong> only if the client agreed in writing. Waive the first miss, then 50% or a flat fee no higher than that, never the full price. A person checks each charge: was the pet ill, has it died, was the slot refilled? Quebec bars fixed and percentage fees. When a pet dies, cancel every future booking, message and missed-visit fee. Never hold a pet back over an unpaid bill.</span></li><li><a class="act-n" href="../../../before-you-act.html#rule-25" title="Rule 25">25</a><span><strong>Appointment reminders carry no sales line.</strong> One turns the reminder into marketing.</span></li></ul></aside><div class="prose"><p>Copy-paste prompts for a general chat assistant (ChatGPT, Claude, Gemini or similar). Prompts 1-3 and 8 need a plan with file upload and a data-analysis (code-running) tool. Replace everything in [BRACKETS].</p>
+<p><strong>Before uploading any export:</strong> delete the columns with client names, phone numbers, emails and addresses. Keep a client ID, pet size or breed if you want it, dates, status, service, price and staff. Check your assistant's data-use settings. See <a href="../../risks-and-compliance/index.html">AI risks and compliance for grooming businesses</a>.</p>
+<p>Message templates for the reminder sequence itself are in <a href="reminder-sequences.html">Reminder sequences — timing, reply-to-confirm, escalation and wording</a>; the policy template and fee heads-up are in <a href="deposit-and-policy-automation.html">Deposits, card on file and cancellation-policy automation</a>; waitlist texts are in <a href="backfill-workflow.html">Backfill workflow — refilling a slot within minutes of it opening</a>. This file holds the prompts that produce and adapt them.</p>
+<aside class="safety" aria-label="Safety first"><p><strong>Safety first, on every script, price and time below.</strong> A hurt or unwell pet: vet now, no slot, no waiting for a callback. A mat circling a leg, tail, ear or neck, or sores, swelling, a bad smell or maggots: vet first, no clipping. Before you give a time, ask a new pet's owner about bites, health, age and vaccines; ask a regular, "Any change in health, or any bite, since last time?" A bite that broke skin: refer to a vet clinic that grooms. A serious health problem: the vet's OK first. No clear answer: no time yet. Voicemails, automatic texts, forms, booking pages and AI tools must say or ask this themselves. More: <a href="../../../before-you-act.html">rules for every page</a>.</p></aside>
+<h2 id="1-measure-my-no-show-problem">1. Measure my no-show problem</h2>
+<pre><code>I run a [salon / mobile / home-based] dog grooming business with [N] groomers.
+Attached is a CSV of appointments for the last [12] months. Columns:
+[LIST YOUR COLUMN NAMES AND WHAT EACH MEANS, INCLUDING THE STATUS VALUES].
+
+Use your data analysis tool to run the numbers on the file itself. Do not
+estimate. Then:
+1. Tell me how many rows you read and flag any data problems (blank dates,
+   duplicate rows, odd statuses).
+2. Classify each appointment as Completed, No-show, Late-cancel (cancelled
+   less than [48] hours before the appointment) or Early-cancel.
+3. Give me the failed-slot rate = (No-show + Late-cancel) / all booked
+   appointments, overall and by month.
+4. Break the rate down by: new vs returning client (new = no earlier
+   completed visit), lead time (0-6, 7-27, 28-55, 56+ days between booking
+   and appointment), day of week, time of day (before 11, 11-2, after 2),
+   groomer, and service type.
+5. For each breakdown show the count of appointments and failures, not only
+   the percentage, and mark any group with fewer than 30 appointments as
+   "too small to trust".
+6. Estimate the revenue lost per month using the price column.
+Finish with the three biggest patterns in plain English.</code></pre>
+<h2 id="2-build-and-backtest-a-risk-score">2. Build and backtest a risk score</h2>
+<pre><code>Using the same file, build a simple point score that predicts which
+appointments fail (No-show or Late-cancel). Rules:
+- Only use information known BEFORE each appointment: the client's count of
+  prior no-shows and late cancels in the previous 12 months, number of prior
+  completed visits, lead time in days, day/time, and [card on file Y/N if
+  present].
+- Do not use name, address, zip code, breed, or anything about the person.
+- Start from these points: 1 prior no-show +3; 2 or more +5; each prior late
+  cancel +1 (max 2); new client +3; 1-2 prior visits +1; lead time 28-55
+  days +1; 56+ days +2; no card on file +2; 6+ visits with no no-shows -2.
+- Score every historical appointment, group into Low (2 or less), Medium
+  (3-5) and High (6+), and show me the actual failure rate and count in each
+  band.
+- If High is not at least 3 times Low, adjust the points using what the data
+  shows, keep them as small whole numbers, and show the before/after table.
+- Tell me honestly if there is too little data to tune anything.
+Finally, write the score as one Google Sheets formula, assuming these
+columns: [G = prior no-shows, H = prior late cancels, I = prior completed
+visits, J = lead time days, K = card on file Y/N].</code></pre>
+<h2 id="3-score-next-week">3. Score next week</h2>
+<pre><code>Attached are (1) my appointment history and (2) next week's bookings. Using
+the scoring rules below, calculate a risk score for each of next week's
+appointments from each client's history. Return a table sorted highest
+first: client ID, pet, day/time, groomer, score, band, and the one or two
+reasons for the score. Then list the appointments where I should make a
+confirmation call, and separately those my published deposit rule already
+covers. My rule: [PASTE RULE]. Do not suggest a deposit outside it.
+
+Scoring rules: [PASTE YOUR FINAL POINT TABLE]</code></pre>
+<h2 id="4-draft-my-cancellation-policy">4. Draft my cancellation policy</h2>
+<pre><code>Write an appointment and cancellation policy for my dog grooming business.
+Facts:
+- Business: [NAME], [salon / mobile / home-based], [CITY, STATE].
+- Cancellation window: [48] hours. Late-cancel fee: [50]% of the service.
+  No-show fee: [50]% (never the full price; in Quebec, no fee at all).
+  Late arrival grace: [15] minutes.
+- Deposit: [$25] for new clients, holiday weeks [LIST], and the next two
+  bookings after a missed appointment. Refundable with notice.
+- We never charge for pet illness, a pet that has died, real emergencies, or when the slot gets
+  refilled. The first miss in any 12 months is waived.
+- [MOBILE ONLY: no one home after 10 minutes = missed appointment.]
+
+Write three versions: (a) full policy for the intake form, under 250 words,
+numbered, with a signature line and a card-on-file authorization sentence;
+(b) a 2-sentence version for the online booking page; (c) a 160-character
+version for the booking confirmation text. Tone: warm, direct, no legal
+jargon, no exclamation marks, explains why the policy exists (one groomer,
+one dog, time reserved). Then list anything in it I should have a local
+attorney check for [STATE].</code></pre>
+<h2 id="5-reminder-variants-in-my-voice">5. Reminder variants in my voice</h2>
+<p>Take names, phones and addresses out of the sample texts first.</p>
+<pre><code>Here is how I write to clients: [PASTE 3-4 REAL TEXTS YOU HAVE SENT].
+Here is my current 72-hour reminder: [PASTE].
+
+Write 3 alternative versions, each about 300 characters, that:
+- start with "[SALON]:", then the pet's name, day and time;
+- ask for a reply of Y to confirm or N to cancel, as single letters;
+- ask "Any change in health, or any bite, since last time?";
+- mention that cancelling now lets a dog on the waitlist take the spot;
+- do not mention fees or threaten anything;
+- keep the merge fields exactly as written: [FIRST NAME] [PET] [DAY] [TIME]
+  [GROOMER].
+Make each version take a different angle (waitlist benefit / the groomer has
+set time aside / simple and brief) so I can test which gets more replies.
+Also give me a Spanish version of the best one.</code></pre>
+<h2 id="6-rank-my-waitlist-for-an-opening">6. Rank my waitlist for an opening</h2>
+<p>Paste only clients who agreed to marketing texts and have not opted out. Leave out new clients until a person has read their answers on bites, health, age and vaccines. Check the opt-out list again before sending, and send 10 am-7 pm Monday to Saturday, no legal holidays.</p>
+<pre><code>A slot just opened: [DAY], [START TIME], [LENGTH] minutes, with [GROOMER].
+[MOBILE: the stop before is in [AREA], the stop after is in [AREA].]
+
+Here is my short-notice list (client ID, pet, size, usual service, usual
+duration in minutes, preferred groomer, days/times available, area, weeks
+since last groom):
+[PASTE ROWS — NO OWNER NAMES, PHONES OR ADDRESSES]
+
+Rank the best 8 candidates using these rules in order: service fits in the
+time available; groomer match; [mobile: closest to the stops before/after];
+most overdue; longest on the list. Show the top 4 as "wave 1" and the next 4
+as "wave 2". For each wave-1 person write a personalized text under 320
+characters that starts with "[SALON]:", offers the slot, asks for "any change in
+health, or any bite, since last time", says the first reply that's clear to book
+gets it and to call the vet instead if the pet is unwell, and ends "Reply STOP to
+opt out". Do not offer a discount. Then remind me to text only clients who agreed
+to marketing texts, and to read each answer before I confirm.</code></pre>
+<h2 id="7-reply-to-a-fee-complaint">7. Reply to a fee complaint</h2>
+<p>Decide first. If the client never accepted the policy, it was their first miss, the pet was ill or has died, or the slot was refilled, waive the fee.</p>
+<pre><code>A client is upset about a missed-appointment fee. Draft a reply for me to
+send by text.
+Situation: [WHAT HAPPENED, DATES, WHAT REMINDERS WERE SENT, WHETHER THEY
+REPLIED].
+Client history: [N] visits over [N] years, [N] previous missed appointments.
+Their message: "[PASTE, NAMES AND NUMBERS REMOVED]"
+My decision: [waive it as their one-per-year courtesy / keep the fee / split
+the difference by applying it as credit to their next groom].
+
+Write a reply under 500 characters that acknowledges their frustration
+first, states the facts without blame, gives my decision plainly, and ends
+with a concrete next step (rebooking link or date options, with "Any change in
+health, or any bite, since last time?" before anything is confirmed). If the pet is ill or
+hurt, instead say to call their vet, no charge, no dates. If it has died, only
+condolences. No sarcasm, no
+policy lecture, no "as per our policy".</code></pre>
+<h2 id="8-monthly-review">8. Monthly review</h2>
+<pre><code>Attached is this month's appointment export plus the previous 3 months.
+Calculate and compare, with counts: failed-slot rate; pure no-show rate;
+late-cancel rate; share of cancellations that came before the [48]-hour
+window; confirmation rate (if a confirmed column exists); backfill rate (if
+a refilled column exists); new-client failure rate vs returning; fee dollars
+collected. Show a small table, month by month, and the 3-month rolling
+figure. Then tell me in 5 bullet points what changed, whether any change is
+bigger than normal month-to-month noise given my volume, and the one thing
+to fix next month.</code></pre>
+<h2 id="9-project-instructions-set-once">9. Project instructions (set once)</h2>
+<p>If your assistant supports saved projects or custom instructions, store this so every later prompt is shorter:</p>
+<pre><code>You are helping the owner of [BUSINESS NAME], a [TYPE] dog grooming business
+in [CITY, STATE] with [N] groomers, about [N] appointments a month and an
+average ticket of $[N]. Our cancellation window is [48] hours. We use
+[SOFTWARE]. Definitions: failed slot = no-show or late cancel that was not
+refilled. When I give you data, always run calculations on the file with
+your analysis tool, show counts alongside percentages, and say when a group
+is too small to draw conclusions from. When you write client messages, use
+short, warm, plain sentences, the pet's name early, and never threaten.
+If a pet is hurt or ill, the message says to call the vet now, no charge, and
+offers no date. If a pet has died, only condolences. Any message that offers a
+time asks "Any change in health, or any bite, since last time?" first. Any
+marketing text goes only to clients who agreed, names my business and ends
+"Reply STOP to opt out".
+Never invent numbers; if something is not in the data, say so.</code></pre>
+<h2 id="checking-the-ais-work">Checking the AI's work</h2>
+<ul>
+<li>Ask it to state the row count it read. If your export has 4,800 rows and it says 1,000, it sampled.</li>
+<li>Spot-check one figure yourself with a filter in the spreadsheet (for example, count of No-show rows in March).</li>
+<li>If the answer contains a rate with no count behind it, ask for the count.</li>
+<li>Messages it drafts are drafts. Read each once aloud before saving it as a template.</li>
+</ul>
+<p>Give the assistant your tone by pasting in the <a href="../../../02-pet-grooming/no-shows-deposits/enforcement-scripts.html">enforcement scripts</a>.</p>
+<h2 id="how-a-groomer-makes-money-with-this">How a groomer makes money with this</h2>
+<ol>
+<li>Run prompt 1 on a 12-month export this week. The output is your baseline and your list of where the failures concentrate.</li>
+<li>Run prompt 2, paste the resulting formula into a sheet, and use prompt 3 (or the sheet) every Friday.</li>
+<li>Use prompt 4 to produce the three policy versions and install them in the booking flow, intake form and confirmation text.</li>
+<li>Use prompt 5 to refresh reminder wording each quarter; keep the version with the higher confirmation rate.</li>
+<li>Keep prompt 6 open on the front-desk computer for the moment a slot opens.</li>
+<li>Run prompt 8 on the first Monday of each month.</li>
+</ol></div></article><section class="sec"><h2 id="related">Related</h2><ul class="cards"><li><a href="index.html"><span class="c-title"><span class="dot d3"></span>No-show prediction and prevention</span><span class="c-meta">AI for groomers</span><span class="c-sum">A no-show is a booked appointment where the dog never arrives (or, for a mobile groomer, nobody answers the door).</span></a></li><li><a href="risk-scoring-methods.html"><span class="c-title"><span class="dot d3"></span>No-show risk scoring — a point score a small shop can run from a CSV</span><span class="c-meta">AI for groomers · No-show prediction and prevention</span><span class="c-sum">The aim is modest: every Friday, sort next week&#x27;s appointments from most to least likely to fail, and spend your ten minutes of calls, your deposit…</span></a></li><li><a href="reminder-sequences.html"><span class="c-title"><span class="dot d3"></span>Reminder sequences — timing, reply-to-confirm, escalation and wording</span><span class="c-meta">AI for groomers · No-show prediction and prevention</span><span class="c-sum">A reminder has two jobs. The obvious one is to stop people forgetting. The more valuable one is to pull bad news forward: a client who replies &quot;can&#x27;t…</span></a></li><li><a href="deposit-and-policy-automation.html"><span class="c-title"><span class="dot d3"></span>Deposits, card on file and cancellation-policy automation</span><span class="c-meta">AI for groomers · No-show prediction and prevention</span><span class="c-sum">Reminders fix forgetting. They do nothing about the client who remembers and decides not to come.</span></a></li><li><a href="backfill-workflow.html"><span class="c-title"><span class="dot d3"></span>Backfill workflow — refilling a slot within minutes of it opening</span><span class="c-meta">AI for groomers · No-show prediction and prevention</span><span class="c-sum">Prevention will never reach zero. Dogs get sick, cars break down, and a good policy encourages people to cancel early, which means more openings…</span></a></li><li><a href="metrics-and-mistakes.html"><span class="c-title"><span class="dot d3"></span>Metrics and mistakes — what to track and what undoes the gains</span><span class="c-meta">AI for groomers · No-show prediction and prevention</span><span class="c-sum">Two halves: the small set of numbers that tell you whether the system is working, and the ways it typically goes wrong.</span></a></li><li><a href="../../prompt-library/index.html"><span class="c-title"><span class="dot d3"></span>Prompt library - copy-paste prompts for groomers, organized by job to be done</span><span class="c-meta">AI for groomers</span><span class="c-sum">This is the master collection of copy-paste prompts for a grooming business: 113 numbered prompts plus a handful of business-type variants, each…</span></a></li><li><a href="../../foundations/index.html"><span class="c-title"><span class="dot d3"></span>AI foundations for grooming business owners</span><span class="c-meta">AI for groomers</span><span class="c-sum">The ground floor of the AI domain. It explains, for an owner with no technical background, what today&#x27;s AI is (chat assistants, agents, voice AI…</span></a></li><li><a href="../../risks-and-compliance/index.html"><span class="c-title"><span class="dot d3"></span>AI risks and compliance for grooming businesses</span><span class="c-meta">AI for groomers</span><span class="c-sum">Nothing in this folder is legal advice. It is a plain-English map of the rules that touch AI in a US grooming business, written on Dec 24, 2026, with…</span></a></li><li><a href="../ai-client-communication-and-records/index.html"><span class="c-title"><span class="dot d3"></span>AI for client communication and grooming records</span><span class="c-meta">AI for groomers</span><span class="c-sum">It does not cover answering the phone (AI receptionist and phone agents for groomers), chat and DM lead capture (AI lead capture by chat, text and…</span></a></li><li><a href="../../../02-pet-grooming/no-shows-deposits/enforcement-scripts.html"><span class="c-title"><span class="dot d1"></span>Enforcement scripts — word-for-word for every no-show situation</span><span class="c-meta">Pet grooming business · No-shows, late cancels, late pickups and deposits</span><span class="c-sum">A policy fails at the moment someone has to say it out loud. These scripts are written so a receptionist or a solo groomer can read them as they are.</span></a></li></ul></section><section class="sec"><h2 id="linked-from">Linked from <span class="count">13</span></h2><ul class="backlinks"><li><span class="dot d3"></span><a href="playbook.html">30-day playbook — from unknown no-show rate to a running system</a> <span class="muted">No-show prediction and prevention</span></li><li><span class="dot d3"></span><a href="backfill-workflow.html">Backfill workflow — refilling a slot within minutes of it opening</a> <span class="muted">No-show prediction and prevention</span></li><li><span class="dot d3"></span><a href="deposit-and-policy-automation.html">Deposits, card on file and cancellation-policy automation</a> <span class="muted">No-show prediction and prevention</span></li><li><span class="dot d3"></span><a href="difficult-cases-and-scripts.html">Difficult no-show cases — decision rules, scripts and reply prompts</a> <span class="muted">No-show prediction and prevention</span></li><li><span class="dot d3"></span><a href="metrics-and-mistakes.html">Metrics and mistakes — what to track and what undoes the gains</a> <span class="muted">No-show prediction and prevention</span></li><li><span class="dot d3"></span><a href="index.html">No-show prediction and prevention</a></li><li><span class="dot d3"></span><a href="by-business-type.html">No-show prevention by business type — salon, mobile, home-based, multi-location</a> <span class="muted">No-show prediction and prevention</span></li><li><span class="dot d3"></span><a href="risk-scoring-methods.html">No-show risk scoring — a point score a small shop can run from a CSV</a> <span class="muted">No-show prediction and prevention</span></li><li><span class="dot d3"></span><a href="reminder-sequences.html">Reminder sequences — timing, reply-to-confirm, escalation and wording</a> <span class="muted">No-show prediction and prevention</span></li><li><span class="dot d3"></span><a href="../../no-code-workflows/no-show-backfill-waitlist.html">Workflow 9 - Cancelled slot to ranked waitlist text wave</a> <span class="muted">No-code workflows</span></li><li><span class="dot d-1"></span><a href="../../../hubs/cut-no-shows.html">Cut no-shows and protect the schedule</a></li><li><span class="dot d-1"></span><a href="../../../hubs/rebook-and-retain.html">Rebook and retain clients</a></li><li><span class="dot d-1"></span><a href="../../../hubs/ai.html">Use AI in a grooming business</a></li></ul></section><nav class="prevnext"><a class="prev" href="risk-scoring-methods.html"><span>← Previous in No-show prediction and prevention</span>No-show risk scoring — a point score a small shop can run from a CSV</a><a class="next" href="tools-and-vendors.html"><span>Next in No-show prediction and prevention →</span>Tools and vendors for no-show prevention — features and prices checked December 2026</a></nav></main>
+<aside class="rail"><div class="panel meta"><div class="panel-h">About this entry</div><dl><dt>Domain</dt><dd><span class="dot d3"></span><a href="../../index.html">AI for groomers</a></dd><dt>Type</dt><dd><a href="index.html">No-show prediction and prevention</a></dd><dt>Angle</dt><dd><a href="../../../tags/angle-prompts-and-templates.html">prompts-and-templates</a></dd><dt>Applies to</dt><dd><a class="chip biz" href="../../../tags/business-salon.html">salon</a> <a class="chip biz" href="../../../tags/business-mobile.html">mobile</a> <a class="chip biz" href="../../../tags/business-home-based.html">home-based</a> <a class="chip biz" href="../../../tags/business-multi-location.html">multi-location</a></dd><dt>Revenue lever</dt><dd><a class="chip lever-capacity" href="../../../tags/lever-capacity.html">capacity</a></dd><dt>Sourcing</dt><dd>model-knowledge</dd><dt>Last updated</dt><dd>2026-12-24</dd><dt>Length</dt><dd>1904 words · 8 min read</dd></dl></div><div class="panel"><div class="panel-h">Neighbourhood <span class="muted">(11 links out, 13 in)</span></div><canvas id="local-graph" class="local-graph" height="230" aria-label="Graph of linked pages"></canvas><script type="application/json" id="local-graph-data">{"n":[["Prompts and templates for no-show analysis, scoring, policy and messages","",3,1],["Backfill workflow \u2014 refilling a slot within minutes of it opening","backfill-workflow.html",3,0],["Deposits, card on file and cancellation-policy automation","deposit-and-policy-automation.html",3,0],["No-show prediction and prevention","index.html",3,0],["Metrics and mistakes \u2014 what to track and what undoes the gains","metrics-and-mistakes.html",3,0],["Reminder sequences \u2014 timing, reply-to-confirm, escalation and wording","reminder-sequences.html",3,0],["No-show risk scoring \u2014 a point score a small shop can run from a CSV","risk-scoring-methods.html",3,0],["Enforcement scripts \u2014 word-for-word for every no-show situation","../../../02-pet-grooming/no-shows-deposits/enforcement-scripts.html",1,0],["AI for client communication and grooming records","../ai-client-communication-and-records/index.html",3,0],["AI foundations for grooming business owners","../../foundations/index.html",3,0],["Prompt library - copy-paste prompts for groomers, organized by job to be done","../../prompt-library/index.html",3,0],["AI risks and compliance for grooming businesses","../../risks-and-compliance/index.html",3,0],["No-show prevention by business type \u2014 salon, mobile, home-based, multi-location","by-business-type.html",3,0],["Difficult no-show cases \u2014 decision rules, scripts and reply prompts","difficult-cases-and-scripts.html",3,0],["30-day playbook \u2014 from unknown no-show rate to a running system","playbook.html",3,0],["Workflow 9 - Cancelled slot to ranked waitlist text wave","../../no-code-workflows/no-show-backfill-waitlist.html",3,0],["Use AI in a grooming business","../../../hubs/ai.html",-1,0]],"e":[[0,1],[0,2],[0,3],[0,4],[0,5],[0,6],[0,7],[0,8],[0,9],[0,10],[0,11],[0,12],[0,13],[0,14],[0,15],[0,16],[1,5],[1,11],[1,2],[1,4],[1,3],[1,6],[2,6],[2,5],[2,3],[2,4],[2,11],[3,6],[3,5],[3,2],[3,1],[3,12],[3,14],[3,4],[3,13],[3,11],[4,14],[4,11],[4,2],[4,3],[4,6],[4,5],[4,1],[5,6],[5,11],[5,1]]}</script></div><div class="panel toc"><div class="panel-h">On this page</div><ul><li class="l2"><a href="#1-measure-my-no-show-problem">1. Measure my no-show problem</a></li><li class="l2"><a href="#2-build-and-backtest-a-risk-score">2. Build and backtest a risk score</a></li><li class="l2"><a href="#3-score-next-week">3. Score next week</a></li><li class="l2"><a href="#4-draft-my-cancellation-policy">4. Draft my cancellation policy</a></li><li class="l2"><a href="#5-reminder-variants-in-my-voice">5. Reminder variants in my voice</a></li><li class="l2"><a href="#6-rank-my-waitlist-for-an-opening">6. Rank my waitlist for an opening</a></li><li class="l2"><a href="#7-reply-to-a-fee-complaint">7. Reply to a fee complaint</a></li><li class="l2"><a href="#8-monthly-review">8. Monthly review</a></li><li class="l2"><a href="#9-project-instructions-set-once">9. Project instructions (set once)</a></li><li class="l2"><a href="#checking-the-ais-work">Checking the AI&#x27;s work</a></li><li class="l2"><a href="#how-a-groomer-makes-money-with-this">How a groomer makes money with this</a></li></ul></div><div class="panel"><div class="panel-h">More in this type</div><ul class="entry-list"><li><a href="risk-scoring-methods.html">No-show risk scoring — a point score a small shop can run from a CSV</a> <span class="muted">capacity</span></li><li class="current"><a href="prompts-and-templates.html">Prompts and templates for no-show analysis, scoring, policy and messages</a> <span class="muted">capacity</span></li><li><a href="tools-and-vendors.html">Tools and vendors for no-show prevention — features and prices checked December 2026</a> <span class="muted">capacity</span></li><li><a href="no-show-economics.html">No-show and late-cancel economics — dollar math per chair and per van</a> <span class="muted">capacity</span></li><li><a href="numbers-and-benchmarks.html">No-show benchmarks — rates, and what reminders, wording and deposits achieve</a> <span class="muted">capacity</span></li><li><a href="reminder-sequences.html">Reminder sequences — timing, reply-to-confirm, escalation and wording</a> <span class="muted">capacity</span></li><li><a href="deposit-and-policy-automation.html">Deposits, card on file and cancellation-policy automation</a> <span class="muted">capacity</span></li><li><a href="backfill-workflow.html">Backfill workflow — refilling a slot within minutes of it opening</a> <span class="muted">capacity</span></li><li><a href="by-business-type.html">No-show prevention by business type — salon, mobile, home-based, multi-location</a> <span class="muted">capacity</span></li><li><a href="playbook.html">30-day playbook — from unknown no-show rate to a running system</a> <span class="muted">capacity</span></li><li><a href="metrics-and-mistakes.html">Metrics and mistakes — what to track and what undoes the gains</a> <span class="muted">capacity</span></li><li><a href="examples-and-case-studies.html">No-show prevention — documented results and worked cases</a> <span class="muted">capacity</span></li><li><a href="difficult-cases-and-scripts.html">Difficult no-show cases — decision rules, scripts and reply prompts</a> <span class="muted">retention</span></li><li><a href="platform-setup-walkthroughs.html">Platform setup walkthroughs — reminders, card on file, cancellation policy and waitlist</a> <span class="muted">capacity</span></li></ul><div class="more"><a href="index.html">All 14 entries in this type →</a></div></div><div class="panel"><div class="panel-h">Same revenue lever: capacity</div><ul class="entry-list"><li><a href="../../../02-pet-grooming/no-shows-deposits/index.html">No-shows, late cancels, late pickups and deposits</a> <span class="muted">capacity</span></li><li><a href="../mobile-route-optimization/index.html">Mobile route optimization</a> <span class="muted">capacity</span></li><li><a href="../ai-booking-and-scheduling/index.html">AI booking and scheduling for grooming businesses</a> <span class="muted">capacity</span></li><li><a href="../grooming-software-ai-features/index.html">Grooming software AI features</a> <span class="muted">capacity</span></li><li><a href="../../../02-pet-grooming/no-shows-deposits/mistakes-and-failure-modes.html">No-show policy mistakes and failure modes</a> <span class="muted">No-shows, late cancels, late pickups and deposits · capacity</span></li><li><a href="../ai-multi-location-and-franchise-ops/index.html">AI for multi-location and franchise grooming operations</a> <span class="muted">capacity</span></li><li><a href="../ai-staff-training-and-sops/index.html">AI for staff training and SOPs in a grooming business</a> <span class="muted">capacity</span></li><li><a href="../mobile-route-optimization/prompts-and-templates.html">Prompts, scripts and templates for route and zone work</a> <span class="muted">Mobile route optimization · capacity</span></li></ul><div class="more"><a href="../../../tags/lever-capacity.html">All capacity entries →</a></div></div></aside>
+</div>
+<footer class="foot">Pet Grooming Growth Wiki · built 2026-12-24 · <a href="../../../about/conventions.html">about the source format</a></footer>
+<script src="../../../assets/nav.js"></script><script src="../../../assets/app.js"></script>
+</body>
+</html>

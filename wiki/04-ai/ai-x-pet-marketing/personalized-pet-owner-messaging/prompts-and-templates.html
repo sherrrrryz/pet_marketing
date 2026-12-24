@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompts and templates for personalized pet-owner messages · Pet Grooming Growth Wiki</title>
+<meta name="description" content="Seven prompts that cover the whole job, then a merge-field reference and a starter set of finished templates. The prompts work in any current general-purpose assistant (ChatGPT, Claude, Gemini).">
+<script>try{var t=localStorage.getItem("wiki-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body class="page-doc" data-root="../../../" data-url="04-ai/ai-x-pet-marketing/personalized-pet-owner-messaging/prompts-and-templates.html">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar"><button id="menu-btn" class="icon-btn" aria-label="Menu">☰</button><a class="brand" href="../../../index.html"><span class="paw">🐾</span><span>Pet Grooming Growth Wiki</span></a><div class="search"><input id="q" type="search" placeholder="Search the wiki  ( / )" autocomplete="off" aria-label="Search"><div id="q-results" class="q-results" hidden></div></div><a class="top-link" href="../../../graph.html">Graph</a><button id="theme-btn" class="icon-btn" aria-label="Toggle theme" title="Toggle light / dark">◐</button></header>
+<div class="layout">
+<nav id="sidebar" class="sidebar" aria-label="Site"><div class="side-links"><a href="../../../index.html">Home</a><a href="../../../before-you-act.html">Before you act</a><a href="../../../master-scripts.html">Master scripts</a><a href="../../../start-here.html">Start here</a><a href="../../../hubs/index.html">Playbooks by goal</a><a href="../../../08-industry-data/key-numbers.html">Key numbers</a><a href="../../../graph.html">Knowledge graph</a><a href="../../../a-z.html">A–Z index</a><a href="../../../tags/index.html">Tags</a><a href="../../../glossary.html">Glossary</a></div><div class="side-h">Domains</div><ul class="side-doms"><li><a href="../../../01-marketing/index.html" data-dom="0"><span class="dot d0"></span>Marketing</a></li><li><a href="../../../02-pet-grooming/index.html" data-dom="1"><span class="dot d1"></span>Pet grooming business</a></li><li><a href="../../../03-pet-marketing/index.html" data-dom="2"><span class="dot d2"></span>Pet marketing</a></li><li><a href="../../../04-ai/index.html" data-dom="3"><span class="dot d3"></span>AI for groomers</a></li><li><a href="../../../05-lead-conversion/index.html" data-dom="4"><span class="dot d4"></span>Lead conversion</a></li><li><a href="../../../06-skills/index.html" data-dom="5"><span class="dot d5"></span>AI agent skills</a></li><li><a href="../../../07-community-insights/index.html" data-dom="6"><span class="dot d6"></span>Community insights</a></li><li><a href="../../../08-industry-data/index.html" data-dom="7"><span class="dot d7"></span>Industry data</a></li></ul><div id="nav-tree"></div></nav>
+<main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../../index.html">Home</a> <span class="sep">›</span> <a href="../../index.html">AI for groomers</a> <span class="sep">›</span> <a href="../index.html">AI × pet marketing</a> <span class="sep">›</span> <a href="index.html">Personalized pet-owner messaging with AI</a> <span class="sep">›</span> <span>Prompts and templates for personalized pet-owner messages</span></nav><article class="doc"><header class="doc-head"><div class="kicker"><span class="dot d3"></span>AI for groomers · <a href="index.html">Personalized pet-owner messaging with AI</a></div><h1>Prompts and templates for personalized pet-owner messages</h1><div class="chips"><a class="chip lever-retention" href="../../../tags/lever-retention.html">retention</a><a class="chip biz" href="../../../tags/business-salon.html">salon</a><a class="chip biz" href="../../../tags/business-mobile.html">mobile</a><a class="chip biz" href="../../../tags/business-home-based.html">home-based</a><a class="chip biz" href="../../../tags/business-multi-location.html">multi-location</a></div></header><p class="act-line"><a href="../../../before-you-act.html">Before you act</a>: these rules override this page. No vet, lawyer or insurer has reviewed this content. <span class="act-scripts">Scripts on this page are reference only. Use the <a href="../../../master-scripts.html">master scripts</a> with real clients.</span></p><aside class="act-box" aria-label="Rules that apply to this page"><div class="act-h">Rules for this topic</div><ul><li><a class="act-n" href="../../../before-you-act.html#rule-31" title="Rule 31">31</a><span><strong>Client data:</strong> do not paste names, phone numbers or addresses into an AI tool that you have not approved for client data.</span></li><li><a class="act-n" href="../../../before-you-act.html#rule-32" title="Rule 32">32</a><span><strong>AI and automation:</strong> no tool diagnoses a pet, charges a fee or promises payment without a person deciding.</span></li></ul></aside><div class="prose"><p>Seven prompts that cover the whole job, then a merge-field reference and a starter set of finished templates. The prompts work in any current general-purpose assistant (ChatGPT, Claude, Gemini). The broader collection is in <a href="../../prompt-library/index.html">Prompt library - copy-paste prompts for groomers, organized by job to be done</a>; rebooking and win-back wording is in <a href="../ai-rebooking-and-winback/message-templates.html">Rebooking and win-back message templates (SMS, email, prompts)</a>.</p>
+<p>Two standing rules:</p>
+<ul>
+<li><strong>Keep client contact details out of consumer chatbots.</strong> The model needs pet name, coat group, age and visit history. It does not need phone numbers, emails, surnames or addresses. See <a href="../../risks-and-compliance/privacy-and-client-data.html">Privacy law and client data - what a groomer may put into AI tools</a>.</li>
+<li><strong>Do arithmetic outside the model.</strong> Ages, weeks since last groom and suggested dates are calculated in the spreadsheet or the software and passed in as values.</li>
+</ul>
+<aside class="safety" aria-label="Safety first"><p><strong>Safety first, on every script, price and time below.</strong> A hurt or unwell pet: vet now, no slot, no waiting for a callback. A mat circling a leg, tail, ear or neck, or sores, swelling, a bad smell or maggots: vet first, no clipping. Before you give a time, ask a new pet's owner about bites, health, age and vaccines; ask a regular, "Any change in health, or any bite, since last time?" A bite that broke skin: refer to a vet clinic that grooms. A serious health problem: the vet's OK first. No clear answer: no time yet. Voicemails, automatic texts, forms, booking pages and AI tools must say or ask this themselves. More: <a href="../../../before-you-act.html">rules for every page</a>.</p></aside>
+<h2 id="prompt-1-build-the-voice-card">Prompt 1: build the voice card</h2>
+<pre><code>I run [shop name], a [salon / mobile / home-based] dog grooming business in [city].
+Below are 8 text messages I wrote to clients myself, and 3 marketing messages I dislike.
+
+Write a voice card I can paste into future requests. Include:
+- 3 sentences describing how we sound
+- sentence-length and message-length limits
+- 10 words or phrases we use
+- 15 words or phrases we never use
+- how we open and how we sign off
+- 3 of my own messages as reference examples (pick the best three)
+Keep it under 200 words. Do not add traits that are not visible in my messages.
+
+MESSAGES I WROTE:
+[paste, client names and numbers removed]
+MESSAGES I DISLIKE:
+[paste]</code></pre>
+<h2 id="prompt-2-template-variant-generator">Prompt 2: template variant generator</h2>
+<pre><code>[paste VOICE CARD]
+
+Write 6 versions of a [text / email] for this trigger.
+
+TRIGGER: [e.g. spring de-shed, 3 weeks before peak shedding]
+SEGMENT: coat group [double-heavy]; life stage [adult]
+APPROVED FACTS (use only these, add no others):
+- [the undercoat releases in spring and fall]
+- [a de-shed blow-out removes most loose undercoat in one visit]
+OFFER OR ASK: [book a de-shed package; two open weeks: Mar 9, Mar 16]
+MERGE FIELDS AVAILABLE: {{owner_first}} {{pet_name}} {{breed}} {{groomer}} {{interval_weeks}} {{slot_1}} {{slot_2}}
+
+Rules:
+- If it invites a booking, ask "Any health change or bite since last time?"
+- Text: under 280 characters before the opt-out line. Email: under 110 words plus a subject line under 45 characters,
+  ending with [POSTAL ADDRESS] and [UNSUBSCRIBE LINK].
+- Use {{pet_name}} once or twice. Use {{breed}} at most once, and write the sentence so it still reads
+  correctly if {{breed}} is blank.
+- One specific observation, one ask. End with a question the client can answer with yes or a time.
+- No health claims, no blame, no fake urgency.
+- Name the shop in every text. End each text with: Reply STOP to opt out.
+- Make the 6 versions different in opening and angle, not just word swaps.
+- 2 versions in "plain" register, 3 "warm", 1 "playful".</code></pre>
+<h2 id="prompt-3-qa-checker">Prompt 3: QA checker</h2>
+<p>Run every draft through this before it enters the library. A second model (or a fresh chat) catches more than the one that wrote it.</p>
+<pre><code>You are reviewing marketing messages for a dog groomer before they are sent to clients.
+For each message below, answer in a table with columns:
+message #, pass/fail, problem, suggested fix.
+
+Fail a message if it:
+1. states or implies a medical fact, diagnosis, prevention or treatment
+2. blames the owner (matting, lateness, brushing)
+3. contains urgency that is not a verifiable fact
+4. would read wrongly if a merge field were blank, or if the pet's name were 2 letters or 25 letters
+5. could hurt if the pet were elderly, ill or recently deceased
+6. uses more than one exclamation mark or more than one emoji
+7. is a text over 300 characters, or lacks the business name or the opt-out line; or is an email
+   without a postal address and unsubscribe link
+8. mentions a detail the client might not expect us to know or use
+9. contains a fact that is not in the APPROVED FACTS list below
+10. sounds like an advertisement rather than a person
+11. offers a visit, a time or a booking link without asking "Any health change or bite since last time?"
+
+APPROVED FACTS: [paste]
+MESSAGES: [paste]</code></pre>
+<h2 id="prompt-4-batch-writer-for-a-small-segment">Prompt 4: batch writer for a small segment</h2>
+<p>For the rare case where a short personal line per pet is worth it, such as a 30-dog "we miss you" list or a senior check-in. The output is a draft for the groomer to read, not an auto-send.</p>
+<pre><code>[paste VOICE CARD]
+
+Below is a CSV: pet_id, pet_name, breed, coat_group, age_years, weeks_since_last_groom,
+usual_groomer, last_groomer_note, tone.
+For each row write ONE text under 260 characters that:
+- opens with the owner greeting placeholder {{owner_first}}
+- includes one detail drawn only from that row
+- asks to book, offering {{slot_1}} or {{slot_2}}
+- asks "Any health change or bite since last time?"
+- matches the row's tone (plain / warm / playful)
+- names [Shop] and ends with "Reply STOP to opt out" (not counted in the 260)
+Apart from that question, never mention health, weight, behaviour problems or anything negative from the note.
+If the note contains nothing usable, write a simple friendly message with no detail.
+Return CSV: pet_id, message, detail_used.
+
+[paste rows without contact details]</code></pre>
+<p>The <code>detail_used</code> column lets you scan what the model picked. Before you paste, keep only pets with status = active and owners who agreed to marketing texts and have not opted out; check again just before sending. Delete any row where the detail is something the client would not want repeated ("bit the dryer hose").</p>
+<h2 id="prompt-5-tone-register-from-inbound-texts">Prompt 5: tone register from inbound texts</h2>
+<pre><code>For each client below I list their last 5 texts to us.
+Classify the client as playful, warm or plain for how they like to be written to.
+playful = uses emoji, pet-voice, jokes. plain = very short, no pleasantries. warm = everything else.
+If unsure, say warm. Return: client_id, register, one-phrase reason.
+[paste client_id + texts, no names or numbers]</code></pre>
+<h2 id="prompt-6-seasonal-angle-from-this-weeks-weather">Prompt 6: seasonal angle from this week's weather</h2>
+<pre><code>[paste VOICE CARD]
+Location: [city, state]. Forecast for the next 7 days: [paste].
+My open capacity next week: [e.g. Tue and Wed afternoons].
+Coat groups on my books and counts: [clip-curly 310, clip-silky 190, double-medium 180, ...]
+
+Suggest the single best segment to message this week and why, in two sentences.
+Then write 3 text versions for that segment using only general coat-care facts a groomer
+would be comfortable saying to a client's face. No medical claims. If a text invites a booking, ask
+"Any health change or bite since last time?" Under 280 characters, naming
+[Shop], then "Reply STOP to opt out".
+If nothing in the forecast is a real reason to message, say so and suggest nothing.</code></pre>
+<p>The last line matters. Without it the model will always invent a reason.</p>
+<h2 id="prompt-7-turn-a-groomers-voice-note-into-a-client-note-and-profile-update">Prompt 7: turn a groomer's voice note into a client note and profile update</h2>
+<pre><code>Groomer's dictated note after today's groom: "[paste transcript]"
+If the note mentions an injury, bleeding, a squinting or injured eye, trouble breathing,
+collapse, a seizure, being unable to stand, pale or blue gums, a swollen belly, overheating or sudden lameness,
+return only: "STOP. CARE AND A VET FIRST, THEN PHONE THE OWNER." Write no text.
+Otherwise return two things.
+A) A 2-3 sentence pickup text to the owner in our voice: what we did, one nice observation,
+   and anything they should watch, phrased as "we noticed... worth showing your vet" if it is health-related.
+   Use only what the note says; add no observation or cause of your own.
+B) Profile updates as field: value pairs, only for these fields: usual_style, skin_or_coat_flags,
+   behaviour_flags, matting_history, lifestyle. Only include a field if the note clearly supports it.
+[paste VOICE CARD]</code></pre>
+<p>Any sign in that list means care and a vet at once, then phoning the owner, before opening this prompt. The groomer reads both parts before the text goes out or the record changes. This is where most profile data should come from over time. Records and client-communication detail: <a href="../../ai-x-pet-grooming/ai-client-communication-and-records/index.html">AI for client communication and grooming records</a>.</p>
+<h2 id="merge-field-reference">Merge-field reference</h2>
+<div class="table-wrap"><table><thead><tr><th>Field</th><th>Source</th><th>Fallback if blank</th></tr></thead><tbody><tr><td>{{owner_first}}</td><td>household</td><td>"Hi there" (rewrite the opener; never "Hi ,")</td></tr><tr><td>{{pet_name}}</td><td>pet</td><td>none: do not send</td></tr><tr><td>{{breed}}</td><td>pet</td><td>drop the clause; use "{{pet_name}}'s coat"</td></tr><tr><td>{{groomer}}</td><td>pet.usual_groomer</td><td>"the team at [shop]"</td></tr><tr><td>{{age}} / {{age_months}}</td><td>calculated</td><td>use the no-age version</td></tr><tr><td>{{interval_weeks}}</td><td>pet</td><td>use the no-interval version</td></tr><tr><td>{{weeks_since}}, {{actual_weeks}}</td><td>calculated</td><td>none: skip trigger</td></tr><tr><td>{{slot_1}}, {{slot_2}}</td><td>calendar, set at send time</td><td>"this week or next"</td></tr><tr><td>{{birthday_short}}</td><td>pet, formatted "March 14"</td><td>"this month"</td></tr><tr><td>{{years_home}}</td><td>calculated from gotcha date</td><td>drop the number</td></tr></tbody></table></div>
+<p>Test every template with the worst record you have before it goes live.</p>
+<h2 id="starter-templates">Starter templates</h2>
+<p>Bracketed shop name; edit to your voice. Marketing texts go only to clients with written opt-in who have not opted out, 10 am to 7 pm, Monday to Saturday, no legal holidays. Marketing emails also need your postal address and an unsubscribe link.</p>
+<p><strong>Summer length (clip coats, text)</strong></p>
+<blockquote><p>Hi {{owner_first}}, {{groomer}} at [Shop]. Warm weather's coming and {{pet_name}}'s next groom is the one that sets her summer length. Short and cool, or keep some fluff? Tell me and I'll note it. I have {{slot_1}} or {{slot_2}}. Any health change or bite since last time? Reply STOP to opt out.</p></blockquote>
+<p><strong>Winter matting (clip-curly, text)</strong></p>
+<blockquote><p>Hi {{owner_first}}, it's {{groomer}} at [Shop]. Sweater and harness season is when {{pet_name}}'s coat mats fastest, right where they rub. A brush-out bath at the halfway mark keeps the length. Want me to add one on {{slot_1}}? Any health change or bite since last time? Reply STOP to opt out.</p></blockquote>
+<p><strong>Interval check (text)</strong></p>
+<blockquote><p>Hi {{owner_first}}, {{groomer}} at [Shop]. {{pet_name}}'s last few visits have been about {{actual_weeks}} weeks apart. Every {{interval_weeks}} weeks would mean easier grooms and more length. Shall I set up the next two? Any health change or bite since last time? Reply STOP to opt out.</p></blockquote>
+<p><strong>Senior comfort (email)</strong></p>
+<blockquote><p>Subject: A gentler groom for {{pet_name}}</p>
+<p>Hi {{owner_first}},</p>
+<p>{{pet_name}} has been coming to us for a while now, and at this stage we like to adjust a few things: a morning slot when it's quiet, a non-slip mat, warm towel drying instead of the loud dryer where we can, and breaks whenever needed. It takes a little longer and there's no rush.</p>
+<p>If there's anything new we should know, such as stiffness or a change in hearing or sight, just reply and tell us.</p>
+<p>{{groomer}}, [Shop] | [POSTAL ADDRESS] | [UNSUBSCRIBE LINK]</p></blockquote>
+<p><strong>Swimmer (lifestyle = swims, text)</strong></p>
+<blockquote><p>Hi {{owner_first}}, [Shop] here. Lake season. A rinse-and-dry bath after a few swims keeps {{pet_name}}'s coat from going dull and gets the ears properly dry. Quick 40-minute visit. Want {{slot_1}}? Any health change or bite since last time? Reply STOP to opt out.</p></blockquote>
+<p><strong>Storm reschedule (transactional, text)</strong></p>
+<blockquote><p>Hi {{owner_first}}, [Shop] here. With tomorrow's storm we're moving {{pet_name}}'s groom so nobody is driving in it. {{groomer}} can do {{slot_1}} or {{slot_2}}. Which works, and any health change or bite since last time?</p></blockquote>
+<p><strong>New-client first-visit follow-up (transactional plus one question)</strong></p>
+<blockquote><p>Hi {{owner_first}}, {{groomer}} at [Shop]. Thanks for bringing {{pet_name}} in today. One thing for our notes: when's the birthday, or the day you brought {{pet_name}} home? We like to do a little something.</p></blockquote>
+<p>Birthday, gotcha-day, de-shed, holiday pre-book and puppy coat-change scripts are in their own files: <a href="birthday-and-gotcha-day.html">Birthday and gotcha-day messages for grooming clients</a>, <a href="seasonal-and-weather-triggers.html">Seasonal and weather-triggered messages by coat type</a>, <a href="breed-specific-content.html">Breed- and coat-specific message content</a>.</p>
+<h2 id="email-subject-lines-that-use-the-pet">Email subject lines that use the pet</h2>
+<p>A first name on its own does little for opens, according to Klaviyo's guidance on subject-line testing; richer, relevant variables do more (<a href="https://www.klaviyo.com/blog/subject-line-tests-with-emojis-and-personalization" class="ext" target="_blank" rel="noopener noreferrer">Klaviyo</a>). For a groomer the richer variable is the pet.</p>
+<ul>
+<li>"{{pet_name}}'s summer cut"</li>
+<li>"Before {{pet_name}}'s undercoat lands on the couch"</li>
+<li>"{{pet_name}} turns {{age}} next week"</li>
+<li>"Two holiday dates for {{pet_name}}"</li>
+<li>"What we noticed about {{pet_name}}'s coat"</li>
+</ul>
+<h2 id="how-a-groomer-makes-money-with-this">How a groomer makes money with this</h2>
+<ul>
+<li>Build the voice card with Prompt 1 from eight of your own texts. Ten minutes.</li>
+<li>Generate six versions of your next seasonal message with Prompt 2, run Prompt 3 on them, keep the two best.</li>
+<li>Use Prompt 7 on dictated groomer notes from tomorrow. It produces the pickup text and fills the profile at the same time.</li>
+<li>Use Prompt 4 only for small, high-value lists, and read every line before sending.</li>
+<li>Test each template against a blank-breed record, a long pet name and a two-pet household before it goes live.</li>
+<li>Keep the approved-facts list short and groomer-checked; it is what stops the model inventing breed advice.</li>
+</ul></div></article><section class="sec"><h2 id="related">Related</h2><ul class="cards"><li><a href="index.html"><span class="c-title"><span class="dot d3"></span>Personalized pet-owner messaging with AI</span><span class="c-meta">AI for groomers</span><span class="c-sum">Personalized pet-owner messaging means every text or email a grooming business sends is built from what it knows about one specific animal: name…</span></a></li><li><a href="tone-for-pet-parents.html"><span class="c-title"><span class="dot d3"></span>Tone of voice for messages to pet parents</span><span class="c-meta">AI for groomers · Personalized pet-owner messaging with AI</span><span class="c-sum">AI makes it cheap to write a thousand messages. It also makes it easy to send a thousand messages that sound like a chatbot who loves exclamation…</span></a></li><li><a href="breed-specific-content.html"><span class="c-title"><span class="dot d3"></span>Breed- and coat-specific message content</span><span class="c-meta">AI for groomers · Personalized pet-owner messaging with AI</span><span class="c-sum">The goal of breed-specific content is one thing: the owner reads the message and thinks &quot;they know my dog&quot;.</span></a></li><li><a href="birthday-and-gotcha-day.html"><span class="c-title"><span class="dot d3"></span>Birthday and gotcha-day messages for grooming clients</span><span class="c-meta">AI for groomers · Personalized pet-owner messaging with AI</span><span class="c-sum">A birthday message is the easiest personalized trigger to run: one date field, one template, sent forever.</span></a></li><li><a href="seasonal-and-weather-triggers.html"><span class="c-title"><span class="dot d3"></span>Seasonal and weather-triggered messages by coat type</span><span class="c-meta">AI for groomers · Personalized pet-owner messaging with AI</span><span class="c-sum">Season and weather change what a coat needs, and the owner can see it: hair on the couch, mud on the floor, a dog panting in July.</span></a></li><li><a href="../ai-rebooking-and-winback/message-templates.html"><span class="c-title"><span class="dot d3"></span>Rebooking and win-back message templates (SMS, email, prompts)</span><span class="c-meta">AI for groomers · AI rebooking and win-back</span><span class="c-sum">Copy, paste, replace the [BRACKETS]. Templates are lettered in the order a client would meet them.</span></a></li><li><a href="../../prompt-library/index.html"><span class="c-title"><span class="dot d3"></span>Prompt library - copy-paste prompts for groomers, organized by job to be done</span><span class="c-meta">AI for groomers</span><span class="c-sum">This is the master collection of copy-paste prompts for a grooming business: 113 numbered prompts plus a handful of business-type variants, each…</span></a></li><li><a href="../../ai-x-marketing/generative-copywriting/index.html"><span class="c-title"><span class="dot d3"></span>Generative copywriting for groomers</span><span class="c-meta">AI for groomers</span><span class="c-sum">Generative copywriting means using a large language model (ChatGPT, Claude, Gemini, or the AI writer inside your email or grooming software) to draft…</span></a></li><li><a href="../../risks-and-compliance/privacy-and-client-data.html"><span class="c-title"><span class="dot d3"></span>Privacy law and client data - what a groomer may put into AI tools</span><span class="c-meta">AI for groomers · AI risks and compliance for grooming businesses</span><span class="c-sum">A grooming client list holds names, mobile numbers, emails, home addresses, payment history and, for mobile groomers, gate codes and notes on when…</span></a></li><li><a href="../../../03-pet-marketing/reminders-email-sms-winback/rebook-nudge-templates.html"><span class="c-title"><span class="dot d2"></span>Rebook nudge timing and templates (the &quot;time to book&quot; message)</span><span class="c-meta">Pet marketing · Reminders, email, SMS and win-back for grooming businesses</span><span class="c-sum">A rebook nudge goes to a client who is not lapsed yet: the dog is coming due and nothing is on the calendar.</span></a></li><li><a href="../../../05-lead-conversion/pet-industry-specifics/grooming-scripts-and-templates/index.html"><span class="c-title"><span class="dot d4"></span>Grooming scripts and templates — the copy-paste library</span><span class="c-meta">Lead conversion</span><span class="c-sum">Default rules (deposit, holds, reply times, follow-up): see the one-page house rules. Leads in another language: Spanish, French in Quebec.</span></a></li><li><a href="../../../06-skills/email-and-sms/index.html"><span class="c-title"><span class="dot d5"></span>Email and SMS skills</span><span class="c-meta">AI agent skills</span><span class="c-sum">AI agent skills and connectors for owned messaging: email sequences and newsletters, text-message (SMS, MMS, WhatsApp) marketing, deliverability, and…</span></a></li></ul></section><section class="sec"><h2 id="linked-from">Linked from <span class="count">10</span></h2><ul class="backlinks"><li><span class="dot d3"></span><a href="birthday-and-gotcha-day.html">Birthday and gotcha-day messages for grooming clients</a> <span class="muted">Personalized pet-owner messaging with AI</span></li><li><span class="dot d3"></span><a href="breed-specific-content.html">Breed- and coat-specific message content</a> <span class="muted">Personalized pet-owner messaging with AI</span></li><li><span class="dot d3"></span><a href="playbook.html">Four-week playbook to launch personalized pet-owner messaging</a> <span class="muted">Personalized pet-owner messaging with AI</span></li><li><span class="dot d3"></span><a href="../ai-pet-lifecycle-marketing/prompts-and-templates.html">Lifecycle marketing prompts and templates — copy-paste set</a> <span class="muted">AI pet lifecycle marketing</span></li><li><span class="dot d3"></span><a href="mistakes-and-failure-modes.html">Mistakes and failure modes in personalized pet-owner messaging</a> <span class="muted">Personalized pet-owner messaging with AI</span></li><li><span class="dot d3"></span><a href="index.html">Personalized pet-owner messaging with AI</a></li><li><span class="dot d3"></span><a href="../big-players-ai/prompts-and-templates.html">Prompts and templates for copying big-player AI moves at shop scale</a> <span class="muted">Big players and AI</span></li><li><span class="dot d3"></span><a href="seasonal-and-weather-triggers.html">Seasonal and weather-triggered messages by coat type</a> <span class="muted">Personalized pet-owner messaging with AI</span></li><li><span class="dot d3"></span><a href="tone-for-pet-parents.html">Tone of voice for messages to pet parents</a> <span class="muted">Personalized pet-owner messaging with AI</span></li><li><span class="dot d-1"></span><a href="../../../hubs/ai.html">Use AI in a grooming business</a></li></ul></section><nav class="prevnext"><a class="prev" href="playbook.html"><span>← Previous in Personalized pet-owner messaging with AI</span>Four-week playbook to launch personalized pet-owner messaging</a><a class="next" href="tools-and-vendors.html"><span>Next in Personalized pet-owner messaging with AI →</span>Tools and vendors for personalized pet-owner messaging (as of Dec 2026)</a></nav></main>
+<aside class="rail"><div class="panel meta"><div class="panel-h">About this entry</div><dl><dt>Domain</dt><dd><span class="dot d3"></span><a href="../../index.html">AI for groomers</a></dd><dt>Type</dt><dd><a href="index.html">Personalized pet-owner messaging with AI</a></dd><dt>Angle</dt><dd><a href="../../../tags/angle-prompts-and-templates.html">prompts-and-templates</a></dd><dt>Applies to</dt><dd><a class="chip biz" href="../../../tags/business-salon.html">salon</a> <a class="chip biz" href="../../../tags/business-mobile.html">mobile</a> <a class="chip biz" href="../../../tags/business-home-based.html">home-based</a> <a class="chip biz" href="../../../tags/business-multi-location.html">multi-location</a></dd><dt>Revenue lever</dt><dd><a class="chip lever-retention" href="../../../tags/lever-retention.html">retention</a></dd><dt>Sourcing</dt><dd>model-knowledge</dd><dt>Last updated</dt><dd>2026-12-24</dd><dt>Length</dt><dd>1995 words · 9 min read</dd></dl></div><div class="panel"><div class="panel-h">Neighbourhood <span class="muted">(13 links out, 10 in)</span></div><canvas id="local-graph" class="local-graph" height="230" aria-label="Graph of linked pages"></canvas><script type="application/json" id="local-graph-data">{"n":[["Prompts and templates for personalized pet-owner messages","",3,1],["Birthday and gotcha-day messages for grooming clients","birthday-and-gotcha-day.html",3,0],["Breed- and coat-specific message content","breed-specific-content.html",3,0],["Personalized pet-owner messaging with AI","index.html",3,0],["Seasonal and weather-triggered messages by coat type","seasonal-and-weather-triggers.html",3,0],["Tone of voice for messages to pet parents","tone-for-pet-parents.html",3,0],["Rebook nudge timing and templates (the \"time to book\" message)","../../../03-pet-marketing/reminders-email-sms-winback/rebook-nudge-templates.html",2,0],["Generative copywriting for groomers","../../ai-x-marketing/generative-copywriting/index.html",3,0],["Rebooking and win-back message templates (SMS, email, prompts)","../ai-rebooking-and-winback/message-templates.html",3,0],["Prompt library - copy-paste prompts for groomers, organized by job to be done","../../prompt-library/index.html",3,0],["Privacy law and client data - what a groomer may put into AI tools","../../risks-and-compliance/privacy-and-client-data.html",3,0],["Grooming scripts and templates \u2014 the copy-paste library","../../../05-lead-conversion/pet-industry-specifics/grooming-scripts-and-templates/index.html",4,0],["Email and SMS skills","../../../06-skills/email-and-sms/index.html",5,0],["AI for client communication and grooming records","../../ai-x-pet-grooming/ai-client-communication-and-records/index.html",3,0],["Lifecycle marketing prompts and templates \u2014 copy-paste set","../ai-pet-lifecycle-marketing/prompts-and-templates.html",3,0],["Prompts and templates for copying big-player AI moves at shop scale","../big-players-ai/prompts-and-templates.html",3,0],["Mistakes and failure modes in personalized pet-owner messaging","mistakes-and-failure-modes.html",3,0]],"e":[[0,1],[0,2],[0,3],[0,4],[0,5],[0,6],[0,7],[0,8],[0,9],[0,10],[0,11],[0,12],[0,13],[0,14],[0,15],[0,16],[1,3],[1,5],[2,4],[2,3],[3,1],[3,4],[3,2],[3,5],[3,16],[3,10],[3,7],[4,3],[4,2],[5,3],[5,16],[5,2],[5,7],[5,11],[7,3],[7,9],[7,11],[8,5],[9,7],[9,3],[9,11],[13,9],[13,11],[13,10],[14,10],[14,11]]}</script></div><div class="panel toc"><div class="panel-h">On this page</div><ul><li class="l2"><a href="#prompt-1-build-the-voice-card">Prompt 1: build the voice card</a></li><li class="l2"><a href="#prompt-2-template-variant-generator">Prompt 2: template variant generator</a></li><li class="l2"><a href="#prompt-3-qa-checker">Prompt 3: QA checker</a></li><li class="l2"><a href="#prompt-4-batch-writer-for-a-small-segment">Prompt 4: batch writer for a small segment</a></li><li class="l2"><a href="#prompt-5-tone-register-from-inbound-texts">Prompt 5: tone register from inbound texts</a></li><li class="l2"><a href="#prompt-6-seasonal-angle-from-this-weeks-weather">Prompt 6: seasonal angle from this week&#x27;s weather</a></li><li class="l2"><a href="#prompt-7-turn-a-groomers-voice-note-into-a-client-note-and-profile-update">Prompt 7: turn a groomer&#x27;s voice note into a client note and profile update</a></li><li class="l2"><a href="#merge-field-reference">Merge-field reference</a></li><li class="l2"><a href="#starter-templates">Starter templates</a></li><li class="l2"><a href="#email-subject-lines-that-use-the-pet">Email subject lines that use the pet</a></li><li class="l2"><a href="#how-a-groomer-makes-money-with-this">How a groomer makes money with this</a></li></ul></div><div class="panel"><div class="panel-h">More in this type</div><ul class="entry-list"><li><a href="numbers-and-benchmarks.html">Numbers, benchmarks and metrics for personalized pet-owner messaging</a> <span class="muted">retention</span></li><li><a href="revenue-impact.html">Revenue impact of personalized pet-owner messaging, by business type</a> <span class="muted">retention</span></li><li><a href="pet-profile-data-model.html">The pet profile data model that makes personalization possible</a> <span class="muted">retention</span></li><li><a href="birthday-and-gotcha-day.html">Birthday and gotcha-day messages for grooming clients</a> <span class="muted">retention</span></li><li><a href="seasonal-and-weather-triggers.html">Seasonal and weather-triggered messages by coat type</a> <span class="muted">capacity</span></li><li><a href="breed-specific-content.html">Breed- and coat-specific message content</a> <span class="muted">retention</span></li><li><a href="tone-for-pet-parents.html">Tone of voice for messages to pet parents</a> <span class="muted">retention</span></li><li><a href="playbook.html">Four-week playbook to launch personalized pet-owner messaging</a> <span class="muted">retention</span></li><li class="current"><a href="prompts-and-templates.html">Prompts and templates for personalized pet-owner messages</a> <span class="muted">retention</span></li><li><a href="tools-and-vendors.html">Tools and vendors for personalized pet-owner messaging (as of Dec 2026)</a> <span class="muted">cost</span></li><li><a href="mistakes-and-failure-modes.html">Mistakes and failure modes in personalized pet-owner messaging</a> <span class="muted">retention</span></li></ul><div class="more"><a href="index.html">All 11 entries in this type →</a></div></div><div class="panel"><div class="panel-h">Same revenue lever: retention</div><ul class="entry-list"><li><a href="../../risks-and-compliance/tcpa-and-ai-calls-texts.html">TCPA, AI voice calls and texting rules for groomers (status as of Dec 2026)</a> <span class="muted">AI risks and compliance for grooming businesses · retention</span></li><li><a href="../../ai-x-marketing/ai-crm-and-marketing-automation/prompts-and-templates.html">Prompts and templates for AI-assisted CRM work — flows, list cleaning, segments, reviews</a> <span class="muted">AI CRM and marketing automation for groomers · retention</span></li><li><a href="../../ai-x-marketing/ai-personalization-and-segmentation/index.html">AI personalization and segmentation</a> <span class="muted">retention</span></li><li><a href="../ai-rebooking-and-winback/index.html">AI rebooking and win-back</a> <span class="muted">retention</span></li><li><a href="../../prompt-library/client-communication-prompts.html">Client communication prompts - inquiries, policies, hard conversations and follow-up</a> <span class="muted">Prompt library - copy-paste prompts for groomers, organized by job to be done · retention</span></li><li><a href="../../../03-pet-marketing/rebooking-and-retention/index.html">Rebooking and Retention</a> <span class="muted">retention</span></li><li><a href="../../ai-x-marketing/ai-crm-and-marketing-automation/index.html">AI CRM and marketing automation for groomers</a> <span class="muted">retention</span></li><li><a href="../../ai-x-marketing/predictive-analytics-and-churn/prompts-and-templates.html">Prompts and templates for client prediction with an LLM</a> <span class="muted">Predictive analytics and churn · retention</span></li></ul><div class="more"><a href="../../../tags/lever-retention.html">All retention entries →</a></div></div></aside>
+</div>
+<footer class="foot">Pet Grooming Growth Wiki · built 2026-12-24 · <a href="../../../about/conventions.html">about the source format</a></footer>
+<script src="../../../assets/nav.js"></script><script src="../../../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+.claude/
+wiki-tools/.cache/
+wiki/.wiki-build
+# Internal working files: contain local paths or session details
+SUPERVISOR.md
+_agent-brief.md
+wiki/**/agent-brief.html
+# Held back until the owner confirms it may be public
+deliverables/

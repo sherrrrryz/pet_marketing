@@ -1,0 +1,1 @@
+__wikiShard("lg",{"lgbtq":[1527,1]});

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build-vs-buy prompts and templates - decision prompt, cost calculator, project brief, request for quotes, acceptance test, vendor emails · Pet Grooming Growth Wiki</title>
+<meta name="description" content="Copy-paste material for the decisions in this folder. Prompts work in any general assistant (ChatGPT, Claude, Gemini). Replace bracketed text.">
+<script>try{var t=localStorage.getItem("wiki-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="page-doc" data-root="../../" data-url="04-ai/build-vs-buy/prompts-and-templates.html">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar"><button id="menu-btn" class="icon-btn" aria-label="Menu">☰</button><a class="brand" href="../../index.html"><span class="paw">🐾</span><span>Pet Grooming Growth Wiki</span></a><div class="search"><input id="q" type="search" placeholder="Search the wiki  ( / )" autocomplete="off" aria-label="Search"><div id="q-results" class="q-results" hidden></div></div><a class="top-link" href="../../graph.html">Graph</a><button id="theme-btn" class="icon-btn" aria-label="Toggle theme" title="Toggle light / dark">◐</button></header>
+<div class="layout">
+<nav id="sidebar" class="sidebar" aria-label="Site"><div class="side-links"><a href="../../index.html">Home</a><a href="../../before-you-act.html">Before you act</a><a href="../../master-scripts.html">Master scripts</a><a href="../../start-here.html">Start here</a><a href="../../hubs/index.html">Playbooks by goal</a><a href="../../08-industry-data/key-numbers.html">Key numbers</a><a href="../../graph.html">Knowledge graph</a><a href="../../a-z.html">A–Z index</a><a href="../../tags/index.html">Tags</a><a href="../../glossary.html">Glossary</a></div><div class="side-h">Domains</div><ul class="side-doms"><li><a href="../../01-marketing/index.html" data-dom="0"><span class="dot d0"></span>Marketing</a></li><li><a href="../../02-pet-grooming/index.html" data-dom="1"><span class="dot d1"></span>Pet grooming business</a></li><li><a href="../../03-pet-marketing/index.html" data-dom="2"><span class="dot d2"></span>Pet marketing</a></li><li><a href="../../04-ai/index.html" data-dom="3"><span class="dot d3"></span>AI for groomers</a></li><li><a href="../../05-lead-conversion/index.html" data-dom="4"><span class="dot d4"></span>Lead conversion</a></li><li><a href="../../06-skills/index.html" data-dom="5"><span class="dot d5"></span>AI agent skills</a></li><li><a href="../../07-community-insights/index.html" data-dom="6"><span class="dot d6"></span>Community insights</a></li><li><a href="../../08-industry-data/index.html" data-dom="7"><span class="dot d7"></span>Industry data</a></li></ul><div id="nav-tree"></div></nav>
+<main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">Home</a> <span class="sep">›</span> <a href="../index.html">AI for groomers</a> <span class="sep">›</span> <a href="index.html">Build vs buy</a> <span class="sep">›</span> <span>Build-vs-buy prompts and templates - decision prompt, cost calculator, project brief, request for quotes, acceptance test, vendor emails</span></nav><article class="doc"><header class="doc-head"><div class="kicker"><span class="dot d3"></span>AI for groomers · <a href="index.html">Build vs buy</a></div><h1>Build-vs-buy prompts and templates - decision prompt, cost calculator, project brief, request for quotes, acceptance test, vendor emails</h1><div class="chips"><a class="chip lever-cost" href="../../tags/lever-cost.html">cost</a><a class="chip biz" href="../../tags/business-salon.html">salon</a><a class="chip biz" href="../../tags/business-mobile.html">mobile</a><a class="chip biz" href="../../tags/business-home-based.html">home-based</a><a class="chip biz" href="../../tags/business-multi-location.html">multi-location</a></div></header><p class="act-line"><a href="../../before-you-act.html">Before you act</a>: these rules override this page. No vet, lawyer or insurer has reviewed this content. <span class="act-scripts">Scripts on this page are reference only. Use the <a href="../../master-scripts.html">master scripts</a> with real clients.</span></p><aside class="act-box" aria-label="Rules that apply to this page"><div class="act-h">Rules for this topic</div><ul><li><a class="act-n" href="../../before-you-act.html#rule-31" title="Rule 31">31</a><span><strong>Client data:</strong> do not paste names, phone numbers or addresses into an AI tool that you have not approved for client data.</span></li><li><a class="act-n" href="../../before-you-act.html#rule-32" title="Rule 32">32</a><span><strong>AI and automation:</strong> no tool diagnoses a pet, charges a fee or promises payment without a person deciding.</span></li></ul></aside><div class="prose"><p>Copy-paste material for the decisions in this folder. Prompts work in any general assistant (ChatGPT, Claude, Gemini). Replace bracketed text. Vendor-demo questions and trial scripts are in the <a href="../tools-landscape/vendor-evaluation-checklist.html">vendor evaluation checklist</a>; grooming-software switching prompts are in <a href="../ai-x-pet-grooming/grooming-software-ai-features/switching-and-data-export.html">switching and data export</a>; the master collection is the <a href="../prompt-library/index.html">prompt library</a>. Nothing here duplicates those.</p>
+<p>An assistant does not know current vendor prices or your software's features unless you give them or it searches. Treat any price it states as unverified and check the vendor's page.</p>
+<h2 id="1-the-leak-sentence-fill-in-before-anything-else">1. The leak sentence (fill in before anything else)</h2>
+<pre><code>We lose about $_____ per month because _______________________________.
+I measured this by ____________________ over ____ days.
+Software I already pay for: ________________________________________.
+Hours per month I (or a named person) can give to maintaining a fix: ___.</code></pre>
+<p>If the first two lines are blank, stop and measure for 30 days.</p>
+<h2 id="2-build-or-buy-decision-prompt">2. Build-or-buy decision prompt</h2>
+<pre><code>Act as a sceptical operations adviser for a small pet grooming business.
+Help me decide HOW to solve one problem, using this ladder, lowest rung first:
+1 = feature built into software I already pay for
+2 = off-the-shelf subscription tool
+3 = no-code workflow I build myself (Zapier / Make / saved assistant)
+4 = freelancer or agency builds it
+5 = custom software
+
+My business: [home-based solo / mobile van / salon with N groomers / N locations],
+about $[X] revenue a month, [N] grooms a month, average ticket $[X].
+Software I pay for now: [list, with plan names].
+The problem: [leak sentence from above, with the measured number].
+Hours per month someone here can maintain a fix: [N]. Who: [role].
+Budget ceiling: 1.5% of revenue across ALL tools; I currently spend $[X].
+
+Do this:
+1. Ask me up to 5 questions you need answered. Wait for my answers.
+2. For each rung, say in one line whether it could solve this and why or why not.
+   For rung 1, list the exact settings I should look for in my software;
+   do not assume the feature exists - tell me how to check.
+3. Recommend the LOWEST rung that works. Give a 30-day test plan with one
+   number to track.
+4. State what would have to be true for the next rung up to be justified.
+5. List what could go wrong and how I would notice within a day.
+Rules: do not invent prices or product features. Where you are unsure,
+say "check the vendor". Do not recommend anything that texts or calls
+clients without noting that consent rules apply.</code></pre>
+<h2 id="3-three-year-cost-calculator-prompt">3. Three-year cost calculator prompt</h2>
+<pre><code>Calculate the 36-month true cost of each option below and show the working
+in a table. Do not round until the end.
+
+My hourly value: $[40]. Average ticket: $[80]. Contribution margin: [43]% (43 commission salon, 87 van, 94 home).
+Assume subscriptions rise [8]% a year. Add a 10% rebuild allowance to any
+option I build or have built.
+
+Option A: [name]. Subscription $[X]/month. Usage $[X]/month. One-time cash $[X].
+  My setup hours [N]. My hours per month [N].
+Option B: [same fields]
+Option C: [same fields]
+
+Output columns: cash over 36 months | my hours over 36 months | true cost |
+per month | grooms per month to break even | percent of my monthly revenue
+of $[X].
+Then: the monthly value of solving the problem is $[X] (measured). Flag any
+option where value is under 3 times true monthly cost.</code></pre>
+<p>Check its arithmetic on one row by hand; assistants make calculation slips.</p>
+<h2 id="4-feature-request-email-to-your-grooming-software-vendor">4. Feature request email to your grooming software vendor</h2>
+<p>Send this before building or buying. A written "no" or "on a higher plan" is useful information.</p>
+<pre><code>Subject: Feature question from [Business name], account [ID]
+
+Hi,
+
+We are on the [plan] plan. Before we look at outside tools, can you tell me:
+
+1. Does [software] have, on our plan: [missed-call text-back / automatic
+   rebook reminders at a set interval / review requests after checkout /
+   AI message drafting / AI phone answering / a lead form with instant reply]?
+   If it is on a higher plan, which one and at what price?
+2. Is any of this on your roadmap for the next two quarters?
+3. On our plan, can we get data out automatically: a Zapier app, webhooks or
+   an API key? If not, which plan allows it and what does it cost?
+4. Can we schedule an automatic weekly export of clients and appointments?
+
+We would rather use your built-in features than add another tool.
+
+Thanks,
+[Name, phone]</code></pre>
+<h2 id="5-project-brief-for-a-freelancer-the-ten-lines-and-ten-tests">5. Project brief for a freelancer (the ten lines and ten tests)</h2>
+<pre><code>PROJECT BRIEF - [Business name], [city, state]
+
+1. What we are: [3-groomer salon], about [440] grooms a month, open [hours].
+2. The problem: [60 web/Facebook leads a month wait an average of 5 hours
+   for a reply; we book about 1 in 4].
+3. What we want: when a lead form is submitted, within 1 minute (a) text the
+   person our reply below, (b) add a row to our Google Sheet, (c) alert
+   [phone] by text.
+4. Reply text: "Hi [first name], this is [Business]. Thanks for asking about
+   grooming for [pet name]. Please reply with breed, age, any bites or
+   health problems, and whether vaccines are current. We'll text a price
+   range and times. Pet hurt or ill? Call a vet now. Reply STOP to opt out."
+5. Tools we have: [grooming software + plan], [form tool], [phone app],
+   Google Workspace. We will create any new accounts ourselves and add you.
+6. Must not do: no marketing texts beyond this one reply, which goes out at
+   once at any hour because the person has just asked; no second automatic
+   text; nothing that quotes a firm price. The form must say we will reply
+   by text about the request.
+7. If it fails: we get an email within 15 minutes saying which step failed.
+8. Volume: about [60] a month now, up to [200].
+9. Budget and timing: fixed price, [$300-500], live within [10] days.
+10. Handover: one-page diagram, list of accounts, how to pause it, 20-minute
+    recorded walkthrough, 30 days of fixes.
+
+ACCEPTANCE TESTS (all ten must pass)
+1. Normal lead, business hours: text arrives in under 60 seconds.
+2. Lead at 11 pm: the one reply still arrives in under 60 seconds and says
+   when a person will answer; sheet row created at once.
+3. Lead with no phone number: no text attempted; owner alerted; row created.
+4. Phone in a different format, e.g. (555) 123-4567: still works.
+5. Same person submits twice in 10 minutes: one text, two rows flagged duplicate.
+6. Pet name blank: text reads naturally without it.
+7. Person replies STOP: no further texts, even if the form comes in again (owner
+   alerted instead); sheet shows opted out.
+8. Person replies with answers or a question: it reaches our normal
+   inbox/phone, and a person reads it before offering a time.
+9. Form tool is down or the text step errors: failure email arrives.
+10. 20 test leads in 5 minutes: all 20 handled, none lost.</code></pre>
+<p>Change the content for a voice or DM project; keep the ten-line and ten-test shape. Consent wording and quiet hours vary by state: <a href="../risks-and-compliance/tcpa-and-ai-calls-texts.html">TCPA and AI calls</a>.</p>
+<h2 id="6-request-for-quotes-send-to-three-builders">6. Request for quotes (send to three builders)</h2>
+<pre><code>Subject: Fixed-price quote request: [lead form to instant text] for a
+grooming salon
+
+Hi [Name],
+
+Brief and acceptance tests attached. Please reply with:
+1. Fixed price and delivery date.
+2. The platforms you would use and what each will cost us per month at
+   [60] and [200] leads.
+3. Confirmation that everything is built in OUR accounts and that we own it.
+4. One client we can contact whose system you built at least 12 months ago.
+5. What you would do differently from our brief, and why.
+6. Your rate for changes after the 30-day fix period.
+
+Before a larger project we would like to start with a paid 2-3 hour test task.
+We do not need a call before a written quote.
+
+Thanks,
+[Name]</code></pre>
+<h2 id="7-scoring-prompt-for-the-replies">7. Scoring prompt for the replies</h2>
+<pre><code>Here is my project brief and three quotes [paste]. Score each quote 1-5 on:
+answered all six questions; price within budget; our accounts and ownership
+confirmed in plain words; named the platforms and monthly costs; evidence of
+a 12-month-old client system; raised a sensible risk I had not thought of.
+List anything vague, any promise of results without measurement, and any
+sign that the system would live in their account. Recommend one and give me
+three follow-up questions for that builder.</code></pre>
+<h2 id="8-vendor-export-and-exit-email">8. Vendor export and exit email</h2>
+<pre><code>Subject: Data export and cancellation terms - [Business name]
+
+Hi,
+
+Please confirm in writing:
+1. How we export all clients, pets, appointment history, notes and next-due
+   dates, and in what file format. Can we do it ourselves at any time?
+2. Whether conversation logs and our text opt-in / opt-out list can be
+   exported.
+3. Whether we keep our phone number if we leave, and the port-out process.
+4. Our current term, renewal date and the notice needed to cancel.
+5. How long our data stays retrievable after cancellation, and how to request
+   deletion.
+6. Whether our client data is used to train AI models, and how to opt out.
+
+Thank you,
+[Name]</code></pre>
+<p>File the reply with your contracts. What to do with the answers: <a href="vendor-lock-in-and-data-portability.html">Vendor lock-in and data portability for grooming AI - what you must own, the exit drill, and contract terms</a>.</p>
+<h2 id="9-one-page-system-record-keep-one-per-build-or-tool">9. One-page system record (keep one per build or tool)</h2>
+<pre><code>Name:                         Owner (person):
+What it does (2 lines):
+Leak it fixes and $/month:
+Accounts it uses + login email (no passwords here):
+Monthly cost: subscription $___ usage $___ hours ___
+How I know it is working (alert / weekly count):
+How to pause it:
+Built by / contact:           Date built:        Last tested:
+Renewal date and notice:
+Review date (every 90 days):  Keep / change / kill:
+Bookings tagged last 60 days: ___  True cost last 60 days: $___</code></pre>
+<h2 id="10-quarterly-build-vs-buy-review-prompt">10. Quarterly build-vs-buy review prompt</h2>
+<pre><code>Here are my system records [paste all] and my grooming software's release
+notes for the last quarter [paste or summarise]. For each system:
+1. Does my grooming software now do this natively? If the notes suggest so,
+   tell me what to check.
+2. Is tagged-bookings value at least 3 times true cost? If not, say so plainly.
+3. Any two systems doing the same job?
+4. Any system with no owner, no alert, or not tested in 90 days?
+Give me a keep / move down a rung / kill list and the single change with the
+biggest dollar effect.</code></pre>
+<h2 id="how-a-groomer-makes-money-with-this">How a groomer makes money with this</h2>
+<ul>
+<li><strong>Fill in the leak sentence today.</strong> It takes two minutes and stops most bad purchases before they start.</li>
+<li><strong>Send template 4 to your grooming software vendor this week.</strong> The cheapest fix is a setting or a plan you already have; a written answer also tells you whether outside tools can ever reach your data.</li>
+<li><strong>Run prompt 2 on your largest leak</strong> and do the 30-day test it gives you.</li>
+<li><strong>Never hire without template 5.</strong> Ten lines and ten tests let a builder quote a fixed price ($300-500 is a sensible budget for the lead-form job) and give you grounds to withhold the final payment until it works.</li>
+<li><strong>Keep a system record for every tool</strong> and run prompt 10 each quarter. In the tools-landscape worked audit a 3-groomer salon found $255 a month of removable spend (<a href="../tools-landscape/mistakes-and-failure-modes.html">mistakes and failure modes</a>); the records make that audit a ten-minute job.</li>
+</ul></div></article><section class="sec"><h2 id="related">Related</h2><ul class="cards"><li><a href="index.html"><span class="c-title"><span class="dot d3"></span>Build vs buy</span><span class="c-meta">AI for groomers</span><span class="c-sum">This type decides how to get an AI capability: switch on what your grooming software already has, buy an off-the-shelf tool, connect tools with…</span></a></li><li><a href="decision-framework.html"><span class="c-title"><span class="dot d3"></span>Build vs buy decision framework for grooming AI - the five-rung ladder and the six questions</span><span class="c-meta">AI for groomers · Build vs buy</span><span class="c-sum">&quot;Build or buy&quot; for a grooming business is not one choice between two things. It is a ladder with five rungs, and the rule is to stand on the lowest…</span></a></li><li><a href="total-cost-comparison.html"><span class="c-title"><span class="dot d3"></span>Total cost comparison - three-year cost of built-in, off-the-shelf, no-code, freelancer, agency and custom AI for a grooming business</span><span class="c-meta">AI for groomers · Build vs buy</span><span class="c-sum">The sticker price is the smallest part of the cost of most AI setups. This file prices the same job five ways over three years, including your own…</span></a></li><li><a href="hiring-an-ai-agency-or-freelancer.html"><span class="c-title"><span class="dot d3"></span>Hiring an AI freelancer or agency for a grooming business - rates, vetting, red flags, contract terms and handover</span><span class="c-meta">AI for groomers · Build vs buy</span><span class="c-sum">Since 2023 a large number of &quot;AI automation agencies&quot; have appeared that sell AI receptionists, chatbots and lead follow-up systems to local…</span></a></li><li><a href="vendor-lock-in-and-data-portability.html"><span class="c-title"><span class="dot d3"></span>Vendor lock-in and data portability for grooming AI - what you must own, the exit drill, and contract terms</span><span class="c-meta">AI for groomers · Build vs buy</span><span class="c-sum">A grooming business is, financially, a list of clients who come back every four to eight weeks.</span></a></li><li><a href="mistakes-and-failure-modes.html"><span class="c-title"><span class="dot d3"></span>Build-vs-buy mistakes, failure modes and the metrics that catch them</span><span class="c-meta">AI for groomers · Build vs buy</span><span class="c-sum">Mistakes here are about choosing the wrong rung of the ladder, not about choosing the wrong product (that list is in tools-landscape mistakes) or…</span></a></li><li><a href="../prompt-library/index.html"><span class="c-title"><span class="dot d3"></span>Prompt library - copy-paste prompts for groomers, organized by job to be done</span><span class="c-meta">AI for groomers</span><span class="c-sum">This is the master collection of copy-paste prompts for a grooming business: 113 numbered prompts plus a handful of business-type variants, each…</span></a></li><li><a href="../tools-landscape/vendor-evaluation-checklist.html"><span class="c-title"><span class="dot d3"></span>AI vendor evaluation checklist for groomers (scorecard, demo questions, trial plan, prompts)</span><span class="c-meta">AI for groomers · AI tools landscape for grooming businesses</span><span class="c-sum">Answer before you book any demo. Two &quot;no&quot; answers and you stop.</span></a></li><li><a href="../cost-and-roi/prompts-and-templates.html"><span class="c-title"><span class="dot d3"></span>Prompts and templates for AI cost and ROI decisions in a grooming business</span><span class="c-meta">AI for groomers · AI cost and ROI for grooming businesses</span><span class="c-sum">Copy-paste material for the money decisions in this folder: seven prompts for any general chat assistant (ChatGPT, Claude, Gemini), three spreadsheet…</span></a></li><li><a href="../no-code-workflows/grooming-software-integration-access.html"><span class="c-title"><span class="dot d3"></span>Which grooming software has Zapier, API or webhook access (checked Dec 2026)</span><span class="c-meta">AI for groomers · No-code workflows</span><span class="c-sum">Every workflow in this folder starts with a trigger: something has to tell the automation that a pet was checked out or a new client booked.</span></a></li><li><a href="../ai-x-pet-grooming/grooming-software-ai-features/switching-and-data-export.html"><span class="c-title"><span class="dot d3"></span>Switching grooming software and getting your data out — export guide by vendor (Dec 2026)</span><span class="c-meta">AI for groomers · Grooming software AI features</span><span class="c-sum">Verified from vendor help pages on 24 Dec 2026 where linked. &quot;Not verified&quot; means I found no public vendor article; ask support in writing.</span></a></li><li><a href="../../01-marketing/marketing-budgeting-planning/roi-and-payback-rules.html"><span class="c-title"><span class="dot d0"></span>ROI and Payback Rules — When to Start, Scale, Hold or Stop Spending</span><span class="c-meta">Marketing · Marketing Budgeting and Planning</span><span class="c-sum">One month of search ads: $400 spend, 13 leads, 6 new clients. CAC = $67.</span></a></li><li><a href="../../02-pet-grooming/software-booking-systems/vendor-comparison.html"><span class="c-title"><span class="dot d1"></span>Grooming software vendor comparison — prices and who each suits</span><span class="c-meta">Pet grooming business · Software and booking systems for grooming businesses</span><span class="c-sum">Check the currency. Some vendors change the page by country without saying so clearly: Vagaro served Canadian prices to this research.</span></a></li><li><a href="../../05-lead-conversion/general/funnel-leak-diagnosis/index.html"><span class="c-title"><span class="dot d4"></span>Funnel leak diagnosis</span><span class="c-meta">Lead conversion</span><span class="c-sum">Leak diagnosis is the routine of finding the one stage between &quot;someone asked about an appointment&quot; and &quot;they showed up and rebooked&quot; where you lose…</span></a></li></ul></section><section class="sec"><h2 id="linked-from">Linked from <span class="count">7</span></h2><ul class="backlinks"><li><span class="dot d3"></span><a href="index.html">Build vs buy</a></li><li><span class="dot d3"></span><a href="decision-framework.html">Build vs buy decision framework for grooming AI - the five-rung ladder and the six questions</a> <span class="muted">Build vs buy</span></li><li><span class="dot d3"></span><a href="mistakes-and-failure-modes.html">Build-vs-buy mistakes, failure modes and the metrics that catch them</a> <span class="muted">Build vs buy</span></li><li><span class="dot d3"></span><a href="hiring-an-ai-agency-or-freelancer.html">Hiring an AI freelancer or agency for a grooming business - rates, vetting, red flags, contract terms and handover</a> <span class="muted">Build vs buy</span></li><li><span class="dot d3"></span><a href="total-cost-comparison.html">Total cost comparison - three-year cost of built-in, off-the-shelf, no-code, freelancer, agency and custom AI for a grooming business</a> <span class="muted">Build vs buy</span></li><li><span class="dot d3"></span><a href="vendor-lock-in-and-data-portability.html">Vendor lock-in and data portability for grooming AI - what you must own, the exit drill, and contract terms</a> <span class="muted">Build vs buy</span></li><li><span class="dot d-1"></span><a href="../../hubs/ai.html">Use AI in a grooming business</a></li></ul></section><nav class="prevnext"><a class="prev" href="option-comparison.html"><span>← Previous in Build vs buy</span>The five ways to get AI into a grooming business, compared - built-in, off-the-shelf, no-code, freelancer or agency, custom</a><a class="next" href="total-cost-comparison.html"><span>Next in Build vs buy →</span>Total cost comparison - three-year cost of built-in, off-the-shelf, no-code, freelancer, agency and custom AI for a grooming business</a></nav></main>
+<aside class="rail"><div class="panel meta"><div class="panel-h">About this entry</div><dl><dt>Domain</dt><dd><span class="dot d3"></span><a href="../index.html">AI for groomers</a></dd><dt>Type</dt><dd><a href="index.html">Build vs buy</a></dd><dt>Angle</dt><dd><a href="../../tags/angle-prompts-and-templates.html">prompts-and-templates</a></dd><dt>Applies to</dt><dd><a class="chip biz" href="../../tags/business-salon.html">salon</a> <a class="chip biz" href="../../tags/business-mobile.html">mobile</a> <a class="chip biz" href="../../tags/business-home-based.html">home-based</a> <a class="chip biz" href="../../tags/business-multi-location.html">multi-location</a></dd><dt>Revenue lever</dt><dd><a class="chip lever-cost" href="../../tags/lever-cost.html">cost</a></dd><dt>Sourcing</dt><dd>model-knowledge</dd><dt>Last updated</dt><dd>2026-12-24</dd><dt>Length</dt><dd>1895 words · 8 min read</dd></dl></div><div class="panel"><div class="panel-h">Neighbourhood <span class="muted">(16 links out, 7 in)</span></div><canvas id="local-graph" class="local-graph" height="230" aria-label="Graph of linked pages"></canvas><script type="application/json" id="local-graph-data">{"n":[["Build-vs-buy prompts and templates - decision prompt, cost calculator, project brief, request for quotes, acceptance test, vendor emails","",3,1],["Build vs buy decision framework for grooming AI - the five-rung ladder and the six questions","decision-framework.html",3,0],["Hiring an AI freelancer or agency for a grooming business - rates, vetting, red flags, contract terms and handover","hiring-an-ai-agency-or-freelancer.html",3,0],["Build vs buy","index.html",3,0],["Build-vs-buy mistakes, failure modes and the metrics that catch them","mistakes-and-failure-modes.html",3,0],["Total cost comparison - three-year cost of built-in, off-the-shelf, no-code, freelancer, agency and custom AI for a grooming business","total-cost-comparison.html",3,0],["Vendor lock-in and data portability for grooming AI - what you must own, the exit drill, and contract terms","vendor-lock-in-and-data-portability.html",3,0],["ROI and Payback Rules \u2014 When to Start, Scale, Hold or Stop Spending","../../01-marketing/marketing-budgeting-planning/roi-and-payback-rules.html",0,0],["Grooming software vendor comparison \u2014 prices and who each suits","../../02-pet-grooming/software-booking-systems/vendor-comparison.html",1,0],["Switching grooming software and getting your data out \u2014 export guide by vendor (Dec 2026)","../ai-x-pet-grooming/grooming-software-ai-features/switching-and-data-export.html",3,0],["Prompts and templates for AI cost and ROI decisions in a grooming business","../cost-and-roi/prompts-and-templates.html",3,0],["Which grooming software has Zapier, API or webhook access (checked Dec 2026)","../no-code-workflows/grooming-software-integration-access.html",3,0],["Prompt library - copy-paste prompts for groomers, organized by job to be done","../prompt-library/index.html",3,0],["AI vendor evaluation checklist for groomers (scorecard, demo questions, trial plan, prompts)","../tools-landscape/vendor-evaluation-checklist.html",3,0],["Funnel leak diagnosis","../../05-lead-conversion/general/funnel-leak-diagnosis/index.html",4,0],["TCPA, AI voice calls and texting rules for groomers (status as of Dec 2026)","../risks-and-compliance/tcpa-and-ai-calls-texts.html",3,0],["AI tool buying mistakes, and the quarterly stack audit that catches them (with metrics)","../tools-landscape/mistakes-and-failure-modes.html",3,0]],"e":[[0,1],[0,2],[0,3],[0,4],[0,5],[0,6],[0,7],[0,8],[0,9],[0,10],[0,11],[0,12],[0,13],[0,14],[0,15],[0,16],[1,5],[1,2],[1,11],[1,3],[1,6],[1,8],[1,14],[2,1],[2,5],[2,15],[2,3],[2,6],[2,4],[2,13],[3,1],[3,2],[3,4],[3,5],[3,6],[4,1],[4,16],[4,5],[4,2],[4,6],[4,3],[5,2],[5,3],[5,1],[5,7],[6,9]]}</script></div><div class="panel toc"><div class="panel-h">On this page</div><ul><li class="l2"><a href="#1-the-leak-sentence-fill-in-before-anything-else">1. The leak sentence (fill in before anything else)</a></li><li class="l2"><a href="#2-build-or-buy-decision-prompt">2. Build-or-buy decision prompt</a></li><li class="l2"><a href="#3-three-year-cost-calculator-prompt">3. Three-year cost calculator prompt</a></li><li class="l2"><a href="#4-feature-request-email-to-your-grooming-software-vendor">4. Feature request email to your grooming software vendor</a></li><li class="l2"><a href="#5-project-brief-for-a-freelancer-the-ten-lines-and-ten-tests">5. Project brief for a freelancer (the ten lines and ten tests)</a></li><li class="l2"><a href="#6-request-for-quotes-send-to-three-builders">6. Request for quotes (send to three builders)</a></li><li class="l2"><a href="#7-scoring-prompt-for-the-replies">7. Scoring prompt for the replies</a></li><li class="l2"><a href="#8-vendor-export-and-exit-email">8. Vendor export and exit email</a></li><li class="l2"><a href="#9-one-page-system-record-keep-one-per-build-or-tool">9. One-page system record (keep one per build or tool)</a></li><li class="l2"><a href="#10-quarterly-build-vs-buy-review-prompt">10. Quarterly build-vs-buy review prompt</a></li><li class="l2"><a href="#how-a-groomer-makes-money-with-this">How a groomer makes money with this</a></li></ul></div><div class="panel"><div class="panel-h">More in this type</div><ul class="entry-list"><li><a href="by-business-type.html">Build vs buy by business type - home-based solo, mobile, single salon, multi-location and franchise</a> <span class="muted">cost</span></li><li><a href="custom-development-and-ai-built-apps.html">Custom development and AI-built apps for grooming businesses - when it is justified, what it costs, and the safe way to try it</a> <span class="muted">cost</span></li><li><a href="decision-framework.html">Build vs buy decision framework for grooming AI - the five-rung ladder and the six questions</a> <span class="muted">cost</span></li><li><a href="hiring-an-ai-agency-or-freelancer.html">Hiring an AI freelancer or agency for a grooming business - rates, vetting, red flags, contract terms and handover</a> <span class="muted">cost</span></li><li><a href="mistakes-and-failure-modes.html">Build-vs-buy mistakes, failure modes and the metrics that catch them</a> <span class="muted">cost</span></li><li><a href="option-comparison.html">The five ways to get AI into a grooming business, compared - built-in, off-the-shelf, no-code, freelancer or agency, custom</a> <span class="muted">cost</span></li><li class="current"><a href="prompts-and-templates.html">Build-vs-buy prompts and templates - decision prompt, cost calculator, project brief, request for quotes, acceptance test, vendor emails</a> <span class="muted">cost</span></li><li><a href="total-cost-comparison.html">Total cost comparison - three-year cost of built-in, off-the-shelf, no-code, freelancer, agency and custom AI for a grooming business</a> <span class="muted">cost</span></li><li><a href="vendor-lock-in-and-data-portability.html">Vendor lock-in and data portability for grooming AI - what you must own, the exit drill, and contract terms</a> <span class="muted">retention</span></li></ul><div class="more"><a href="index.html">All 9 entries in this type →</a></div></div><div class="panel"><div class="panel-h">Same revenue lever: cost</div><ul class="entry-list"><li><a href="../tools-landscape/index.html">AI tools landscape for grooming businesses</a> <span class="muted">cost</span></li><li><a href="../cost-and-roi/index.html">AI cost and ROI for grooming businesses</a> <span class="muted">cost</span></li><li><a href="../cost-and-roi/hidden-costs.html">Hidden costs of AI tools for groomers and how to price them in</a> <span class="muted">AI cost and ROI for grooming businesses · cost</span></li><li><a href="../no-code-workflows/troubleshooting-and-maintenance.html">Troubleshooting and maintenance for no-code grooming automations</a> <span class="muted">No-code workflows · cost</span></li><li><a href="../ai-x-marketing/ai-marketing-analytics-and-reporting/tools-and-vendors.html">Tools and vendors for AI marketing analytics - what a groomer needs at $0, $20 and $150 a month</a> <span class="muted">AI marketing analytics and reporting · cost</span></li><li><a href="../ai-x-pet-marketing/pet-tech-ai-startups/mistakes-and-failure-modes.html">Mistakes groomers make with pet tech startups (shutdowns, bricked devices, lock-in) and a survivability checklist</a> <span class="muted">Pet tech AI startups · cost</span></li><li><a href="../adoption-roadmap/mistakes-and-failure-modes.html">AI adoption mistakes and failure modes in grooming businesses - 14 patterns, early signs and fixes</a> <span class="muted">AI adoption roadmap for grooming businesses · cost</span></li><li><a href="../ai-x-pet-grooming/grooming-software-ai-features/mistakes-and-demo-questions.html">Buying grooming software AI — mistakes, a 20-question demo script and evaluation prompts</a> <span class="muted">Grooming software AI features · cost</span></li></ul><div class="more"><a href="../../tags/lever-cost.html">All cost entries →</a></div></div></aside>
+</div>
+<footer class="foot">Pet Grooming Growth Wiki · built 2026-12-24 · <a href="../../about/conventions.html">about the source format</a></footer>
+<script src="../../assets/nav.js"></script><script src="../../assets/app.js"></script>
+</body>
+</html>

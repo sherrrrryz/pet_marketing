@@ -1,0 +1,1 @@
+__wikiShard("5g",{"5globalpet":[1858,1],"5good":[2452,1],"5group":[1929,1],"5growth":[3192,1]});

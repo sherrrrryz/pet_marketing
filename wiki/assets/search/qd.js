@@ -1,0 +1,1 @@
+__wikiShard("qd",{"qdecide":[2978,1]});

@@ -1,0 +1,1 @@
+__wikiShard("bq",{"bquote":[1149,1]});

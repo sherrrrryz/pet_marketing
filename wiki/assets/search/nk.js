@@ -1,0 +1,1 @@
+__wikiShard("nk",{"nkaverage":[344,1]});

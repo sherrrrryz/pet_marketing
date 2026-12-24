@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompts and templates — observation-only report cards, a diagnosis-language checker, referral notes and staff training · Pet Grooming Growth Wiki</title>
+<meta name="description" content="These prompts work in any mainstream assistant (ChatGPT, Claude, Gemini) or in a custom assistant you set up once for the salon.">
+<script>try{var t=localStorage.getItem("wiki-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body class="page-doc" data-root="../../../" data-url="04-ai/ai-x-pet-grooming/pet-health-and-skin-detection/prompts-and-templates.html">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar"><button id="menu-btn" class="icon-btn" aria-label="Menu">☰</button><a class="brand" href="../../../index.html"><span class="paw">🐾</span><span>Pet Grooming Growth Wiki</span></a><div class="search"><input id="q" type="search" placeholder="Search the wiki  ( / )" autocomplete="off" aria-label="Search"><div id="q-results" class="q-results" hidden></div></div><a class="top-link" href="../../../graph.html">Graph</a><button id="theme-btn" class="icon-btn" aria-label="Toggle theme" title="Toggle light / dark">◐</button></header>
+<div class="layout">
+<nav id="sidebar" class="sidebar" aria-label="Site"><div class="side-links"><a href="../../../index.html">Home</a><a href="../../../before-you-act.html">Before you act</a><a href="../../../master-scripts.html">Master scripts</a><a href="../../../start-here.html">Start here</a><a href="../../../hubs/index.html">Playbooks by goal</a><a href="../../../08-industry-data/key-numbers.html">Key numbers</a><a href="../../../graph.html">Knowledge graph</a><a href="../../../a-z.html">A–Z index</a><a href="../../../tags/index.html">Tags</a><a href="../../../glossary.html">Glossary</a></div><div class="side-h">Domains</div><ul class="side-doms"><li><a href="../../../01-marketing/index.html" data-dom="0"><span class="dot d0"></span>Marketing</a></li><li><a href="../../../02-pet-grooming/index.html" data-dom="1"><span class="dot d1"></span>Pet grooming business</a></li><li><a href="../../../03-pet-marketing/index.html" data-dom="2"><span class="dot d2"></span>Pet marketing</a></li><li><a href="../../../04-ai/index.html" data-dom="3"><span class="dot d3"></span>AI for groomers</a></li><li><a href="../../../05-lead-conversion/index.html" data-dom="4"><span class="dot d4"></span>Lead conversion</a></li><li><a href="../../../06-skills/index.html" data-dom="5"><span class="dot d5"></span>AI agent skills</a></li><li><a href="../../../07-community-insights/index.html" data-dom="6"><span class="dot d6"></span>Community insights</a></li><li><a href="../../../08-industry-data/index.html" data-dom="7"><span class="dot d7"></span>Industry data</a></li></ul><div id="nav-tree"></div></nav>
+<main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../../index.html">Home</a> <span class="sep">›</span> <a href="../../index.html">AI for groomers</a> <span class="sep">›</span> <a href="../index.html">AI × pet grooming</a> <span class="sep">›</span> <a href="index.html">Pet health and skin detection with AI</a> <span class="sep">›</span> <span>Prompts and templates — observation-only report cards, a diagnosis-language checker, referral notes and staff training</span></nav><article class="doc"><header class="doc-head"><div class="kicker"><span class="dot d3"></span>AI for groomers · <a href="index.html">Pet health and skin detection with AI</a></div><h1>Prompts and templates — observation-only report cards, a diagnosis-language checker, referral notes and staff training</h1><div class="chips"><a class="chip lever-retention" href="../../../tags/lever-retention.html">retention</a><a class="chip biz" href="../../../tags/business-salon.html">salon</a><a class="chip biz" href="../../../tags/business-mobile.html">mobile</a><a class="chip biz" href="../../../tags/business-home-based.html">home-based</a><a class="chip biz" href="../../../tags/business-multi-location.html">multi-location</a></div></header><p class="act-line"><a href="../../../before-you-act.html">Before you act</a>: these rules override this page. No vet, lawyer or insurer has reviewed this content. <span class="act-scripts">Scripts on this page are reference only. Use the <a href="../../../master-scripts.html">master scripts</a> with real clients.</span></p><aside class="act-box" aria-label="Rules that apply to this page"><div class="act-h">Rules for this topic</div><ul><li><a class="act-n" href="../../../before-you-act.html#rule-8" title="Rule 8">8</a><span><strong>No medicines, sedatives or diagnosis.</strong> Use flea products only if local law allows it, the label fits the animal and the owner agrees. Never use dog flea products on cats.</span></li><li><a class="act-n" href="../../../before-you-act.html#rule-32" title="Rule 32">32</a><span><strong>AI and automation:</strong> no tool diagnoses a pet, charges a fee or promises payment without a person deciding.</span></li></ul></aside><div class="prose"><p>These prompts work in any mainstream assistant (ChatGPT, Claude, Gemini) or in a custom assistant you set up once for the salon. They were written for this knowledge base and have not been tested against every model; run each on five real dogs and adjust before going live. The general prompt collection is in <a href="../../prompt-library/client-communication-prompts.html">Client communication prompts - inquiries, policies, hard conversations and follow-up</a>; voice-note mechanics are in <a href="../ai-client-communication-and-records/voice-notes-to-records.html">Voice notes to grooming records — dictate at the table, file a structured note</a>.</p>
+<p>Four rules for all of them:</p>
+<ol>
+<li><strong>Text in, text out.</strong> Give the model your words. Do not upload a lesion photo and ask what it is.</li>
+<li><strong>Leave out what the model does not need.</strong> First name of the pet is enough; no owner surname, phone or address. Details: <a href="../../risks-and-compliance/privacy-and-client-data.html">Privacy law and client data - what a groomer may put into AI tools</a>.</li>
+<li><strong>A person reads every output before it is sent.</strong></li>
+<li><strong>Red signs never wait for a prompt.</strong> Collapse, trouble breathing, bleeding, an injured or squinting eye and the rest of the <a href="vet-referral-workflow.html">red tier</a>: stop, give care, phone a vet, then the owner. Any nick or injury in your care, even a small one, is a phone call before pickup. Write it up afterwards.</li>
+</ol>
+<aside class="safety" aria-label="Safety first"><p><strong>Safety first, on every script, price and time below.</strong> A hurt or unwell pet: vet now, no slot, no waiting for a callback. A mat circling a leg, tail, ear or neck, or sores, swelling, a bad smell or maggots: vet first, no clipping. Before you give a time, ask a new pet's owner about bites, health, age and vaccines; ask a regular, "Any change in health, or any bite, since last time?" A bite that broke skin: refer to a vet clinic that grooms. A serious health problem: the vet's OK first. No clear answer: no time yet. Voicemails, automatic texts, forms, booking pages and AI tools must say or ask this themselves. More: <a href="../../../before-you-act.html">rules for every page</a>.</p></aside>
+<h2 id="1-standing-instructions-paste-once-into-a-custom-assistant-or-project">1. Standing instructions (paste once into a custom assistant or project)</h2>
+<pre><code>You help a pet grooming salon write grooming records and client
+messages. The staff are groomers, not veterinarians.
+
+Hard rules for everything you write:
+- Report only what the groomer said they saw, felt, smelled, measured
+  or did. Add nothing.
+- Never name or suggest a disease, condition, infection, parasite
+  species, cause or prognosis. Not even with "possible", "may be",
+  "looks like" or "consistent with".
+- Never recommend a medication, supplement, diet, dose, home remedy
+  or treatment product.
+- Never say something is normal, harmless, nothing to worry about,
+  or does not need a vet.
+- For any finding, the only recommendation allowed is to show a
+  veterinarian, with the timing the groomer gave.
+- Use plain words: location (left/right, body part), size (cm or
+  compared with a pea, grape, walnut, egg), color, texture, smell,
+  the pet's reaction, and whether it is new since the last record.
+- If the groomer's note itself contains a diagnosis or treatment
+  advice, rewrite it as the underlying observation and list what you
+  changed under "EDITED".
+- If information is missing (side, size, new or old), ask; do not
+  guess.
+- If the note mentions collapse, seizure, cannot stand, trouble breathing, pale or
+  blue gums, overheating, a swollen belly, heavy bleeding, sudden
+  lameness, maggots, an open wound, a mat circling a leg, tail, ear or
+  neck, or an injured or squinting eye, write no card. Reply only:
+  "RED: PHONE A VET NOW, THEN THE OWNER."
+- If the note says the pet was nicked, cut, burned or hurt during the
+  visit, write no card. Reply only: "CARE FIRST, THEN PHONE THE OWNER
+  BEFORE PICKUP."
+Tone: warm, brief, factual. US English.</code></pre>
+<h2 id="2-voice-note-to-report-card">2. Voice note to report card</h2>
+<pre><code>Turn this grooming voice note into a client report card.
+First check: if it mentions collapse, seizure, cannot stand, trouble breathing,
+pale or blue gums, overheating, a swollen belly, heavy bleeding, sudden lameness,
+maggots, an open wound, a mat circling a leg, tail, ear or neck, or an eye injury,
+write no card. Reply only: "RED: PHONE A VET NOW, THEN THE OWNER." If the pet was
+hurt during the visit, reply only: "CARE FIRST, THEN PHONE THE OWNER BEFORE PICKUP."
+
+Format:
+1. One friendly opening line about how [PET] did today, only if the note
+   supports it.
+2. "What we did": services, in one line.
+3. "What we noticed": bullet list, most important first. Each bullet:
+   where, what, size, new or seen before. If nothing, write
+   "Nothing new to report today." Do not write that the pet is healthy.
+4. "Our suggestion": for each finding, "worth showing your vet" plus
+   the timing I gave. Then any grooming-schedule suggestion I mentioned.
+5. One line: "We're groomers, not vets. These are observations,
+   not a diagnosis."
+Max 120 words. Text-message friendly, no markdown.
+
+Voice note:
+"""
+[paste transcript]
+"""</code></pre>
+<p><strong>Worked example.</strong> Input: "Milo, golden, bath and tidy. Weight 78.2, was 74 in September. Left ear red inside, brown gunk, smelly, flinched, didn't clean it. Hot spot looking thing right hip, about a quarter, wet. Yeasty smell on feet, probably allergies. Nails done. Show the vet today or tomorrow. Suggest 6 weeks."</p>
+<p>Expected output:</p>
+<blockquote><p>Milo was a good boy for his bath and tidy today!
+What we did: bath, blow-dry, tidy trim, nails.
+What we noticed:</p>
+<ul>
+<li>Left ear: red inside with brown discharge and a strong smell. He flinched when it was touched, so we left it uncleaned for your vet to see.</li>
+<li>Right hip: a red, moist patch about the size of a quarter.</li>
+<li>Paws: a strong odor between the toes.</li>
+<li>Weight: 78.2 lb today (74 lb in September).
+Our suggestion: worth showing your vet today or tomorrow. A 6-week schedule would suit his coat.
+We're groomers, not vets. These are observations, not a diagnosis.
+EDITED: removed "hot spot", "yeasty", "probably allergies".</li>
+</ul></blockquote>
+<p>The EDITED line is for you. Delete it before you send the card. A painful ear or a moist raw patch is orange tier, so phone the owner before pickup as well.</p>
+<h2 id="3-diagnosis-language-checker-run-on-anything-written-by-a-person-or-by-software">3. Diagnosis-language checker (run on anything written by a person or by software)</h2>
+<pre><code>Act as a compliance checker for a grooming salon. Staff must not
+diagnose, prognose or recommend treatment.
+
+Review the text below. Return a table with columns:
+Phrase | Problem type (diagnosis / cause / prognosis / reassurance /
+treatment advice / holding out) | Observation-only rewrite.
+
+Flag disease and condition names (e.g. infection, mange, hot spot,
+yeast, allergies, arthritis, mites, ringworm, tumor, cyst,
+gingivitis, periodontal), words that assert cause ("from", "due to"),
+reassurance ("just", "nothing to worry about", "normal"), and any
+product or medication recommended for a problem.
+Then output the corrected full text.
+If the text is clean, reply "CLEAN" and nothing else.
+
+Text:
+"""
+[paste]
+"""</code></pre>
+<p>Use it monthly on ten sent reports as an audit, and on every new template, website page and menu description. It also catches marketing copy such as "our medicated bath treats itchy skin".</p>
+<h2 id="4-vet-referral-note">4. Vet referral note</h2>
+<pre><code>Write a GROOMER OBSERVATION NOTE for a veterinarian from my notes.
+Headings in this order: From; Pet (name, age, sex, breed);
+Date/time observed; Observed; Change since last record; Also noted;
+What we did; What we did not do; Photos (count); Owner told (time,
+channel).
+Rules: observation language only, measurements in cm and lb, no
+condition names, no causes, no recommendations to the vet. Under 150
+words. First line must read: "Groomer observation note (not a
+diagnosis)".
+
+My notes: """[paste]"""
+Last record: """[paste last visit's notes]"""</code></pre>
+<p>Layout example and when to send: <a href="vet-referral-workflow.html">Vet referral workflow — from a finding on the table to a vet visit, a partner clinic and a returning client</a>.</p>
+<h2 id="5-visit-to-visit-comparison">5. Visit-to-visit comparison</h2>
+<pre><code>Below are the last [N] grooming records for one dog, oldest first.
+List only measurable changes: weight (with dates and difference),
+any lump or skin finding whose recorded size or location changed,
+findings that recur in 2 or more visits, and findings recorded once
+and never re-checked, and findings with no vet visit recorded.
+Output: a 5-line "check today" list for the groomer. Do not interpret
+what any change means. Do not suggest causes.
+
+Records: """[paste]"""</code></pre>
+<p>Run it for tomorrow's dogs at the end of the day; it takes a few minutes for a full book and tells each groomer where to put their hands first.</p>
+<h2 id="6-follow-up-texts-templates-no-ai-needed-after-the-first-draft">6. Follow-up texts (templates, no AI needed after the first draft)</h2>
+<div class="table-wrap"><table><thead><tr><th>When</th><th>Text</th></tr></thead><tbody><tr><td>Same day</td><td>"Hi [Owner], [Pet]'s report and photos from today are attached. The [finding, location] is the one worth showing your vet [timing]. Reply here if you'd like the photos resent. — [Groomer], [Salon]"</td></tr><tr><td>Day 3 (orange tier)</td><td>"Hi [Owner], it's [Groomer] at [Salon]. Has a vet been able to look at [Pet]'s [ear/skin patch]? If not, please try to get in today, or sooner if it looks worse."</td></tr><tr><td>Day 14 (yellow tier)</td><td>"Hi [Owner], it's [Groomer] at [Salon]. Have you been able to show your vet the [lump/teeth/weight] note from [Pet]'s last groom? We can resend the photo if it helps you book."</td></tr><tr><td>After the owner reports a vet visit</td><td>"Thanks for letting us know. If the vet gave any instructions for bathing or clipping, send them over and we'll follow them exactly."</td></tr></tbody></table></div>
+<p>Before each one goes out, check that the pet has not died, there is no open complaint and the client has not said stop. No offers, discounts or booking pushes in these messages; they are care messages. Consent basics: <a href="../../risks-and-compliance/tcpa-and-ai-calls-texts.html">TCPA, AI voice calls and texting rules for groomers (status as of Dec 2026)</a>.</p>
+<h2 id="7-spoken-scripts-for-the-hard-questions">7. Spoken scripts for the hard questions</h2>
+<div class="table-wrap"><table><thead><tr><th>Owner says</th><th>You say</th></tr></thead><tbody><tr><td>"What do you think it is?"</td><td>"Honestly, I can't tell you, and I don't want to guess wrong. Here's exactly what I saw and a photo for your vet."</td></tr><tr><td>"Is it serious?"</td><td>"I can't judge that. I can tell you it's new since October, and that's why I'd have it checked."</td></tr><tr><td>"Can't you just put something on it?"</td><td>"Not without a vet's say-so, so please show them. If they give you something to use at bath time, bring it and I'll follow their instructions."</td></tr><tr><td>"My last groomer said it was allergies."</td><td>"I can't say whether it is or isn't. If a vet hasn't looked at it, please book that. Here's what I saw today."</td></tr><tr><td>"The vet's too expensive right now."</td><td>"I understand. I'd still have it seen, and I can't tell you it's safe to wait. Ask your clinic about payment plans, or call a low-cost clinic or humane society. Here's the photo and my note to send them."</td></tr><tr><td>"You didn't mention this last time."</td><td>"Let me pull up last visit's notes and photos. Here's what we recorded on [date]. Either way, please show your vet what we saw today."</td></tr></tbody></table></div>
+<p>More conversation scripts: <a href="../ai-client-communication-and-records/difficult-conversation-scripts.html">Difficult conversation scripts — matting, injuries, complaints, price and firing a client</a>.</p>
+<h2 id="8-staff-training-quiz-generator">8. Staff training quiz generator</h2>
+<pre><code>Create a 10-question quiz for pet grooming staff on "observe,
+describe, refer". Each question gives a realistic thing a groomer
+might say to a client about a dog's skin, ears, teeth, weight, lumps
+or behavior. Staff choose: OK as said / Not OK. For each Not OK item
+give the observation-only rewrite. Mix: 4 diagnosis statements,
+2 false reassurances, 2 treatment recommendations, 2 correct
+observation statements. Add an answer key. Do not include any real
+medical advice.</code></pre>
+<p>Run a fresh quiz each quarter and file the scores; it is evidence of training if a complaint ever arrives. Wider SOP and training material: <a href="../ai-staff-training-and-sops/index.html">AI for staff training and SOPs in a grooming business</a>.</p>
+<h2 id="9-menu-and-website-rewrite">9. Menu and website rewrite</h2>
+<pre><code>Rewrite these grooming menu items and descriptions so that nothing
+claims or implies detection, diagnosis, treatment, cure or prevention
+of any health condition. Keep them appealing and specific about the
+grooming benefit (clean, comfortable, soft, fresh, less shedding).
+Replace "treatment", "therapy", "medicated", "heals", "relieves",
+"exam", "scan", "screening", "dental cleaning". Show before and after
+in a table.
+
+Items: """[paste menu]"""</code></pre>
+<h2 id="printable-body-map">Printable body map</h2>
+<p>Draw or print a simple side-view and top-view dog outline with left and right marked. Circle the location, write the size and date, initial it, and photograph the sheet into the client record. A paper map beside the table takes five seconds, and the photo of it gives the LLM the words it needs when you read it aloud.</p>
+<p>Safe wording to paste in as examples is in <a href="../../../02-pet-grooming/health-findings-vet-referral/report-cards-and-referral-scripts.html">report cards and referral scripts</a>.</p>
+<h2 id="how-a-groomer-makes-money-with-this">How a groomer makes money with this</h2>
+<ul>
+<li>Set up the standing instructions once; every report card then takes under a minute, which is what makes checking every dog affordable.</li>
+<li>Run the checker on your menu and website this week; one rewritten line can remove a holding-out risk.</li>
+<li>Use the comparison prompt each evening so groomers re-measure known findings; "it's grown since last time" is the observation that gets owners to act.</li>
+<li>Send the same-day report text on every dog with a finding and the day-14 check-in on yellow-tier findings; these two messages drive most of the retention effect.</li>
+<li>Keep quiz results and the audited report sample in a folder as your training record.</li>
+</ul></div></article><section class="sec"><h2 id="related">Related</h2><ul class="cards"><li><a href="index.html"><span class="c-title"><span class="dot d3"></span>Pet health and skin detection with AI</span><span class="c-meta">AI for groomers</span><span class="c-sum">This is general information, not legal or veterinary advice. Veterinary practice acts differ by state and province; check your own before you change…</span></a></li><li><a href="groomer-scope-of-practice.html"><span class="c-title"><span class="dot d3"></span>Groomer scope of practice — what you may and may not say about a pet&#x27;s health (and what AI changes)</span><span class="c-meta">AI for groomers · Pet health and skin detection with AI</span><span class="c-sum">This is general information, not legal advice. Statute wording below is summarized, partly from model knowledge where marked, and practice acts are…</span></a></li><li><a href="vet-referral-workflow.html"><span class="c-title"><span class="dot d3"></span>Vet referral workflow — from a finding on the table to a vet visit, a partner clinic and a returning client</span><span class="c-meta">AI for groomers · Pet health and skin detection with AI</span><span class="c-sum">The referral is the part of health observation that actually helps the dog and actually earns money.</span></a></li><li><a href="wellness-check-upsell.html"><span class="c-title"><span class="dot d3"></span>The grooming wellness check — packaging, pricing and selling a documented nose-to-tail check without diagnosing</span><span class="c-meta">AI for groomers · Pet health and skin detection with AI</span><span class="c-sum">A wellness check is the groomer&#x27;s version of what you already do with your hands: a fixed sequence of looking and feeling, written down…</span></a></li><li><a href="../ai-client-communication-and-records/voice-notes-to-records.html"><span class="c-title"><span class="dot d3"></span>Voice notes to grooming records — dictate at the table, file a structured note</span><span class="c-meta">AI for groomers · AI for client communication and grooming records</span><span class="c-sum">Field 6 is the one most notes skip and the one that fixes scheduling: three notes showing 2 h 20 for a dog booked at 1 h 45 tell you to change the…</span></a></li><li><a href="../ai-client-communication-and-records/report-cards-and-post-groom-messages.html"><span class="c-title"><span class="dot d3"></span>Report cards and post-groom messages — AI-drafted, groomer-approved</span><span class="c-meta">AI for groomers · AI for client communication and grooming records</span><span class="c-sum">There is no independent data on how much report cards lift rebooking. Vendors say it is one of the best rebooking moments but give no numbers (MoeGo).</span></a></li><li><a href="../../prompt-library/client-communication-prompts.html"><span class="c-title"><span class="dot d3"></span>Client communication prompts - inquiries, policies, hard conversations and follow-up</span><span class="c-meta">AI for groomers · Prompt library - copy-paste prompts for groomers, organized by job to be done</span><span class="c-sum">Eighteen prompts for one-to-one messages: the inquiry you answer between dogs, the policy you hate enforcing, the conversation you have been putting…</span></a></li><li><a href="../../risks-and-compliance/privacy-and-client-data.html"><span class="c-title"><span class="dot d3"></span>Privacy law and client data - what a groomer may put into AI tools</span><span class="c-meta">AI for groomers · AI risks and compliance for grooming businesses</span><span class="c-sum">A grooming client list holds names, mobile numbers, emails, home addresses, payment history and, for mobile groomers, gate codes and notes on when…</span></a></li><li><a href="../../../03-pet-marketing/client-experience-as-marketing/report-cards-and-photo-updates.html"><span class="c-title"><span class="dot d2"></span>Report Cards and Photo Updates</span><span class="c-meta">Pet marketing · Client Experience as Marketing</span><span class="c-sum">A photo update is a picture or short clip sent while the dog is with you. A report card is a short written summary sent or handed over after the…</span></a></li><li><a href="../../../02-pet-grooming/add-ons-upsells/check-in-upsell-scripts.html"><span class="c-title"><span class="dot d1"></span>Check-in upsell scripts for add-ons and packages</span><span class="c-meta">Pet grooming business · Add-ons and upsells</span><span class="c-sum">The scripts below are original wording for staff to adapt. They follow three principles from trade sources: recommend only what you believe helps the…</span></a></li><li><a href="../../../02-pet-grooming/health-findings-vet-referral/report-cards-and-referral-scripts.html"><span class="c-title"><span class="dot d1"></span>Report cards and word-for-word referral scripts that never diagnose</span><span class="c-meta">Pet grooming business · Health findings and vet referral</span><span class="c-sum">A finding is worth nothing to the business until it is communicated well. This file gives the formula, the templates and the exact words.</span></a></li></ul></section><section class="sec"><h2 id="linked-from">Linked from <span class="count">7</span></h2><ul class="backlinks"><li><span class="dot d3"></span><a href="fundamentals.html">Fundamentals — how AI health detection for pets works, what the evidence shows, and where a groomer fits</a> <span class="muted">Pet health and skin detection with AI</span></li><li><span class="dot d3"></span><a href="groomer-scope-of-practice.html">Groomer scope of practice — what you may and may not say about a pet&#x27;s health (and what AI changes)</a> <span class="muted">Pet health and skin detection with AI</span></li><li><span class="dot d3"></span><a href="by-business-type.html">Health observation and AI by business type — salon, mobile, home-based, multi-location</a> <span class="muted">Pet health and skin detection with AI</span></li><li><span class="dot d3"></span><a href="index.html">Pet health and skin detection with AI</a></li><li><span class="dot d3"></span><a href="wellness-check-upsell.html">The grooming wellness check — packaging, pricing and selling a documented nose-to-tail check without diagnosing</a> <span class="muted">Pet health and skin detection with AI</span></li><li><span class="dot d3"></span><a href="vet-referral-workflow.html">Vet referral workflow — from a finding on the table to a vet visit, a partner clinic and a returning client</a> <span class="muted">Pet health and skin detection with AI</span></li><li><span class="dot d-1"></span><a href="../../../hubs/ai.html">Use AI in a grooming business</a></li></ul></section><nav class="prevnext"><a class="prev" href="fundamentals.html"><span>← Previous in Pet health and skin detection with AI</span>Fundamentals — how AI health detection for pets works, what the evidence shows, and where a groomer fits</a><a class="next" href="by-business-type.html"><span>Next in Pet health and skin detection with AI →</span>Health observation and AI by business type — salon, mobile, home-based, multi-location</a></nav></main>
+<aside class="rail"><div class="panel meta"><div class="panel-h">About this entry</div><dl><dt>Domain</dt><dd><span class="dot d3"></span><a href="../../index.html">AI for groomers</a></dd><dt>Type</dt><dd><a href="index.html">Pet health and skin detection with AI</a></dd><dt>Angle</dt><dd><a href="../../../tags/angle-prompts-and-templates.html">prompts-and-templates</a></dd><dt>Applies to</dt><dd><a class="chip biz" href="../../../tags/business-salon.html">salon</a> <a class="chip biz" href="../../../tags/business-mobile.html">mobile</a> <a class="chip biz" href="../../../tags/business-home-based.html">home-based</a> <a class="chip biz" href="../../../tags/business-multi-location.html">multi-location</a></dd><dt>Revenue lever</dt><dd><a class="chip lever-retention" href="../../../tags/lever-retention.html">retention</a></dd><dt>Sourcing</dt><dd>model-knowledge</dd><dt>Last updated</dt><dd>2026-12-24</dd><dt>Length</dt><dd>1936 words · 8 min read</dd></dl></div><div class="panel"><div class="panel-h">Neighbourhood <span class="muted">(14 links out, 7 in)</span></div><canvas id="local-graph" class="local-graph" height="230" aria-label="Graph of linked pages"></canvas><script type="application/json" id="local-graph-data">{"n":[["Prompts and templates \u2014 observation-only report cards, a diagnosis-language checker, referral notes and staff training","",3,1],["Groomer scope of practice \u2014 what you may and may not say about a pet's health (and what AI changes)","groomer-scope-of-practice.html",3,0],["Pet health and skin detection with AI","index.html",3,0],["Vet referral workflow \u2014 from a finding on the table to a vet visit, a partner clinic and a returning client","vet-referral-workflow.html",3,0],["The grooming wellness check \u2014 packaging, pricing and selling a documented nose-to-tail check without diagnosing","wellness-check-upsell.html",3,0],["Check-in upsell scripts for add-ons and packages","../../../02-pet-grooming/add-ons-upsells/check-in-upsell-scripts.html",1,0],["Report cards and word-for-word referral scripts that never diagnose","../../../02-pet-grooming/health-findings-vet-referral/report-cards-and-referral-scripts.html",1,0],["Report Cards and Photo Updates","../../../03-pet-marketing/client-experience-as-marketing/report-cards-and-photo-updates.html",2,0],["Report cards and post-groom messages \u2014 AI-drafted, groomer-approved","../ai-client-communication-and-records/report-cards-and-post-groom-messages.html",3,0],["Voice notes to grooming records \u2014 dictate at the table, file a structured note","../ai-client-communication-and-records/voice-notes-to-records.html",3,0],["Client communication prompts - inquiries, policies, hard conversations and follow-up","../../prompt-library/client-communication-prompts.html",3,0],["Privacy law and client data - what a groomer may put into AI tools","../../risks-and-compliance/privacy-and-client-data.html",3,0],["Difficult conversation scripts \u2014 matting, injuries, complaints, price and firing a client","../ai-client-communication-and-records/difficult-conversation-scripts.html",3,0],["AI for staff training and SOPs in a grooming business","../ai-staff-training-and-sops/index.html",3,0],["Health observation and AI by business type \u2014 salon, mobile, home-based, multi-location","by-business-type.html",3,0],["Fundamentals \u2014 how AI health detection for pets works, what the evidence shows, and where a groomer fits","fundamentals.html",3,0],["TCPA, AI voice calls and texting rules for groomers (status as of Dec 2026)","../../risks-and-compliance/tcpa-and-ai-calls-texts.html",3,0]],"e":[[0,1],[0,2],[0,3],[0,4],[0,5],[0,6],[0,7],[0,8],[0,9],[0,10],[0,11],[0,12],[0,13],[0,14],[0,15],[0,16],[1,3],[1,2],[2,3],[2,1],[2,4],[2,15],[2,14],[2,13],[2,10],[2,7],[3,11],[3,16],[3,1],[3,6],[3,2],[3,12],[4,1],[4,3],[4,5],[4,2],[4,8],[4,7],[8,9],[8,12],[8,5],[8,16],[8,6],[9,8],[10,5],[10,16]]}</script></div><div class="panel toc"><div class="panel-h">On this page</div><ul><li class="l2"><a href="#1-standing-instructions-paste-once-into-a-custom-assistant-or-project">1. Standing instructions (paste once into a custom assistant or project)</a></li><li class="l2"><a href="#2-voice-note-to-report-card">2. Voice note to report card</a></li><li class="l2"><a href="#3-diagnosis-language-checker-run-on-anything-written-by-a-person-or-by-software">3. Diagnosis-language checker (run on anything written by a person or by software)</a></li><li class="l2"><a href="#4-vet-referral-note">4. Vet referral note</a></li><li class="l2"><a href="#5-visit-to-visit-comparison">5. Visit-to-visit comparison</a></li><li class="l2"><a href="#6-follow-up-texts-templates-no-ai-needed-after-the-first-draft">6. Follow-up texts (templates, no AI needed after the first draft)</a></li><li class="l2"><a href="#7-spoken-scripts-for-the-hard-questions">7. Spoken scripts for the hard questions</a></li><li class="l2"><a href="#8-staff-training-quiz-generator">8. Staff training quiz generator</a></li><li class="l2"><a href="#9-menu-and-website-rewrite">9. Menu and website rewrite</a></li><li class="l2"><a href="#printable-body-map">Printable body map</a></li><li class="l2"><a href="#how-a-groomer-makes-money-with-this">How a groomer makes money with this</a></li></ul></div><div class="panel"><div class="panel-h">More in this type</div><ul class="entry-list"><li><a href="revenue-impact-and-metrics.html">Revenue impact, benchmarks and metrics for health observation with AI</a> <span class="muted">retention</span></li><li><a href="vet-referral-workflow.html">Vet referral workflow — from a finding on the table to a vet visit, a partner clinic and a returning client</a> <span class="muted">referral</span></li><li><a href="liability.html">Liability when groomers talk about pet health or use AI health tools — exposures, documentation, waiver wording, mistakes</a> <span class="muted">cost</span></li><li><a href="groomer-scope-of-practice.html">Groomer scope of practice — what you may and may not say about a pet&#x27;s health (and what AI changes)</a> <span class="muted">other</span></li><li><a href="wellness-check-upsell.html">The grooming wellness check — packaging, pricing and selling a documented nose-to-tail check without diagnosing</a> <span class="muted">upsell</span></li><li><a href="consumer-ai-health-apps.html">Consumer AI pet-health apps and devices — what exists, what is proven, how a groomer should respond</a> <span class="muted">retention</span></li><li><a href="fundamentals.html">Fundamentals — how AI health detection for pets works, what the evidence shows, and where a groomer fits</a> <span class="muted">other</span></li><li class="current"><a href="prompts-and-templates.html">Prompts and templates — observation-only report cards, a diagnosis-language checker, referral notes and staff training</a> <span class="muted">retention</span></li><li><a href="by-business-type.html">Health observation and AI by business type — salon, mobile, home-based, multi-location</a> <span class="muted">retention</span></li></ul><div class="more"><a href="index.html">All 9 entries in this type →</a></div></div><div class="panel"><div class="panel-h">Same revenue lever: retention</div><ul class="entry-list"><li><a href="../ai-client-communication-and-records/index.html">AI for client communication and grooming records</a> <span class="muted">retention</span></li><li><a href="../ai-client-communication-and-records/mistakes-and-failure-modes.html">Mistakes and failure modes — AI groom notes, report cards and client messages</a> <span class="muted">AI for client communication and grooming records · retention</span></li><li><a href="../../../02-pet-grooming/safety-animal-handling/incident-response-protocol.html">Incident response protocol — severity levels, owner scripts, incident report template</a> <span class="muted">Safety and animal handling · retention</span></li><li><a href="../../no-code-workflows/groom-notes-by-voice.html">Workflow 12 - Groom notes by voice, to a structured record and a report-card message</a> <span class="muted">No-code workflows · retention</span></li><li><a href="../../risks-and-compliance/hallucination-and-brand-risk.html">Hallucination and brand risk - real cases and guardrails for grooming AI</a> <span class="muted">AI risks and compliance for grooming businesses · retention</span></li><li><a href="../../../02-pet-grooming/health-findings-vet-referral/common-findings-checklist.html">Nose-to-tail findings checklist — what to look for, when, and how urgent it is</a> <span class="muted">Health findings and vet referral · retention</span></li><li><a href="../../ai-x-pet-marketing/ai-pet-lifecycle-marketing/prompts-and-templates.html">Lifecycle marketing prompts and templates — copy-paste set</a> <span class="muted">AI pet lifecycle marketing · retention</span></li><li><a href="../../ai-x-pet-marketing/ai-rebooking-and-winback/message-templates.html">Rebooking and win-back message templates (SMS, email, prompts)</a> <span class="muted">AI rebooking and win-back · retention</span></li></ul><div class="more"><a href="../../../tags/lever-retention.html">All retention entries →</a></div></div></aside>
+</div>
+<footer class="foot">Pet Grooming Growth Wiki · built 2026-12-24 · <a href="../../../about/conventions.html">about the source format</a></footer>
+<script src="../../../assets/nav.js"></script><script src="../../../assets/app.js"></script>
+</body>
+</html>
