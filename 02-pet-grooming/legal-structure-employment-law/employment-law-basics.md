@@ -50,7 +50,7 @@ A straight percentage of sales, or a percentage with a guarantee or draw, can be
 
 ### Does a grooming salon qualify?
 
-**Probably arguable, not settled.** I found no DOL ruling or court decision that decides it for pet grooming.
+**Arguable, not settled for salons.** In 2016 a federal trial court in Ohio found the exemption covered a commission groomer at an animal hospital, where hours were clocked ([opinion](https://www.govinfo.gov/content/pkg/USCOURTS-ohsd-1_15-cv-00184/pdf/USCOURTS-ohsd-1_15-cv-00184-1.pdf)). It does not bind other courts, and the hospital had to prove every part. I found no decision on a stand-alone grooming salon. Keep paying overtime unless a lawyer confirms the exemption.
 
 - *For:* the regulation describes an establishment that sells to the general public, serves the everyday needs of the community and sits at the end of the distribution chain, and lists barber shops among its examples ([29 CFR 779.318](https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol3/xml/CFR-2024-title29-vol3-sec779-318.xml)). A walk-in salon fits that description.
 - *For:* in May 2020 DOL withdrew its lists of businesses it had treated as lacking a retail concept, so every business is now judged by the same test ([Federal Register, May 19, 2020](https://www.govinfo.gov/content/pkg/FR-2020-05-19/html/2020-10250.htm)). That document mentions neither grooming nor kennels.
@@ -138,6 +138,8 @@ Back wages, **an equal amount again** as liquidated damages, and the employee's 
 ## Safe default and when to call a lawyer
 
 **Safe default:** W-2 pay, a time clock for everyone, a weekly minimum-wage check, paid short breaks, and overtime on every hour over 40 in a workweek (also daily in California). Hourly staff get the full 1.5 times their regular rate. Only where commission has already paid for every hour is the extra half enough. California also has double time. Do not rely on 7(i) until a lawyer confirms it in writing for your state.
+
+**Never cut hours, punish or fire someone for a complaint or an injury claim.** Call an employment lawyer first.
 
 **Call an employment lawyer** before you claim the exemption, if you have commission staff in California, if commission staff worked over 40 hours unpaid in the last three years, or when any wage letter arrives.
 

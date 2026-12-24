@@ -38,7 +38,7 @@ Grooming-specific rent data is thin. What I could find:
 - Snout Studios, a Los Angeles facility, starts private grooming suites at $450 a week plus a one-time initiation fee. That includes a table, storage, your own high-velocity dryer, shared tubs, towels and utilities; groomers bring tools and liability insurance ([Snout Studios](https://snoutstudios.co/)).
 - For comparison, hair salon booth rent in the US runs about $100 to $500 or more a week ([Vagaro](https://www.vagaro.com/en-gb/learn/salon-booth-rental-pricing-cost-guide)), and one small-business finance guide models a booth at $250 a week and repeats another guide's advice to keep rent within 15-25% of service revenue ([Nav](https://www.nav.com/blog/salon-suite-vs-booth-rental/)). A beauty-software vendor's survey found 74% of owners charge a flat amount ([Mangomint](https://www.mangomint.com/blog/booth-rent-vs-commission/)). These are hair-industry figures; grooming tables need tubs, dryers, kennels and drainage, so cost per station is higher.
 
-I could not verify a typical weekly grooming table rent for any specific city. Ask three local salons for their advertised rent, but never discuss or agree what either of you will charge.
+I could not verify a typical table rent for any city. One undated ad for downtown Toronto, seen in December 2026, asked C$2,800 a month (about C$646 a week) or C$200 a day. It did not say what was included, and an asking price is not what people pay. Ask three local salons for their advertised rent, but never discuss or agree what either of you will charge.
 
 ## Pricing your rent: cost-plus, then check affordability
 

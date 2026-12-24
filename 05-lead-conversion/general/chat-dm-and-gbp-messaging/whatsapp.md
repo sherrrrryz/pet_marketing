@@ -81,7 +81,7 @@ From WhatsApp's own feature list ([WhatsApp Business](https://www.whatsappbusine
 
 **Away**
 
-> Thanks for your message. We're closed right now and back at [8am tomorrow]. Leave your name and what you need and we'll reply first thing. To book now: [link]. If your pet is hurt or unwell, call your vet or [emergency clinic] now.
+> Thanks for your message. We're closed right now and back at [8am tomorrow]. Leave your name and what you need and we'll reply first thing. To ask for a visit, tell us your pet's age, vaccines, any health problems and any bites. If your pet is hurt or unwell, call your vet or [emergency clinic] now.
 
 **Quick replies** (the shortcut is what you type after `/`). For a new pet, ask about bites, health, age and vaccines before you send `/times` or `/full`.
 

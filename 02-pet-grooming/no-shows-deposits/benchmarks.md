@@ -70,7 +70,7 @@ Also from the same survey: 62% of cancelling clients give less than 24 hours' no
 | Automated waitlist | 12% more cancellations filled | Vendor claim | [GlossGenius](https://glossgenius.com/no-shows-protection-card-on-file) |
 | Whole system (one mobile fleet) | No-shows down 80% | Vendor case study, no baseline given | [MoeGo](https://www.moego.pet/blog/does-rebooking-reduce-no-shows-pet-grooming) |
 
-Honest summary: reminders have real (healthcare) evidence behind them; deposits and fees have only vendor numbers, but they all point the same way. A 30-50% cut in your rate from reminders plus card on file is a planning guess (unsourced estimate); check your own before-and-after.
+Honest summary: reminders have real (healthcare) evidence behind them; deposits and fees have vendor claims and one survey of vet managers' opinions. Nobody has measured the effect in grooming. A 30-50% cut in your rate from reminders plus card on file is a planning guess (unsourced estimate); check your own before-and-after.
 
 ## 5. What groomers actually charge
 

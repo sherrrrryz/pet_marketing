@@ -80,7 +80,7 @@ Fifteen ways grooming businesses lose money or people through pay, each with the
 
 ### 12. Training repayment and tool-debt clauses
 
-- **Reality:** PetSmart's $5,000 training repayment agreement led to a class action ([ClassAction.org](https://classaction.org/news/petsmart-hit-with-class-action-for-allegedly-saddling-groomers-with-debt)) and, separately, a $225,000 payment to Colorado in 2025, in which PetSmart denied wrongdoing ([Colorado Attorney General](https://coag.gov/press-releases/attorney-general-phil-weiser-petsmart-reach-settlement/)).
+- **Reality:** PetSmart's $5,000 training repayment agreement led to a class action ([ClassAction.org](https://classaction.org/news/petsmart-hit-with-class-action-for-allegedly-saddling-groomers-with-debt)) and, separately, a $225,000 payment to Colorado in 2025, in which PetSmart denied wrongdoing ([Colorado Attorney General](https://coag.gov/press-releases/attorney-general-phil-weiser-petsmart-reach-settlement/)). It also settled with Pennsylvania in 2024 ([WPXI](https://www.wpxi.com/news/local/settlement-reached-with-petsmart-after-some-pa-employees-had-repay-free-training/CUHDFX2DVJAQREN5ZS3R7GI3FQ)).
 - **Fix:** retain with a ladder and a retention bonus paid for staying, not a debt owed for leaving. If you use a repayment clause, have a lawyer check state law.
 
 ## Behavioural mistakes

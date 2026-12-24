@@ -68,7 +68,7 @@ Every message not finished on the spot gets: time, client, pet, number, what the
 
 ## At the desk
 
-- At drop-off, greet both by name. At pickup, ask for the pet's name and the name on the account, and never say the pet's name first.
+- At drop-off, greet both by name. At pickup, ask the person for their name, the pet's name and the booking, and check ID against the names on file. Never say the pet's name first.
 - Dogs on lead or in carriers; give cats and nervous dogs a separate corner or a car-side handover.
 - Never discuss another client, pet or balance within earshot.
 - Release a pet only to the owner or a named adult.

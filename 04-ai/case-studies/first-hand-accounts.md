@@ -12,9 +12,9 @@ last_updated: 2026-12-24
 
 # What owners and callers say, in their own words
 
-Vendors publish the wins. Forums, app-store reviews and seller communities show the rest. The [community-insights folder](../../07-community-insights/ai-tools-and-ai-receptionists/_overview.md) read 27 such threads and review pages in December 2026. This file takes from it only what should change how a groomer buys and sets up AI.
+Vendors publish the wins. Forums, app-store reviews and seller communities show the rest. The [community-insights folder](../../07-community-insights/ai-tools-and-ai-receptionists/_overview.md) has read 110 sources so far. The table below uses only the first 27. This file takes from it only what should change how a groomer buys and sets up AI.
 
-**How far to trust this.** These are anecdotes, picked by searching, and mostly not from groomers. Only one working groomer describes using AI in an independent thread. Nobody measured a booking rate. Use the stories to find faults to test for, never to forecast income.
+**How far to trust this.** These are anecdotes, picked by searching, and mostly not from groomers. Only one working groomer describes using AI in an independent thread. Three grooming businesses have since praised an AI phone in short reviews, one of them seen only in a search summary. Nobody checked their results. Nobody measured a booking rate. Use the stories to find faults to test for, never to forecast income.
 
 ## What they report
 
@@ -27,9 +27,9 @@ Vendors publish the wins. Forums, app-store reviews and seller communities show 
 | Wrong facts or numbers from an AI writing or reporting tool | 3 | Check the figure in the client record before acting |
 | Trouble with cancelling, refunds or charges | 3 | Go month to month and keep ownership of your number |
 
-These are early counts from the first 27 threads. The community folder has since grown to 66 sources: callers disliked it or hung up in 14, calls went well in 8, and 6 of those report both. The pattern is the same.
+These are early counts from the first 27 threads. The community folder has since grown to 110 sources: callers disliked it, hung up or asked for a person in 20, calls went well in 10, and seven of those report both. Counts are not rates.
 
-Current counts are in the [thread table](../../07-community-insights/ai-tools-and-ai-receptionists/_overview.md); four threads hold both good and bad calls.
+Current counts are in the [thread table](../../07-community-insights/ai-tools-and-ai-receptionists/_overview.md).
 
 ## Five accounts worth knowing
 

@@ -36,7 +36,7 @@ Leave out: "unfortunately", "we hate to do this", "we have no choice", a list of
 | 2 | Email | 30-60 days | All clients active in last 12 months |
 | 3 | Desk sign / van card | 30-60 days | Walk-in traffic |
 | 4 | In person at checkout | Every visit in the notice window | Each client, by name |
-| 5 | SMS | 2-3 weeks | Email non-openers who consented to texts |
+| 5 | SMS | At least 30 days | Email non-openers who consented to texts. Say it again at the next visit |
 | 6 | Website, Google Business Profile, booking app | Flip on the day | Public |
 
 Timings follow [Zenoti's](https://www.zenoti.com/thecheckin/how-to-raise-salon-prices) sequence (email, then SMS, then in person; team briefed first). A public social post is optional. For most independents I would skip it: it invites comment-thread debate from non-clients (unsourced estimate).

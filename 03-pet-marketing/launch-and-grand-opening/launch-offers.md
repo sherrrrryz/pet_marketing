@@ -63,7 +63,7 @@ Three grooms prepaid at opening for the price of 2.7 (10% off). The discount las
 
 ### 5. Partner card
 
-A card held by vets, trainers and pet stores: "Compliments of [Partner Name]: free [add-on] at your first visit to [Business Name]." Same cost as offer 1, but the partner is the one giving the gift, which is why they hand it out. Use different card colors per partner to track source.
+A card held by vets, trainers and pet stores: "Compliments of [Partner Name]: free [add-on] at your first visit to [Business Name]." Same cost as offer 1, but the partner is the one giving the gift, which is why they hand it out. A vet clinic receives nothing for sharing it. Use different card colors per partner to track source.
 
 ### 6. Percentage off the first groom (use sparingly)
 

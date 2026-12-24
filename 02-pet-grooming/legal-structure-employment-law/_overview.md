@@ -30,7 +30,7 @@ Grooming margins are thin and legal losses arrive in lumps. One commission groom
 ## Eight takeaways
 
 1. **An LLC does not cover your own scissors.** It generally shields you from staff errors and business debts, not your own negligence. Solo owners need insurance first; owners with staff need both. ([Entity choice](./entity-choice.md))
-2. **Commission does not cancel overtime.** The federal 7(i) exemption needs three tests, including pay above $10.875 an hour, plus specific payroll records. I found no ruling on grooming salons. In California it probably fails. Safe default: pay the overtime. ([Basics](./employment-law-basics.md))
+2. **Commission does not cancel overtime.** The federal 7(i) exemption needs three tests, including pay above $10.875 an hour, plus specific payroll records. One federal trial court (Southern District of Ohio, 2016) applied it to a groomer at an animal hospital. I found no ruling on a grooming salon. In California it probably fails. Safe default: pay the overtime. ([Basics](./employment-law-basics.md))
 3. **A court has already ruled on 50% commission groomers.** In *Concord Enterprises* (Tennessee, 2017) they were employees, though they set their own prices, and the salon owed unemployment tax for 2006 to 2011. Tennessee has used a different test since 2020, but other states still use the one applied here. ([Misclassification](./contractor-misclassification-tests.md))
 4. **Fixing it early is cheap.** On $54,000 of yearly pay, the IRS settlement program costs about $577, against about $17,300 of federal exposure over three years. That is only if you qualify, and it does not settle state tax, unpaid overtime or injury claims. See a lawyer before you file.
 5. **Minimum wages move again on January 1, 2027**: California $17.40, Washington $17.73, New Jersey $16.48 ($16.25 under six staff), Michigan $15.00. New York does not change. ([State table](./state-wage-law-table.md))
@@ -66,11 +66,11 @@ Grooming margins are thin and legal losses arrive in lumps. One commission groom
 
 ## What is uncertain
 
-- No agency ruling was found on whether section 7(i) covers pet grooming.
+- No agency ruling was found on whether section 7(i) covers a stand-alone grooming salon. The 2016 Ohio opinion quotes a 1994 Department of Labor letter saying commission groomers at an animal hospital may be covered.
 - The state, province and small-claims tables are partial surveys. Unchecked cells are marked "(u)" or "unverified: official page not read".
 - Several official sites refused automated reading, including dol.gov, California's statute site and some state courts. Those points were moved to other official sources or marked unverified.
 - "Model knowledge" means no source was checked.
-- I found no court or agency ruling that names pet groomers on overtime, New York weekly pay or California commission pay.
+- Two rulings deal with a groomer and overtime ([details](../../07-community-insights/pay-commission-and-booth-rent/wage-claims-and-results.md)). In 2016 a federal trial court in southern Ohio found a vet hospital's commission groomer exempt. In August 2026 a New York board upheld an order that counted a commission groomer's overtime hours, where the owner had no proper time records. Neither settles the federal exemption for a grooming salon. I found no ruling that names groomers on New York weekly pay or California commission pay.
 
 ## When in doubt: the safe defaults
 

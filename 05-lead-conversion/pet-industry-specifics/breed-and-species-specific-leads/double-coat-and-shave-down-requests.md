@@ -49,7 +49,7 @@ Almost nobody wants a bald husky. They want one of four things, and each has a b
 Order matters. Lead with yes, give the reason in one sentence, describe the result, then price and book.
 
 1. **Yes first:** "We can definitely get him comfortable for summer."
-2. **One-sentence reason:** "With a double coat like a husky's we don't shave to the skin unless a vet asks for it — that coat is his insulation and sunscreen, and on some dogs it grows back patchy."
+2. **One-sentence reason:** "With a double coat like a husky's we don't shave to the skin unless a vet asks for it. On some dogs it grows back patchy, and bare skin can burn in the sun."
 3. **The alternative, described as a result:** "What works better is a deep de-shed: bath, blow-out, and we pull all the dead undercoat. He'll look the same but feel about half as thick, and you'll see far less hair at home for a few weeks."
 4. **Range and time:** "For a husky that's usually $X to $Y depending on how much undercoat is packed in, and about two to two and a half hours."
 5. **Ask about bites, health, age and vaccines, then book and set the cycle:** "I have Thursday at 9 or Saturday at 8. Most husky owners come every eight weeks in spring and summer."

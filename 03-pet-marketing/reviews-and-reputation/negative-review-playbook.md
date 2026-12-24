@@ -78,7 +78,7 @@ Under 100 words. Google advises being honest about mistakes without accepting re
 Keep only the lines that are true for this visit, and use names only if the reviewer did.
 
 **Matted coat shaved down**
-> [Owner First Name], I'm sorry [Pet Name]'s haircut was a shock. The coat was matted tightly against the skin, and brushing that out would have been painful, so we chose the humane option. I'm sorry the length came as a surprise. I'd like to help you keep the new coat on track. Please call me at [Phone]. - [Your Name], owner
+> [Owner First Name], I'm sorry the short cut was a shock. When a coat is matted close to the skin, brushing it out can hurt, so we suggest clipping. Please call me at [Phone]. - [Your Name], owner
 
 **Nick, razor irritation or minor injury** (your insurer sees it before you post)
 > [Owner First Name], I'm so sorry to read this, and I hope [Pet Name] is comfortable. I'm looking into it myself and I've left you a voicemail so we can talk. If [he/she] is sore or unwell, please see a vet now; don't wait for my call. You can reach me directly at [Phone]. - [Your Name], owner
@@ -86,10 +86,10 @@ Keep only the lines that are true for this visit, and use names only if the revi
 Keep injury replies short. Do not argue causation in public and do not post medical detail. Call your insurer before discussing payment specifics in writing.
 
 **Price higher than expected**
-> Thank you for the feedback, [Owner First Name]. Our quotes are a range because the final price depends on coat condition and the time the groom takes, and [Pet Name]'s visit ran well over the standard time. I'm sorry the total was a surprise. I'd like to go through it with you. I'd welcome a call at [Phone]. - [Your Name]
+> Thank you for the feedback, [Owner First Name]. Our quotes are a range because the final price depends on coat condition and the time a groom takes. I'm sorry the total was a surprise. I'd like to go through it with you. I'd welcome a call at [Phone]. - [Your Name]
 
 **Service refused for aggression or health**
-> [Owner First Name], I understand the frustration of being turned away. [Pet Name] was showing signs of serious stress, and continuing would have put [him/her] and our groomer at risk, so we stopped. We'd be glad to recommend a vet-supervised option that may suit [him/her] better. Please reach me at [Phone]. - [Your Name]
+> [Owner First Name], I understand the frustration of being turned away. We stop when carrying on could put a pet or person at risk. Please call me at [Phone] about other options. - [Your Name]
 
 **No-show or late fee**
 If the pet became ill or was hurt soon after a visit to you, do not post this: leave out the fee and the refund, call the owner, and call your insurer the same day.

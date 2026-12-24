@@ -91,7 +91,7 @@ Marketplaces such as Groomit matter differently: they are a lead source as much 
 
 | Barkbus trait | Counter |
 |---|---|
-| $120 to $350+ | Price 10% to 25% below in the same metro if your costs allow, or match and add the named-groomer promise |
+| $120 to $350+ | Set your price from your own costs, then show the named-groomer promise |
 | 100% late-cancel fee | "Life happens: one free reschedule a year, and always free if your pet is ill or hurt." |
 | Assigned stylist | "You will always know who is coming, because it is always me." |
 | Metro-wide routing | Street-level density: "I'm on your street every fourth Tuesday." See [zone-days](../mobile-route-density-marketing/zone-days.md) |

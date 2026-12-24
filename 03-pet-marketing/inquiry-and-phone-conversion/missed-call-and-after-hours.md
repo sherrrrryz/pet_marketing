@@ -60,15 +60,15 @@ One message, one question, one link. Ask for the details that let you quote, the
 
 **Open hours**
 
-> "Hi, it's [Your Name] at [Salon Name]. Sorry we missed you, we're mid-groom! What's your dog's name and breed, and any bites or health problems? Reply here and we'll get you sorted, or book anytime: [link]. If your pet is hurt or unwell, please call your vet or an emergency vet now."
+> "Hi, it's [Your Name] at [Salon Name]. Sorry we missed you, we're mid-groom! What's your dog's name and breed, and any bites or health problems? Reply here and we'll get you sorted. To ask for a visit: [link]. You are booked when you hear from us. If your pet is hurt or unwell, please call your vet or an emergency vet now. Reply STOP to opt out."
 
 **After hours**
 
-> "Hi from [Salon Name]! We're closed until [time] tomorrow. Tell us your dog's name, breed, any bites or health problems, and what you need, and we'll reply first thing. To grab a spot now: [link]. If your pet is hurt or unwell, please call your vet or an emergency vet now."
+> "Hi from [Salon Name]! We're closed until [time] tomorrow. Tell us your dog's name, breed, any bites or health problems, and what you need, and we'll reply first thing. To ask for a visit: [link]. You are booked when you hear from us. If your pet is hurt or unwell, please call your vet or an emergency vet now. Reply STOP to opt out."
 
 **Mobile**
 
-> "Hi, [Your Name] from [Business Name] here. I'm with a dog right now. What's your ZIP, your dog's breed and age, and any bites, health problems or missed vaccines? I'll text back by [time] with openings in your area. If your pet is hurt or unwell, please call your vet or an emergency vet now."
+> "Hi, [Your Name] from [Business Name] here. I'm with a dog right now. What's your ZIP, your dog's breed and age, and any bites, health problems or missed vaccines? I'll text back by [time] with openings in your area. If your pet is hurt or unwell, please call your vet or an emergency vet now. Reply STOP to opt out."
 
 **Before any follow-up:** a missed call is not consent to marketing. Send touches 2 and 3 by hand, only to new-client callers, between 9 a.m. and 8 p.m., and never after a STOP ([rules](#texting-rules-to-respect)).
 
@@ -99,8 +99,8 @@ Consider it when you still miss more than five new-client calls a week with text
 
 Two grooming examples, both published by the vendor and neither independently checked:
 
-- **Woofie's North Atlanta** (mobile, two groomers) uses an AI receptionist, then texts appointment times. The owner estimates that lead conversion improved by at least 50% ([Quo customer story](https://www.quo.com/customers/woofies)).
-- **Barks N Bubbles** was missing 25 to 30 calls a day in its busiest season. With an automatic text to missed callers it reports five extra appointments a day at about $50 each, which is the $250 a day in the headline, and 20 or more extra calls answered a day ([Weave](https://content.getweave.com/barks-n-bubbles-replaces-missed-calls-with-more-revenue-with-weave/barks-n-bubbles-success-story-original), undated). That is a high-volume shop; do not expect the same in a two-groomer salon.
+- **Woofie's North Atlanta** (mobile, two groomers) uses an AI receptionist, then texts appointment times. The owner estimates that lead conversion improved by at least 50% ([Quo customer story](https://www.quo.com/customers/woofies)). The owner later joined the seller's sales team, and the figure is his estimate with no counts.
+- **Barks N Bubbles** was missing 25 to 30 calls a day in its busiest season. With an automatic text to missed callers it reports five extra appointments a day at about $50 each, which is the $250 a day in the headline, and 20 or more extra calls answered a day ([Weave](https://content.getweave.com/barks-n-bubbles-replaces-missed-calls-with-more-revenue-with-weave/barks-n-bubbles-success-story-original), undated). The seller's PDF says the old phone line was also dropping 20 to 30 calls a day, so the new line may explain part of it. That is a high-volume shop; do not expect the same in a two-groomer salon.
 
 ## How a groomer makes money with this
 

@@ -41,7 +41,7 @@ Maximum 500. Under 300, keep looking.
 ### Field checks no dataset gives you
 
 - Park outside for an hour at 8 a.m. on a weekday and 10 a.m. on Saturday. Count dogs walked past, cars turning in, and whether turning left into the lot is possible.
-- Call five nearby groomers as a customer and ask for the next Saturday opening. Two or more weeks out at most of them means unmet demand ([../competitive-analysis/mystery-shopping.md](../competitive-analysis/mystery-shopping.md)).
+- Check the next Saturday opening on five nearby booking pages. If you call, say you are a groomer and ask only if they take new clients. Two or more weeks out at most of them means unmet demand ([../competitive-analysis/mystery-shopping.md](../competitive-analysis/mystery-shopping.md)).
 - Ask the two nearest vets and the nearest pet-supply store who they refer grooming to, and whether those shops are taking new clients.
 - Check permits before you sign, and sign only if you can leave when a permit is refused. Read the lease for exclusivity (no second groomer in the center), sign rights, water and drain capacity, and noise clauses.
 

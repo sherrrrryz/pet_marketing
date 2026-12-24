@@ -110,8 +110,8 @@ First phone the client and ask them to have a vet see the pet today. Then notify
 **25. Minor injury, you have not reached them yet**
 > [Name], I'm sorry to read this and concerned for [Pet]. Please have your vet take a look today if you haven't already. I'm looking into the visit now and have left you a message. Please call me directly at [phone]. — [Your name], owner
 
-**26. Minor injury, you are already talking**
-> [Name], thank you for speaking with me today. [Pet]'s recovery comes first, and I'll stay in touch with you directly. — [Your name], owner
+**26. Minor injury, you are already talking** (post only after your insurer has seen it)
+> [Name], thank you for speaking with me today. I'll stay in touch with you directly. — [Your name], owner
 
 **27. Skin irritation noticed later**
 > [Name], I'm sorry [Pet] is uncomfortable. If you haven't already, please check with your veterinarian, and call me at [phone] so I can review the visit with you. — [Your name]

@@ -48,6 +48,7 @@ Send these by email so the answers are in writing. Ask for the policy clause beh
 15. What are the deductibles on each line?
 16. How fast can you issue a certificate naming an additional insured, and what does it cost?
 17. How do I report a claim, do small claims affect my renewal, and may I pay a first vet visit without your consent?
+18. If a client sues me, do you pay my lawyer, even if they say I did it on purpose? Am I covered for flood?
 
 ## 2. Quote comparison sheet
 

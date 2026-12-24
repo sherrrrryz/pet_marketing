@@ -97,7 +97,7 @@ What to do:
 1. Search the zoning, health and animal chapters of your city and county code for an outright ban (free).
 2. Read the HOA or strata documents and the lease (one evening, free), and email planning for the zoning district and home-occupation rules (free).
 3. Run the cap math against your income target.
-4. Talk to the two or three nearest neighbours ([`neighbors-parking-and-noise.md`](./neighbors-parking-and-noise.md)).
+4. Talk to the two or three nearest neighbours ([`neighbors-parking-and-noise.md`](./neighbors-parking-and-noise.md)). Their goodwill does not replace the permit.
 5. Get insurance quotes.
 6. Wait until the city, the HOA or landlord (if any) and the insurer have each said yes in writing. Only then get contractor quotes, apply for permits and spend money.
 
@@ -105,15 +105,15 @@ Steps 1 to 5 cost almost nothing and take about two weeks. Skipping them puts a 
 
 ## If the answer is no
 
-- Apply for a variance or conditional use if the code offers one. Expect a hearing and neighbour notice.
+- Apply for a variance or conditional use if the code offers one. Expect a hearing and neighbour notice. Staff advise and the board decides. In Indianapolis a board approved a home groomer in 2025 against staff advice; in Bristol, Connecticut, a board refused one in 2024 with no neighbour objecting ([cases](../../07-community-insights/home-based-groomers/refused-or-shut-down.md)).
 - Switch to house-call or mobile so clients never come to the house. In New York City confirm this with the Health Department first ([`../mobile-grooming-operations/van-vs-trailer-vs-house-call.md`](../mobile-grooming-operations/van-vs-trailer-vs-house-call.md)).
 - Rent a table in an existing salon ([`../staffing-compensation/booth-rental-and-chair-rent.md`](../staffing-compensation/booth-rental-and-chair-rent.md)).
-- Do not operate quietly and hope. Enforcement is complaint-driven and one neighbour is enough, as Lewes shows.
+- Do not operate quietly and hope. One complaint can be enough: a Michigan couple say a single anonymous complaint shut them for about eight months ([cases](../../07-community-insights/home-based-groomers/refused-or-shut-down.md)).
 
 ## How a groomer makes money with this
 
 - Clear all four layers before spending on the build. The checks are free; the conversion is not.
-- Get every approval as an email or letter with a name and a code section, and keep them in one folder. That folder protects the permit when a complaint arrives and adds value if you sell the house to another home-based operator.
+- Get every approval as an email or letter with a name and a code section, and keep them in one folder. That folder protects the permit when a complaint arrives. Ask if the permit passes to a buyer; several we read do not.
 - Convert the legal cap into dogs a year and multiply by your ticket before you commit. If the result is under your income target, choose another model now.
 - Where grooming is not named in the code, make a specific request (hours, dogs per day, no boarding, off-street parking). It gives staff something they can approve.
 - Renew on time. A lapsed two-year permit (Portland, Winnipeg) hands a complaining neighbour an easy win.

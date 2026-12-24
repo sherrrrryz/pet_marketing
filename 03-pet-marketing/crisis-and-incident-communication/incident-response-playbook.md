@@ -64,7 +64,7 @@ Time | Who | Channel | What was said or done | Next promise and due time
 | Editing or deleting records or footage | Preserve everything |
 | Paying in exchange for silence | Pay the care costs your insurer has approved, without review conditions |
 
-The last row matters: a US federal law, the Consumer Review Fairness Act, bars standard-form contract terms that restrict or penalise customer reviews, enforced by the FTC and state attorneys general ([overview](https://www.wiggin.com/publication/consumer-review-fairness-act-codified-consumers-right-to-complain/)). Check your intake form for any "no negative reviews" line. An individually negotiated settlement is a different matter, and one for a lawyer. Never tie payment to removing or withholding a review without legal advice.
+The last row matters: a US federal law, the Consumer Review Fairness Act, bars standard-form contract terms that restrict or penalise customer reviews, enforced by the FTC and state attorneys general ([overview](https://www.wiggin.com/publication/consumer-review-fairness-act-codified-consumers-right-to-complain/)). Check your intake form for any "no negative reviews" line. An individually negotiated settlement is a different matter, and one for a lawyer. Never tie payment to removing or withholding a review.
 
 ## First-hour call order
 

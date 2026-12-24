@@ -65,7 +65,7 @@ Each rung should raise the booking rate; nobody has published by how much. Your 
 
 ## 4. Give-first ledger
 
-Keep an informal ledger per partner: what you gave (clients sent, reviews written, social features, staff-dog discounts, food dropped off) and what you received. Aim to be ahead on the giving side for the first 90 days. Reciprocity is the mechanism; the ledger makes it deliberate. If after 90 days and two honest check-ins you have given five things and received none, downgrade that partner to "passive". Do not run this as a trade with vet clinics: send dogs to a vet because the dog needs one, and keep gifts out of it.
+Keep an informal ledger per partner: what you gave (clients sent, social features, staff-dog discounts, food dropped off) and what you received. Aim to be ahead on the giving side for the first 90 days. Reciprocity is the mechanism; the ledger makes it deliberate. If after 90 days and two honest check-ins you have given five things and received none, downgrade that partner to "passive". Do not run this as a trade with vet clinics: send dogs to a vet because the dog needs one, and keep gifts out of it.
 
 ## 5. The 20/60/20 partner portfolio
 

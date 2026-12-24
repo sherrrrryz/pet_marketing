@@ -52,7 +52,7 @@ None. OneWave searches your money terms and fetches competitor profiles, which w
 
 ## Method it encodes
 
-**OneWave (the most opinionated):** five steps — baseline, profile audit, review engine, NAP sweep, website local layer. Rules: primary category first, always; compare against the real map-pack winners; no fake reviews, review gating or keyword-stuffed names; flag doorway pages instead of building them; re-audit at four to six weeks. The review step produces a concrete system: when to ask (the moment of delight), the exact ask message with a direct link, and a weekly cadence to close the gap to the top three.
+**OneWave (the most opinionated):** five steps — baseline, profile audit, review engine, NAP sweep, website local layer. Rules: primary category first, always; compare against the real map-pack winners; no fake reviews, review gating or keyword-stuffed names; flag doorway pages instead of building them; re-audit at four to six weeks. The review step produces a concrete system: when to ask (the skill says the moment of delight; ask every client, not only the happy ones), the exact ask message with a direct link, and a weekly cadence to close the gap to the top three.
 
 **kostja94 (the most compliance-minded):** hands schema and location pages to sibling skills. Hard prohibitions: no keywords in the name, no P.O. boxes or unstaffed virtual offices, no fake or incentivized reviews, and never edit a live profile without explicit approval. Confirms storefront, service-area or hybrid first. Citations: correct and de-duplicate before adding; Google, Apple, Bing, Yelp, Facebook, Nextdoor, then trusted vertical directories.
 

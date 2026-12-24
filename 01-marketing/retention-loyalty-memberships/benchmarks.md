@@ -98,7 +98,7 @@ Reading: a fee charged afterwards does little if few people miss. Money held at 
 | Petbar membership revenue per store | $143,095 of $532,827 (27%), FY2024, 28 stores | [1851 Franchise](https://1851franchise.com/petbar-franchise-deep-dive-2729714), sponsored page quoting the disclosure document |
 | Petbar members at one store | 250 (Cedar Park, Texas, April 2025) | [Community Impact](https://communityimpact.com/cedar-park-far-northwest-austin/business/petbar-creates-a-paw-sitive-washing-and-grooming-space-for-cedar-park-pets/) |
 | Woof Gang | No chain-wide grooming membership found | Web searches only, December 2026 |
-| Grooming membership churn | Not published by any operator found | — |
+| Grooming membership churn | One operator only: about 3% a month at one Alabama Scenthound shop (bath-and-hygiene plan, not haircuts), highest in a member's first three months. One owner's rough figure in a teaching case. No chain-wide rate found | Yale case, Mar 2024 |
 
 Roughly a third of membership churn in Recurly's data is involuntary (failed cards), which is why card-retry and update-your-card messages matter ([membership-design.md](membership-design.md)).
 

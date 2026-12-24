@@ -31,7 +31,9 @@ This is general guidance, not veterinary or medical advice.
 | Stopped eating or stopped grooming itself lately? | Do not groom. Vet first; if it is not eating, tell the owner to call the vet today |
 | Older (our line is 11, unsourced) or very overweight? | Senior release, short plan, breaks |
 | Flat-faced (Persian, Exotic)? | Short plan, no muzzle, never cage-dried |
-| Bitten someone, or needed sedation before? | Refer to a vet, or a short trial with two trained people |
+| Bitten someone and broken the skin? | No trial. Refer to a vet clinic that grooms |
+| Growled, snapped, or bitten without breaking skin? | A named person decides before any time is given. If yes: a short visit, two trained people, stop at the first red sign |
+| Needed sedation before? | Ask what for. No groom unless the vet agrees, in writing, to an awake visit |
 | Given any medicine today, including something to calm it? | Do not groom. Call the vet who prescribed it |
 | Rabies vaccine current? | Record the date. Follow local law |
 
@@ -76,7 +78,7 @@ At one US hospital, 57 of 193 people treated for cat bites to the hand (30%) wer
 5. Record the time, the cat and its rabies date. Ask the local health authority whether the bite must be reported **before the cat goes home**.
 6. For employees, tell your workers' compensation insurer the same day ([steps](../insurance-liability/workers-comp-and-bites.md)).
 
-**What a bite costs a solo groomer.** Five days off at $450 a day is $2,250 of lost sales. A stopped groom costs about $95. The stop is always cheaper.
+**What a bite costs a solo groomer.** Five days off at $450 a day is $2,250 of lost sales. That is an example, not a finding: reported cases run from one day off to about a month. A stopped groom costs about $95. The stop is always cheaper.
 
 ## Before you open a carrier
 

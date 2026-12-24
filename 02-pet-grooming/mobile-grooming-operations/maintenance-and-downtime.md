@@ -59,7 +59,7 @@ Log every service with date, miles and generator hours. The log is worth real mo
 - Put **four service days** in the calendar at the start of the year, in your slowest weeks (often late January and late summer; see [seasonality](../seasonality/demand-calendar.md)). Block them before clients book them.
 - Use a mobile mechanic or an early drop-off so a routine service costs half a day, not a whole one.
 - Find, in advance: a chassis dealer with a lift and door tall enough for a 9'5" to 10'4" van, an RV technician for plumbing and 120 V work, a tyre shop that stocks your load-rated size, and your converter's support line. Put the four numbers in your phone today.
-- Use the warranty. Wag'n Tails' upfit carries a five-year limited workmanship warranty ([Wag'n Tails](https://www.wagntails.com/)); a Hanvey warranty document lists seven years on the floor and fresh tank and one year on the table and water pump (search excerpt, page not opened). Ask for the warranty terms before you buy and book warranty work on a planned service day.
+- Use the warranty. Wag'n Tails' upfit carries a five-year limited workmanship warranty ([Wag'n Tails](https://www.wagntails.com/)); a Hanvey warranty document lists seven years on the floor and fresh tank and one year on the table and water pump (search excerpt, page not opened). Ask for the warranty terms before you buy and book warranty work on a planned service day. A generator warranty may end by hours before it ends by years. One groomer reported a limit of two years or 2,000 hours. At six hours a day, 240 days a year, that is about 17 months.
 
 ## Plan the unplanned downtime
 

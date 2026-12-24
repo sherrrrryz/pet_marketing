@@ -62,7 +62,7 @@ These rows cover grooming only. If you board, or offer daycare, use the [boardin
 | New Hampshire | [RSA 437](https://gc.nh.gov/rsa/html/XL/437/437-mrg.htm) |
 | New Jersey | No licence in force; bills pending ([tracker](./pending-legislation.md)). Blog claims of an existing certification are unsupported |
 | New York | No state licence; bills pending. **Dryer law and pesticide rules apply** (below) |
-| North Carolina | Boarding kennels only, and a grooming business that housed boarders was penalised for lacking a licence (search excerpt, page not opened) |
+| North Carolina | Boarding kennels only, and a grooming business that housed boarders was penalised for lacking a licence (search excerpt, page not opened). A grooming salon licensed there as a boarding kennel was fined $500 in April 2024 over records, a missing incident file and a death not reported within 48 hours ([state notice](https://www.ncagr.gov/veterinary/modern-pet-salon/open)) |
 | North Dakota | [Chapter 36-21.1](https://www.ndlegis.gov/cencode/t36c21-1.pdf) |
 | Oklahoma | [Title 4](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os4.pdf) |
 | Oregon | [ORS 609](https://www.oregonlegislature.gov/bills_laws/ors/ors609.html) |

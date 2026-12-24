@@ -98,7 +98,7 @@ Ask everyone, do not offer a reward tied to a positive review, and do not screen
 | 8 | 95 | 66 | 35 |
 | 13 | 150 | 105 | 50 |
 
-At a 70% second-visit rate this path reaches 100 retained clients around week 12 to 13. The figures are a planning target (unsourced estimate); the Bark Place case reached 188 clients in about three months ([MoeGo](https://www.moego.pet/blog/bark-place-dog-spa)).
+At a 70% second-visit rate this path reaches 100 retained clients around week 12 to 13. This is our own target, not a sourced figure, and a good case. One software seller's story reports 188 clients in about three months, after 93 signed up before opening ([MoeGo](https://www.moego.pet/blog/bark-place-dog-spa)). It does not say how many came back. Other owners report about six months to a first profit, or about 18 months to enough repeat clients ([how long it took](../../07-community-insights/first-clients-and-filling-the-book/how-long-it-took.md)). Plan cash for the slow case.
 
 ## How a groomer makes money with this
 

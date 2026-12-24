@@ -78,9 +78,9 @@ Rubric for each line is in [`competitor-audit.md`](competitor-audit.md). Score 0
 | Tone (1-5) | |
 | One thing to copy | |
 
-## Script 1: Contact-shop call (use on yourself and competitors)
+## Script 1: Contact-shop call (your own shop)
 
-Ask only what a real customer would. Do not record without checking consent law ([`mystery-shopping.md`](mystery-shopping.md)). Do not confirm a booking you will not keep.
+Use this on your own shop, with a friend's real dog. For rivals, read their public prices. Ask only what a real customer would. Do not record without checking consent law ([`mystery-shopping.md`](mystery-shopping.md)). Do not confirm a booking you will not keep.
 
 > "Hi, I'm looking for a groomer for my dog. He's a [50-pound goldendoodle], about [two] years old, last groomed around [eight] weeks ago, coat's in decent shape. Could you tell me roughly what a full groom would run?"
 

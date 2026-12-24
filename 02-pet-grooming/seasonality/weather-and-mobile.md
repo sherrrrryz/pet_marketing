@@ -88,7 +88,7 @@ Never send a damp dog across a frozen yard, and never let revenue decide a road-
 
 > "We follow official weather warnings. If a winter storm, freezing rain, extreme cold or extreme heat warning covers your area at 7 am, or one hour before your visit if that is earlier, we will move your visit at no charge and offer two new dates by text. On days we are running, our normal cancellation policy applies. In winter, please clear and salt a flat space for the van. In summer, visits may start from 6:30 am."
 
-Do not charge a late fee for genuine weather. Do charge when the van is running and the client simply prefers not to go out; otherwise every grey sky becomes a cancellation.
+Do not charge a late fee for genuine weather. If the van is running and the client simply prefers not to go ahead, use your normal policy: the first miss is free, and a person checks each charge.
 
 ## Staffed vans
 

@@ -140,7 +140,7 @@ Change made: ______________________  Owner of change: ______  Due: ____
 Signed (staff): ____________  Signed (owner/manager): ____________
 ```
 
-In some places this is already law. West Hollywood, California requires groomers to keep an incident file covering three years, open to the public on request, and to phone the city within 24 hours about any grooming injury needing medical attention or any death ([Municipal Code ch. 5.18](https://gocodebook.com/library/us/ca/west-hollywood/title-5-business-licenses-regulations-and-permits/article-2-specific-businesses-regulated/chapter-5.18-animal-grooming)). New Jersey's 2018 licensing bill, never enacted, would also have required an incident file ([A3044 text](https://pub.njleg.gov/Bills/2018/A3500/3044_R1.HTM) (search excerpt, page not opened)).
+In some places this is already law. West Hollywood, California requires groomers to keep an incident file covering three years, open to the public on request, and to phone the city within 24 hours about any grooming injury needing medical attention or any death ([Municipal Code ch. 5.18](https://gocodebook.com/library/us/ca/west-hollywood/title-5-business-licenses-regulations-and-permits/article-2-specific-businesses-regulated/chapter-5.18-animal-grooming)). North Carolina requires licensed boarding kennels, including a salon that holds that license, to keep an incident file and to report a death or escape within 48 hours. New Jersey's 2018 licensing bill, never enacted, would also have required an incident file ([A3044 text](https://pub.njleg.gov/Bills/2018/A3500/3044_R1.HTM) (search excerpt, page not opened)).
 
 ## Follow-up cadence
 

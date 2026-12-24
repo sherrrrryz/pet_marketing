@@ -91,7 +91,7 @@ The message claims a copyright or rules violation and links to an "appeal". Kasp
 |---|---|
 | "Appeal within 24 hours" | Close it. Open the app yourself and look for a notice there |
 | "Send us the code we just texted you" | Never. The code is the login |
-| "Collab! Log in here to accept" | Reply asking for a company email; do not log in through a link |
+| "Collab! Log in here to accept" | Do not reply or click. Look the company up yourself and contact it there |
 | A known client's account asks you to click or vote | Text the client. The FTC warns that scammers hack people's accounts and message their contacts ([FTC](https://www.ftc.gov/business-guidance/resources/scams-your-small-business-guide-business)) |
 | "We can recover your account for $200" | Do not pay strangers |
 

@@ -41,7 +41,7 @@ A true interlock (one door cannot open until the other is shut) is better than a
 ## Handoff rules (where most escapes happen)
 
 1. **Check-in:** the owner hands over the dog on the owner's leash; staff put the salon slip lead on before the owner's leash or harness comes off, inside the gated area.
-2. **Check-out:** talk and take payment while the dog is still in the back, to keep doors shut. If they cannot pay, bring the dog out anyway and send the bill. The dog comes out on the salon lead, the owner clips their own leash on, then the salon lead comes off, with the lobby gate closed.
+2. **Check-out:** Ask the person for their name, the pet's name and the booking, and check ID against the names on file. Never say the pet's name first. Talk and take payment while the dog is still in the back, to keep doors shut. If they cannot pay, bring the dog out anyway and send the bill. The dog comes out on the salon lead, the owner clips their own leash on, then the salon lead comes off, with the lobby gate closed.
 3. **One family through the door at a time** during rush pickup; a sign and a doorbell lock (buzz-in) if the lobby is small.
 4. **Kennel to table:** lead on before the kennel door opens more than a hand's width.
 5. **Children** do not open gates. Say so.

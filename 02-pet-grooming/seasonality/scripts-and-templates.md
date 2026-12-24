@@ -106,7 +106,7 @@ Offer a Christmas tidy only while you still have counted slots: "Any change in [
 
 **The day before**
 
-> "[Salon]: heavy snow is forecast tomorrow. Any change in [Pet]'s health, or any bite, since last time? Please call us; if [Pet] is hurt or ill, call your vet first. To be safe, would you like to move [Pet] to [date/time] or [date/time]? No charge. If I don't hear from you by 6 pm, your appointment stays as booked."
+> "[Salon]: heavy snow is forecast tomorrow. Any change in [Pet]'s health, or any bite, since last time? Please call us; if [Pet] is hurt or ill, call your vet first. To be safe, would you like to move [Pet] to [date/time] or [date/time]? No charge. If it isn't safe to travel, please stay home. There's no fee, even on the day."
 
 **Morning closure, mobile**
 

@@ -66,7 +66,7 @@ Software support, using MoeGo as the documented example: it lets you choose whet
 
 **Stop rule, in every booking mode:** no automatic confirmation when question 5 or 6 raises a flag. Bite history: call first. Seizures, heart or breathing trouble, illness, a wound, recent surgery, pregnancy or a young puppy: the vet's go-ahead before you confirm.
 
-Then the consent line, shown before the submit button (full wording in `./scripts-and-templates.md`): the time and price are an estimate confirmed at check-in; a matted coat may need a short clip and a fee, and you ask for a clear yes at check-in before clipping. No yes, no short clip.
+Then the consent line, shown before the submit button (full wording in `./scripts-and-templates.md`): the time and price are an estimate confirmed at check-in; a matted coat may need a short clip and a fee, and you ask for a clear yes in writing before clipping. A one-line text is enough. No reply is not a yes.
 
 ### Menu design for self-service
 

@@ -20,7 +20,7 @@ This is a model, not a forecast. No published data was found on how many clients
 2. **Incremental clients** = tracked clients × incremental share (the fraction who would not have found you anyway)
 3. **First-year revenue per client** = first ticket + (share who become regulars × further visits in year one × ticket)
 4. **Contribution** = incremental clients × first-year revenue × contribution margin
-5. **Cost** = first-visit offer cost on all tracked clients + partner gifts + printing + owner hours × hourly value
+5. **Cost** = first-visit offer cost on all tracked clients + partner gifts (never to a vet clinic) + printing + owner hours × hourly value
 6. **Net gain** = contribution − cost
 
 Contribution margin is the share of each grooming dollar left after costs that rise with each extra dog. A storefront paying about 50% commission keeps roughly 43% to 45%; owner-operators keep far more because their own labor is not a cash cost. See [../../02-pet-grooming/unit-economics/break-even-and-contribution-margin.md](../../02-pet-grooming/unit-economics/break-even-and-contribution-margin.md).

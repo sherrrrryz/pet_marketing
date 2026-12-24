@@ -52,7 +52,7 @@ Count how many clients who started 12 or more months ago made it to each visit:
 
 The example numbers are illustrative, not a benchmark. Published figures for the first drop are weak: MoeGo's marketing page says up to 30 to 50% of new clients do not return after the first visit, with no source ([MoeGo](https://www.moego.pet/crm-roi)); a business-plan site gives second-visit return rates of 30 to 40% on one page and 45% on another ([Dojo Business](https://dojobusiness.com/blogs/news/pet-grooming-salon-customer-retention), [Dojo Business](https://dojobusiness.com/blogs/news/pet-grooming-customer-retention); no methodology on either); a mobile-grooming KPI page claims 55 to 70% of new clients stay active after one year, but it is AI-written and unsourced, so it is neither evidence nor a target ([Pulse RevOps](https://pulserevops.com/industry-kpis/ik0271)). I could not find an audited grooming study. Your own cohort table is the only reliable number.
 
-The pattern that matters: the biggest drop is nearly always between visit 1 and visit 2. A client who reaches visit 3 usually stays for years.
+The pattern that matters: the biggest drop is nearly always between visit 1 and visit 2. Clients who reach visit 3 seem more settled, but a new owner, price or groomer can still send them looking. Check your own numbers.
 
 ## Step 4: Cut the data four more ways
 

@@ -34,7 +34,7 @@ The principles are the same; the binding constraint differs. Figures in this fil
 
 **Groomer-level pricing.** A senior or master groomer can carry a higher price (as hair salons do with stylist levels): "Senior groomer +$10". It creates a tier without changing the service, rewards skill, and steers demand toward newer groomers with open books.
 
-**First-visit offer.** Free add-on + bounce-back credit ([first-visit-offers.md](first-visit-offers.md)). Match the chain's $20 only if you are in the same strip mall.
+**First-visit offer.** Free add-on + bounce-back credit ([first-visit-offers.md](first-visit-offers.md)). Do not match the chain's $20. Offer a small first-visit extra that your own costs allow.
 
 **Watch:** the front desk quoting the lowest "from" price to every caller; old price sheets taped to the wall.
 

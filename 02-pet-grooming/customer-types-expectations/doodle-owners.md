@@ -55,7 +55,7 @@ On the dematting limit: a doodle-owner site states that most groomers will not d
 
 **2. Call before any shave-down.** **Vet first, no clipping,** if a mat circles a leg, tail, ear or neck, or there are open sores, swelling, a bad smell or maggots. The consumer advice doodle owners read tells them to ask for a call first and that a groomer who warns them in advance is a good one ([Doodle Doods](https://doodledoods.com/why-your-doodle-keeps-getting-shaved-the-owner-groomer-disconnect/)). Meet that expectation: no clipper shorter than agreed without a signed matted-pet release or a written yes; after a call, a one-line text reply is enough, and no reply is not a yes ([matted-pet-release](../client-policies-forms/matted-pet-release.md)).
 
-**3. A schedule is a condition of the style.** One Washington salon owner told reporters she will not accept doodle clients who cannot commit to every four to six weeks ([Robb Report, 2023](https://www.yahoo.com/lifestyle/why-owners-prized-pups-competing-234818256.html)). A workable version: fluffy styles (over about 1 inch) require a visit every 4 to 6 weeks; owners who prefer 8 to 10 weeks get a short, low-maintenance clip.
+**3. A schedule is a condition of the style.** One Washington salon owner told reporters she will not accept doodle clients who cannot commit to every four to six weeks ([Robb Report, 2023](https://www.yahoo.com/lifestyle/why-owners-prized-pups-competing-234818256.html)). A workable version: fluffy styles (over about 1 inch) require a visit every 4 to 6 weeks; owners who want longer gaps get a short, low-maintenance clip every 8 weeks, or longer only if the coat comes back with no mats.
 
 **4. Ask about home brushing and build the plan on the honest answer.** The owner of Tangled Tails Pet Spa, who has served 331 doodle clients, asks how often the owner brushes, then sets the visit interval from that answer, the desired length and the owner's lifestyle; she also puts doodles on recurring schedules through her booking agreement so a missed appointment is still paid ([MoeGo, Sheena Silva profile](https://www.moego.pet/blog/lessons-learned-from-doodle-clients-sheenas-story)). Do not copy the full charge: waive the first miss, then 50%, only if agreed in writing and after a person checks why. Quebec bars such fees.
 
@@ -91,7 +91,7 @@ Word-for-word scripts are in [scripts-and-templates](./scripts-and-templates.md)
 ## How a groomer makes money with this
 
 1. **List every doodle in your book and its visits in the last 12 months.** Mark those under 6 visits. These are your conversion targets.
-2. **Adopt the two-option rule:** fluffy on a 4-6 week standing appointment, or short on 8-10 weeks. Put it in writing and stop offering "fluffy, twice a year".
+2. **Adopt the two-option rule:** fluffy on a 4-6 week standing appointment, or short every 8 weeks, longer only if the coat comes back with no mats. Put it in writing and stop offering "fluffy, twice a year".
 3. **Start the comb test at check-in tomorrow.** It takes 30 seconds, and the owner sees the mat before you clip. Let the owner hold the comb: a snag they feel themselves starts fewer arguments.
 4. **Sell the brush and comb at the first visit** (about $30 to $45 of retail, unsourced estimate) and the puppy intro series to every doodle under six months whose vet has given the go-ahead.
 5. **Quote a time-based range and name the matting fee before the dog leaves the lobby.**

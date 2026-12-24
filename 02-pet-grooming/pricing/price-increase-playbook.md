@@ -39,7 +39,7 @@ Raise now if two or more are true. The first four follow The Daily Groomer's sig
 | Approach | Size | Source |
 |---|---|---|
 | Flat | $5 to $10 per groom | [The Daily Groomer, 2026](https://thedailygroomer.beehiiv.com/p/raising-grooming-prices-in-2026) |
-| By size | Small +$15, medium +$20, large +$30 | same |
+| By size | Small +$15, medium +$20, large +$30. This is a catch-up step, not a yearly rise | same |
 | Percentage | 7 to 11%, about 10% | same |
 | Inflation-linked | Take the annual cost-of-living rise (he put it at 1 to 5% typically, in 2021) and double it, because matching it only stands still | [Dr. Cliff Faver, Groomer to Groomer, 2021](https://www.groomertogroomer.com/?p=57589) |
 
@@ -107,9 +107,9 @@ Timing guidance from trade press: raise in small, regular steps; raise when busy
 
 | When | Action |
 |---|---|
-| Day -45 | Finalise new price list. Brief staff: reasons, numbers, scripts. Update booking software with an effective date. |
-| Day -30 | Email and text to all active clients. Sign at the desk and in the van. Website and online booking updated with "prices effective [date]". |
-| Day -30 to 0 | Mention at every checkout and write the new price on the rebooking card. |
+| Before day -45 | Finalise new price list. Brief staff: reasons, numbers, scripts. Update booking software with an effective date. |
+| Day -45, repeated on day -30 | Email and text to all active clients. Sign at the desk and in the van. Website and online booking updated with "prices effective [date]". |
+| Day -45 to 0 | Mention at every checkout and write the new price on the rebooking card. |
 | Day -7 | Reminder line in appointment confirmations. |
 | Day 0 | New prices for everyone. No exceptions made at the counter, except what you already owe: prepaid grooms, written quotes still in date (30 days), written price locks, and memberships, which change only as their signed terms and your state or province allow ([rules](../recurring-revenue-programs/billing-and-breakage.md)). |
 | Day +30, +90 | Review metrics (Step 7). |

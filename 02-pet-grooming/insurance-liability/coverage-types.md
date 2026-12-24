@@ -18,13 +18,13 @@ A grooming business faces four kinds of loss: harm to a client's pet, harm to a 
 
 | Coverage | Pays for | Typical trigger in a grooming shop | Who needs it |
 |---|---|---|---|
-| General liability (GL) | Injury to people and damage to their property; legal defence | Customer slips on a wet floor; a dog in your care bites a passer-by | Everyone |
+| General liability (GL) | Injury to people and damage to their property; legal defence (ask when the insurer can refuse to pay for it) | Customer slips on a wet floor; a dog in your care bites a passer-by | Everyone |
 | Professional liability (errors and omissions) | Claims that your service itself was done wrong | Clipper burn, wrong product on sensitive skin, missed instruction | Everyone; often bundled into GL in pet-specific programs |
 | Animal bailee / pet protection / customers' pets | Injury, loss, theft or death of a client's pet while in your care, custody or control | Dog jumps off table and breaks a leg; pet escapes; dog fight in the holding area | Everyone. This is the grooming-specific line |
 | Vet bill reimbursement | Vet costs for a client's pet regardless of fault, usually a small limit | A nick that needs two stitches; the vet sees the pet at once, and you want the bill settled quickly once the insurer agrees | Everyone |
-| Property / contents | Your build-out, tubs, tables, dryers, stock at a fixed location | Fire, burst pipe, break-in | Salons, home-based |
+| Property / contents | Your build-out, tubs, tables, dryers, stock at a fixed location | Fire, burst pipe, break-in. Flood is often left out and may need its own policy; do not assume flood or sewer backup is covered, ask in writing | Salons, home-based |
 | Inland marine / equipment floater | Tools and equipment that move: clippers, shears, portable dryers | Tool bag stolen from a car; equipment damaged in transit | Mobile, house-call, booth renters, competition groomers |
-| Business interruption (business income) | Lost profit and continuing expenses after covered property damage | Fire closes the salon for eight weeks | Salons, and mobile if the van is scheduled |
+| Business interruption (business income) | Lost profit and continuing expenses after covered property damage | Fire closes the salon for eight weeks. A flood exclusion can block this too | Salons, and mobile if the van is scheduled |
 | Equipment breakdown | Mechanical or electrical failure, not wear | Water heater or dryer motor burns out after a power surge | Salons, mobile |
 | Workers' compensation | Employee medical bills and lost wages from work injury | Groomer bitten on the hand; bather's back injury | Anyone with employees (state rules vary) |
 | Commercial auto | Liability and physical damage for business vehicles | Van collision on the route | Mobile; anyone doing pickup and delivery |
@@ -79,6 +79,7 @@ Read the exclusions before the price. Ones to look for:
 
 - **Services outside "grooming".** PROfur excludes teeth scaling and polishing ([Acera](https://acera.ca/coverage/pet-grooming-insurance/)). Anesthesia-free dental, expressing glands internally, creative dye and ear plucking may be restricted elsewhere; ask.
 - **Dogs with a history of aggression.** PCI excludes individual dogs with a documented history or a "dangerous dog" designation, though no breeds ([PCI exclusions](https://www.petcareins.com/exclusions)). A dog on your own bite list may be uninsured on your table.
+- **Flood.** In the US, FEMA says there is typically a 30-day wait before a flood policy starts ([FEMA](https://www.fema.gov/flood-insurance), read December 24, 2026).
 - **Your own animals.** Excluded at PCI ([same page](https://www.petcareins.com/exclusions)).
 - **Boarding and daycare.** PCI excludes boarding or daycare of more than five pets at once, and stays over 30 days. Its exclusions page words it more widely, as "pet services or daycare operations of more than 5 pets at any one time" ([exclusions](https://www.petcareins.com/exclusions)), so a busy salon should ask in writing how grooming dogs are counted ([PCI](https://www.petcareins.com/blog/pet-grooming-insurance-coverages-your-business-needs)). Add daycare and you need a different class of policy.
 - **Communicable disease.** Kennel cough and similar outbreaks are often excluded; Governor Insurance Agency markets a specific "canine cough" cover for lost income, vet costs and disinfection ([Governor / World Insurance](https://www.worldinsurance.com/mobile-groomer)).

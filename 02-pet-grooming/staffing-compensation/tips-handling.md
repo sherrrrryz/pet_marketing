@@ -64,13 +64,14 @@ A bather does half the physical work on many dogs and sees none of the tip unles
 | Pool by hours | All tips pooled and split by hours worked among non-managers | Fair in assembly-line shops; top groomers dislike it |
 | Separate prompt | Checkout asks for groomer tip and "team" tip | Software dependent |
 
-Federal law lets an employer who pays the full minimum wage in cash require a pool that includes staff who are not usually tipped, such as bathers; pooled tips must be paid out by the regular payday ([DOL Fact Sheet 15](https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-flsa)). State rules vary; check locally. Whatever you choose: write it down, never let an owner or manager draw from the pool, and show each person's tip total on the pay stub.
+Federal law lets an employer who pays the full minimum wage in cash require a pool that includes staff who are not usually tipped, such as bathers; pooled tips must be paid out by the regular payday ([DOL Fact Sheet 15](https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-flsa)). State rules vary; check locally. Whatever you choose: write it down, never let an owner or manager draw from the pool, and show each person's tip total on the pay stub. Not in Quebec: see below.
 
 ## Canada
 
 - **Tax.** Tips are taxable income to the worker. The CRA separates **controlled tips** (the employer holds or controls them: a mandatory service charge, an employer-set sharing formula, money collected and then distributed) from **direct tips** (the customer pays the worker and the employer only passes the money along). Controlled tips carry CPP and EI. Direct tips do not, though the worker must declare them and can elect to pay CPP with Form CPT20 ([CRA](https://www.canada.ca/en/revenue-agency/services/tax/canada-pension-plan-cpp-employment-insurance-ei-rulings/cpp-ei-explained/tips-gratuities.htm)). A detail that surprises owners: the CRA lists a card tip returned to the worker in cash at the end of the shift as a **direct** tip. An owner-run pool or formula makes it controlled.
 - **Ontario.** An employer cannot withhold or deduct from tips, or make an employee return them, except for deductions required by law and a pool redistributed among employees. Deductions for spillage, breakage, losses or damage are not allowed, and employees cannot sign the right away. Debit fees cannot be deducted; part of a credit card fee can, under a formula in the regulation ([Ontario ESA guide](https://www.ontario.ca/document/your-guide-employment-standards-act-0/tips-or-other-gratuities)).
 - **British Columbia.** No withholding and no fee deductions, including on card tips. Employers may require pooling but may share in it only if they do similar work to the staff who receive it ([BC guide to section 30.3](https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/forms-resources/igm/esa-part-3-section-30-3), last updated 2020). Other provinces: check locally.
+- **Quebec.** The shop may not set or push a split. Staff must agree to one freely, and may then ask the shop to run it. Card tips are handed over in full on top of minimum wage ([Quebec labor standards guide](https://www.cnesst.gouv.qc.ca/en/node/1147646/interpretation-guide/act-respecting-labour-standards/chapter-iv-larbour-standards-section-391-97/division-i-wages-section-391-511/section-50)).
 - **GST/HST.** A voluntary tip is not part of the price for sales tax (model knowledge; confirm with your accountant).
 
 ## Self-employed groomers
@@ -84,16 +85,16 @@ For a solo owner, booth renter or mobile owner-operator, tips are business incom
 1. Tips belong to the staff who earned them. The salon keeps no part of any tip.
 2. Card tips are paid in full through payroll each pay period and appear on the pay stub.
 3. Cash tips: the employee records the amount in the POS at checkout or reports the monthly total by the 10th.
-4. On dogs prepped by a bather, ___% of the tip goes to the bather. [Or: all tips are pooled by hours among non-management staff.]
+4. On dogs prepped by a bather, ___% of the tip goes to the bather. [Or: all tips are pooled by hours among non-management staff.] [Quebec: use only a split the staff agreed to themselves.]
 5. Owners, managers and supervisors keep only tips for dogs they groomed entirely by themselves, take no share when staff helped, and receive nothing from any pool.
 6. Tips are not part of commission, hourly guarantees or bonuses.
 7. No employee may ask a client to tip in cash to avoid reporting.
 
 ## How a groomer makes money with this
 
-1. Turn on suggested tip amounts at checkout (15 / 20 / 25%) and on online payment links. MoeGo's comparison shows about $2 more per dog; if you saw the same, that is roughly $2,900 a year for the reference groomer.
-2. Send a photo report card before the client pays. If the pet was hurt or is unwell, send no card and no tip prompt: care and a vet come first, then phone the owner. Same data, same caution: about $5 more per groom. See [../customer-service-experience/pickup-and-report-card.md](../customer-service-experience/pickup-and-report-card.md).
+1. Turn on suggested tip amounts at checkout (15 / 20 / 25%) and on online payment links, with an equal No tip choice (Quebec has its own rule). Compare your own tips for four to six weeks before and after. MoeGo's $2 gap compares different groups of visits, so do not budget on it.
+2. Send a photo report card before the client pays. If the pet was hurt or is unwell, send no card and no tip prompt: care and a vet come first, then phone the owner. MoeGo's $5 gap has the same weakness, so do not budget on it. See [../customer-service-experience/pickup-and-report-card.md](../customer-service-experience/pickup-and-report-card.md).
 3. Put groomer names on the checkout screen and reminders so the client knows who they are tipping.
-4. Quote total earnings including tips in job ads, with the source ("tips averaged $X an hour last year").
+4. In job ads, show pay and tips on separate lines, from your own payroll: "Commission averaged $X a week last quarter. Tips averaged $Y on top." Never promise tips.
 5. Adopt the one-page policy, run card tips through payroll, and tell staff about the federal tip deduction so they want tips reported.
 6. Decide the bather share deliberately; it is the cheapest bather retention tool you have. See [bather-and-reception-pay.md](bather-and-reception-pay.md).

@@ -51,7 +51,7 @@ A partnership survives only if the partner gets something they value. In rough o
 - **To solve a recurring nuisance.** Vets field "who do you recommend for grooming?" daily; a pet store with no salon gets asked weekly; a leasing agent needs amenities to mention on a tour. You are making their job easier.
 - **Clients back.** A trainer wants puppies; a daycare wants weekday dogs; a realtor wants listings.
 - **Something for their client.** An exclusive offer they can hand out makes them generous at no cost.
-- **Something for them.** Free or discounted grooms for staff dogs, lunch for the front desk, cash. This is last. Never tie it to referrals for a vet or clinic employee, and disclose it wherever it exists (see [`partnership-offers-and-agreements.md`](partnership-offers-and-agreements.md)).
+- **Something for them.** This is last. For daycares, stores and leasing offices only: a staff discount on grooms, if their employer allows it, never tied to referrals and disclosed wherever it exists (see [`partnership-offers-and-agreements.md`](partnership-offers-and-agreements.md)). Vets, clinics and their staff get nothing of value, tied to referrals or not: no free or cut-price grooms, no lunch, no gifts, no cash. Give any offer to the pet's owner instead.
 
 ## Why most partnerships produce nothing
 

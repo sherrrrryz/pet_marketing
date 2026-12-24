@@ -67,7 +67,7 @@ A visible path gives bathers a reason to stay. Tie pay steps to skills, not time
 | Junior groomer | Full grooms on easy breeds, 4-5 dogs a day | Groomer plan at entry tier |
 | Groomer | Full book | Full groomer plan |
 
-The training program itself belongs to [../hiring-training-retention/bather-to-groomer-apprenticeship.md](../hiring-training-retention/bather-to-groomer-apprenticeship.md). If you fund training, be careful with repayment agreements: PetSmart's $5,000 training repayment provision led to a class action and a state settlement (sources in [wage-benchmarks-us-canada.md](wage-benchmarks-us-canada.md)). Some states restrict these agreements; get advice.
+The training program itself belongs to [../hiring-training-retention/bather-to-groomer-apprenticeship.md](../hiring-training-retention/bather-to-groomer-apprenticeship.md). If you fund training, be careful with repayment agreements: PetSmart's $5,000 training repayment provision led to a class action and two state settlements, Pennsylvania (2024) and Colorado (2025) (sources in [wage-benchmarks-us-canada.md](wage-benchmarks-us-canada.md) and [training academies](../../07-community-insights/chains-and-franchises-from-inside/training-academies-and-repayment.md)). Some states restrict these agreements; get advice.
 
 ## Front desk pay
 

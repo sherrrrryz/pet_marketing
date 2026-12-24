@@ -109,7 +109,7 @@ At **25 or more employees**, public job ads must show pay or a range, disclose a
 
 ## Scripts
 
-**Before you use either script:** the weeks in the table are only the statutory minimum. Without a valid termination clause you may owe months of pay, even early on. Have a local employment lawyer check the amount before any dismissal after the qualifying period. In the qualifying period, call first if there is no signed contract, or if the person is pregnant, ill, hurt at work or has raised a complaint.
+**Before you use either script:** the weeks in the table are only the statutory minimum. Without a valid termination clause you may owe months of pay, even early on. Have a local employment lawyer check the amount before any dismissal after the qualifying period. In the qualifying period, call first if there is no signed contract, or if the person is pregnant, ill, hurt at work or has raised a complaint. Do not cut hours or shifts after a complaint either. An Ontario pet spa was ordered to pay more than $5,800 for that in 2026.
 
 **Ending employment in the qualifying period:**
 

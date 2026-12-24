@@ -27,7 +27,7 @@ Import limits differ by vendor. MoeGo's blog says a move can take a few days to 
 | **Groom notes, blade lengths, behaviour flags** | Often as one text blob | Lands in a field staff never open | Check where it displays at check-in |
 | Vaccine expiry dates | If exportable | Dates arrive as text | Spot-check 20 |
 | Photos and signed forms | Often not | No bulk export | Re-collect signatures; keep old account read-only |
-| Future appointments | Usually | Recurring series arrive as single appointments | Rebuild standing appointments by hand |
+| Future appointments | Depends on both systems; get it in writing | Recurring series arrive as single appointments | Rebuild standing appointments by hand |
 | Appointment and sales history | Sometimes | Summary only | Export full reports to PDF/CSV for your records |
 | Package balances, memberships, gift cards, store credit | Rarely automatic | Liabilities you owe clients | Reconcile line by line (see `../recurring-revenue-programs/billing-and-breakage.md`) |
 | **Cards on file** | **Usually not** | Card tokens belong to the processor, not the booking app | See below |

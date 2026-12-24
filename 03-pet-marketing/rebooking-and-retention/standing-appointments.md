@@ -62,7 +62,7 @@ Use the same window as your general policy ([24 hours by default](../policies-an
 
 ## The conversion campaign (30 days)
 
-**Week 1: build the list.** Export clients with three or more visits in six months. Note their modal weekday and time.
+**Week 1: build the list.** Export clients with three or more visits in six months. Note their modal weekday and time. Leave off any pet that has died, any open complaint and any medical hold.
 
 **Week 1: send the invitation.** This is a marketing email: add your postal address and an unsubscribe line, and skip anyone who has opted out. In Canada, send it only to clients who agreed or who paid you in the last two years.
 
@@ -84,7 +84,7 @@ Use the same window as your general policy ([24 hours by default](../policies-an
 
 **Weeks 2-4: ask in person** using the standing-slot script in [rebooking-at-checkout-scripts.md](rebooking-at-checkout-scripts.md). The in-person ask converts better than the email (unsourced observation); the email makes the ask expected.
 
-**Day 30: count.** Target 30% of active clients on standing slots after the first campaign, 50 to 70% within a year (unsourced targets; adjust to your mix of haircut and bath dogs).
+**Day 30: count.** Target 30% of active clients on standing slots after the first campaign, 50 to 70% within a year (our guess, no source; adjust to your mix of haircut and bath dogs).
 
 ## Incentive or no incentive?
 

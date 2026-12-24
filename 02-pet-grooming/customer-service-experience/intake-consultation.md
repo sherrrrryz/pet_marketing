@@ -92,7 +92,10 @@ CUT   Body: ____ in  (blade/comb ____)    Legs: ____ in
       Head/face: ______________   Ears: ______________
       Tail: ______________        Feet: ______________
       Reference photo attached [ ]   "Same as last time" photo shown [ ]
-If matting is found after the bath:  [ ] text me options  [ ] clip short, no call needed
+If matting is found after the bath:
+  [ ] OK to clip these parts: ______, to no shorter than ____ in, for up to $____.
+      Anything else, text me and wait for my yes.
+  [ ] text me options and wait for my yes
   (Never clip if there are sores, swelling, a bad smell, maggots or a mat
    round a leg, tail, ear or neck: stop, vet first, and phone the owner)
 Add-ons agreed: _______________________

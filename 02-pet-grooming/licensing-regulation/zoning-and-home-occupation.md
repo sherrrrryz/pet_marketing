@@ -18,7 +18,7 @@ Zoning decides whether grooming is legal **at a particular address**. It is set 
 
 | Situation | Typical zoning treatment | What to get |
 |---|---|---|
-| Storefront in a commercial zone | Grooming is usually a permitted "personal service" or "animal service" use; boarding and daycare often need more | Zoning verification letter, certificate of occupancy, sign permit |
+| Storefront in a commercial zone | Often a permitted use ("personal service" or "animal service"), but not always. In 2026 Langford, BC allowed it only as a home occupation in some zones ([Goldstream Gazette](https://goldstreamgazette.com/2026/02/06/pet-groomer-left-tangled-in-langford-red-tape-after-surprise-city-decision/)). Get the answer in writing for your address; boarding and daycare often need more | Zoning verification letter, certificate of occupancy, sign permit |
 | Home salon in a residential zone | Allowed only as a "home occupation", with limits, or prohibited outright | Home-occupation permit or conditional/special use permit |
 | Mobile van based at home | The grooming happens elsewhere, but parking a commercial vehicle and running a business office at home are still zoning questions | Home-occupation registration; check commercial-vehicle parking rules |
 

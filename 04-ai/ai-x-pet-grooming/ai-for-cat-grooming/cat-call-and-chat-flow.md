@@ -22,7 +22,7 @@ Stop rules come **before** the sales questions. A caller with a sick cat should 
 
 | Step | Bot says or does | Then |
 |---|---|---|
-| 0. Open | "Hi, this is [SALON]'s AI assistant. Are you calling about a cat or a dog?" If calls are recorded, say so in this line | Dog: normal flow |
+| 0. Open | "Hi, this is [SALON]'s AI assistant. This call is recorded. If your pet is hurt or unwell, please hang up and call your vet now. Are you calling about a cat or a dog?" Leave out the recording line only if nothing is recorded or transcribed | Dog: normal flow |
 | 1. Urgent check | "Is anything wrong with your cat right now, or is this to arrange grooming?" | Hurt or unwell: **Stop A** |
 | 2. Been with us today? | Only if they mention a recent visit | Any concern: **Stop B** |
 | 3. Fit | "We groom cats on [DAYS]. One cat at a time, by [NAME]." | Not taking cats: named referral, end |

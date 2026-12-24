@@ -52,7 +52,7 @@ The table assumes the shop carries the whole cut, as when groomers are paid on t
 
 1. **Do nothing** if your book is full or the rival is capacity-limited.
 2. **Reinforce value** to existing clients: report cards, photos, the named groomer, what is included in your price that is extra elsewhere.
-3. **Add value instead of cutting**: a free nail grind or teeth brush for standing-appointment clients costs you minutes, not margin.
+3. **Add value instead of cutting**: a free nail grind or teeth brush for standing-appointment clients costs you minutes, not margin. It counts toward your discount limit for regular clients.
 4. **Fence an offer** for the price-sensitive segment only: a weekday-morning bath price, a new-client first-visit offer, or a "fighter" service (express bath, no blow-out) at a lower price that does not touch your full-groom price. Rules in [`../offers-pricing-psychology/discounting-rules.md`](../offers-pricing-psychology/discounting-rules.md).
 5. **Lock in** with prepaid packages or memberships at today's price.
 6. **Selective match**, last resort, for a named service and a fixed period, when a large share of a segment is demonstrably leaving.

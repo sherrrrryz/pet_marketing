@@ -85,7 +85,7 @@ After searching skills.sh, SkillsMP, Tessl, claudemarketplaces.com, skillsdirect
 - **Scritch**: third-party profiles only; the domain tried did not resolve. Mentioned as unverified in the receptionist cluster.
 - **"Goodcall for groomers"**: no such product found; Goodcall is a general phone agent with a veterinary guide.
 - **PetDesk as an AI receptionist for groomers**: not supported by PetDesk's homepage (vet-only; AI product is a scribe).
-- **FetchDesk AI**: directory listings only; vendor site did not load. Kept as unverified in the cluster.
+- **FetchDesk AI**: a landing page and directory listings, with very few reviews. One five-star review reports 149 bookings in 30 days but does not name its trade. Results are unverified.
 - **discoveraiskills.com book-pet-grooming pages**: HTTP 402; the skill text was read from a GitHub mirror instead.
 - **Custom GPTs** ("Data Privacy for Pet Grooming Services", "Pet Grooming Guru", "PetCare Guru"): seen in search and third-party directories, not opened in ChatGPT; not catalogued.
 - **Consumer pet skills** (agensi `pet-care-routine`, FerroxLabs `pet-trainer`, `pet-behaviorist`, `new-pet-guide`, `dog-training-fundamentals`, jeffreytse crate-training, hermes-hq travel-with-pet, PawLine guides MCP, pet product recall MCP, weather-pet-forecast): for owners, not businesses.

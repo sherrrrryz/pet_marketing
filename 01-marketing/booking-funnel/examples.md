@@ -65,11 +65,11 @@ All businesses and figures below are invented for illustration. A kept new clien
 
 **Before.** "Suds on Wheels" runs one van, 5 stops a day, 110 stops a month at $107 ([2023 survey average](../../08-industry-data/trade-surveys/wagntails-mobile-economic-impact-survey-2023.md)). Six no-shows or at-the-door cancellations a month (5.5%): $642 lost plus about 25 minutes of wasted driving each.
 
-**Change.** Full prepayment for new clients, 50% deposit for everyone else, two-way confirm at 48 hours, "on my way" text, a zone-based short-notice list of eight nearby regulars.
+**Change.** With each client's written yes, a deposit of up to half for new clients, returned after a first miss. After that, keep at most half, and only once a person has checked that the pet was not ill or dead and the slot stayed empty. In Quebec, keep nothing; ask a lawyer. Also two-way confirm at 48 hours, "on my way" text, a zone-based short-notice list of eight nearby regulars.
 
-**After (assumed).** Two no-shows a month. One slot is refilled from the zone list and that deposit is returned as credit; the other $53.50 deposit is kept.
+**After (assumed).** Two no-shows a month. One slot is refilled from the zone list and that deposit is returned as credit; the other $53.50 deposit is kept, because it was not that client's first miss and a person had checked.
 
-**Result.** Unfilled stops fall from 6 to 1: +$535 a month in revenue, +$53.50 in one kept deposit, and roughly 100 minutes of driving saved. She grooms herself, so at an 87% margin she keeps about $465 of the $535, with her own labour not deducted. Risk: some new clients balk at prepayment; she tracks new-client booking rate for four weeks to check ([test-log-template](../experimentation-testing/test-log-template.md)).
+**Result.** Unfilled stops fall from 6 to 1: +$535 a month in revenue, +$53.50 in one kept deposit, and roughly 100 minutes of driving saved. She grooms herself, so at an 87% margin she keeps about $465 of the $535, with her own labour not deducted. Risk: some new clients balk at a deposit; she tracks new-client booking rate for four weeks to check ([test-log-template](../experimentation-testing/test-log-template.md)).
 
 ### B3. Home-based solo: from DMs to a system
 

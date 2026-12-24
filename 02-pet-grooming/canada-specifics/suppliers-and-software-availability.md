@@ -73,7 +73,7 @@ US converter prices are in [converters and vans](../mobile-grooming-operations/c
 | **Groomi** (Quebec) | $49.99 a month or $479.99 a year, unlimited users | French and English; invoices with taxes and tips; route tools and travel fees; helps import from MoeGo, DaySmart, Gingr and Pawfinity | [Groomi](https://groomi.ca/en.html) |
 | **BooknBuddy** (Calgary) | from $39.99 a month | GST/HST codes through Xero or QuickBooks; Square Terminal and Tap to Pay; Interac not mentioned | [BooknBuddy](https://www.booknbuddy.com/services/grooming.html) |
 | **Packyard** | CAD $69 a month per groomer, or CAD $55 billed yearly | States that Square Terminal takes cards **and Interac debit** | [Packyard](https://packyard.app/dog-grooming-software) |
-| **Square** | published Canadian card rates; Appointments listed at CAD $35 and $85 on a help page that may be old | Interac in person at 0.75% + 7¢ | [Square Canada](https://squareup.com/ca/en/payments/our-fees) |
+| **Square** | published Canadian card rates; Appointments free, $35 or $85 a month per location ([Square Canada](https://squareup.com/ca/en/appointments/pricing), read December 24, 2026; tax not mentioned) | Interac in person at 0.75% + 7¢ | [Square Canada](https://squareup.com/ca/en/payments/our-fees) |
 | **Vagaro** | $35 a month, plus $10 per extra calendar; forms $15, texts from $20 | Canadian price page; general salon tool; Interac not confirmed | [Vagaro Canada](https://www.vagaro.com/en-ca/pro/pricing) |
 
 ### Bigger US vendors: what a Canadian should ask

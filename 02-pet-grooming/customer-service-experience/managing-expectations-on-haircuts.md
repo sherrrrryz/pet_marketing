@@ -30,10 +30,10 @@ last_updated: 2026-12-24
 | "Teddy bear cut" | Round face plus a plush body, usually 3/4 in or more | "Round face, and how fluffy on the body - this long, or this?" | Round face; body __ in; ears __ |
 | "Just a trim" / "tidy up" | Face-feet-sanitary only, or a full haircut one notch shorter | "Am I taking length off the body, or only neatening face, feet and bottom?" | "FFS only" or "full cut, __ in" |
 | "Short but not shaved" | Usually 3/8 to 1/2 in; "shaved" to them is visible skin | "This is a quarter inch, this is a half inch. Which?" | Body __ in |
-| "Summer cut" | Short all over; owners are often shocked by the result | Show a photo of the same coat type at that length | Body __ in, photo shown |
+| "Summer cut" | Short all over; owners are often shocked by the result | Double coat? Stop and ask what they want solved: heat, shedding or mess. Otherwise show a photo of the same coat type at that length | Body __ in, photo shown |
 | "Leave him long" | Outline tidy only - needs a mat-free coat | Comb test; "to stay long he must comb through to the skin" | "Outline trim, no length off" or agreed fallback |
 | "Don't touch the ears / tail / eyelashes" | Exactly that, and it is the detail that gets missed | Repeat it back | In capitals at the top of the ticket |
-| "Same as last time" | The last groom they liked, which may not be the last groom | Show the last "after" photo | "As photo dated __" |
+| "Same as last time" | The last groom they liked, which may not be the last groom | Show the last "after" photo | "As photo dated __; body __ in, legs __ in, head, ears and tail as listed" |
 | "Whatever you think" | They will have an opinion at pickup | Offer two lengths, make them choose | The choice, initialled |
 | "Shave him" | Sometimes 1/2 in; sometimes a #10 | "To the skin like a vet clip, or a short velvet coat?" | Blade number and inches |
 
@@ -89,7 +89,7 @@ Humane limits, fees and release wording live in [`../breed-coat-knowledge/mattin
 
 1. Stop before the irreversible step.
 2. Text a photo of the problem with two options and prices (wording in [`../pricing/quoting-scripts-and-estimates.md`](../pricing/quoting-scripts-and-estimates.md), Script 6).
-3. If there is no reply in 15 minutes, look at the check-in ticket. Go shorter only if the owner ticked "clip short, no call needed". If "text me" or nothing was ticked, do not clip that area: phone them, and if you still have no yes, finish only what was agreed, leave the rest for another visit and record the time of your message.
+3. If there is no reply in 15 minutes, look at the check-in ticket. Go shorter only on the parts, and within the length and price, that the owner wrote in and ticked. For anything else, or if "text me" or nothing was ticked, do not clip that area: phone them, and if you still have no yes, finish only what was agreed, leave the rest for another visit and record the time of your message.
 4. Tell them again at pickup, before they see the dog.
 
 ## Double coats and "shave him for summer"

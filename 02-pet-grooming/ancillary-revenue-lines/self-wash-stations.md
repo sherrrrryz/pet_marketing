@@ -41,9 +41,9 @@ Every input is a modelling assumption unless linked above.
 | Price | $20 |
 | Variable cost | $3.50 a wash (Beancount) |
 | Card fee | 2.6% + $0.15 = $0.67 |
-| Staff time | 8 minutes a wash for check-in, help and disinfecting, at $19.04 loaded ($17 plus 12%) = $2.54 |
+| Staff time | 8 minutes a wash for check-in, help and disinfecting, at $19.04 loaded ($17 plus 12%) = $2.54. One operator says about 10 minutes for the clean-up alone, so time yours |
 | Space | 120 sq ft at $33 a year (the rate in the [salon P&L](../unit-economics/salon-pnl-model.md)) = $3,960 |
-| Maintenance, insurance, licence | $1,500 a year |
+| Maintenance, insurance, licence | $1,500 a year. No allowance for break-ins or damage |
 
 Contribution per wash: $20 - $3.50 - $0.67 - $2.54 = **$13.29**. Fixed cost: $5,460 a year.
 

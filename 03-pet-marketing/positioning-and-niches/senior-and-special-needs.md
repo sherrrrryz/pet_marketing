@@ -35,7 +35,7 @@ Half of dog households have a dog in the age range where standing on a table for
 These points are trade judgment (unsourced).
 
 - **Other groomers decline these pets**, often after a certain age, because of liability and time. The owner is anxious and grateful to find a yes.
-- **Price sensitivity is low.** The owner's question is "will my dog be okay", not "how much".
+- **Many ask about safety first.** We have no proof that they care less about price. Give a clear price range before you book.
 - **Vets refer.** Senior-care and hospice vets need someone to send matted, soiled or overgrown-nail patients to.
 - **The cut is simpler.** Comfort trims replace show finishes; the skill is handling and judgment.
 - **It suits quiet formats**: mobile, house-call and home-based salons have a natural advantage because there is no car ride to a noisy shop and no kennel wait.

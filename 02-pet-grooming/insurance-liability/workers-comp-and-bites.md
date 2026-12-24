@@ -90,11 +90,13 @@ As a share of payroll that is 0.9% to about 4%. Build it into the loaded cost of
 
 ## Can the groomer or the shop recover from the dog's owner?
 
-Often not. Courts in at least two states treat a bite as a known risk of the job once you have accepted the dog:
+Often not. Courts in at least three states treat a bite as a known risk of the job once you have accepted the dog:
 
 - **Kentucky:** *Jordan v. Lusby* (2002) barred a groomer from using the dog-bite statute against the owner, as described in *Priebe*.
 - **California:** [*Priebe v. Nelson*](https://www.animallaw.info/case/priebe-v-nelson) (2006) barred a kennel worker's statutory claim and treated groomers as similarly placed. It left open a claim that the owner *knew* the dog was dangerous.
 - **California, before acceptance:** in [*Prays v. Perryman*](https://www.animallaw.info/case/prays-v-perryman) (1989) a groomer bitten while the owner still held the leash was not barred.
+- **California, September 2025:** an unpublished appeal ruling went against a chain groomer bitten during a nail trim. Being told the dog disliked having its feet handled did not show the owner knew it was dangerous ([ruling](https://www4.courts.ca.gov/opinions/nonpub/A171205.PDF)). It cannot be cited as precedent.
+- **New Jersey, June 2020:** an unpublished appeal ruling went against a groomer who had been told of an earlier bite ([ruling](https://www.njcourts.gov/system/files/court-opinions/2020/a3430-18.pdf)).
 
 Other states may differ. Where recovery is possible, your comp insurer may pursue it itself (subrogation). Two practical lessons: ask at intake "Has your dog ever bitten or tried to bite anyone, including a groomer or vet?" and record the answer, because the owner's knowledge matters; and assess the dog while the owner still holds the leash.
 

@@ -100,7 +100,7 @@ PetSmart's grooming academy agreements are the trade's warning. Colorado sued it
 
 - **New York** bans employment promissory notes in agreements made or changed on or after **December 19, 2026**, with narrow exceptions ([NYSDOL](https://dol.ny.gov/legal/taw)).
 - **Colorado** allows recovery only for training that is distinct from normal on-the-job training, at a reasonable cost, declining over two years ([C.R.S. 8-2-113](https://olls.info/crs/crs2025-title-08.htm)).
-- **California's** AB 692 restricts such terms in contracts from January 1, 2026, with minimum damages reported at $5,000 per worker (unverified: official page not read).
+- **California's** limits (AB 692) were moved by a September 2026 law from January 1, 2026 to contracts made from January 1, 2027 ([Mayer Brown, Oct 2026](https://www.mayerbrown.com/en/insights/publications/2026/10/california-delays-stay-or-pay-law-to-january-1-2027-and-expands-key-exceptions-an-update-on-ab-1697); state page not read). Damages are reported at $5,000 per worker, or actual damages if higher. Other California rules still limit these terms, so do not use the gap to sign one. Ask a lawyer first.
 
 Use a **retention bonus** instead: $500 at 6 months and $1,000 at 12, paid after the date is reached. A promised bonus can raise the overtime you owe, so have payroll include it.
 

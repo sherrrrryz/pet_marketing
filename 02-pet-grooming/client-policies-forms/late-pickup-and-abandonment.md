@@ -34,11 +34,11 @@ A dog left overnight is not abandoned in the legal sense. You cannot give it awa
 
 **1. Collection.** We message you when your pet is ready. Please collect within [30] minutes. After that a kennel fee of $[10] per half hour applies.
 
-**2. After closing.** We close at [5:00 pm]. A pet still with us at closing is charged $[1] per minute until collected (to your card on file only if you signed our card authorization for this fee), or until the transfer or overnight care in clause 3 starts. We will call you, your second authorized adult and your emergency contact.
+**2. After closing.** We close at [5:00 pm]. A pet still with us at closing is charged $[1] per minute until collected (to your card on file only if you signed our card authorization for this fee), or until the transfer or overnight care in clause 3 starts. A person checks each charge before the card is used. We will call you, your second authorized adult and your emergency contact.
 
 **3. Not collected by [30] minutes after closing.** We may transfer your pet to [Kennel or Clinic Name, address] for overnight care. You are responsible for their charges plus a transfer fee of $[50], and you collect your pet from them. [Home-based or solo option: your pet will stay overnight in our care at $[60] per night.]
 
-**4. Who may collect.** We release pets only to you, your second authorized adult, or a person you name to us by text or email from your number on file. Photo ID may be requested.
+**4. Who may collect.** We release pets only to you, your second authorized adult, or a person you name to us by text or email from your number on file. We check photo ID against the names on file.
 
 **5. Unpaid charges.** Charges are due at collection. We never hold a pet over an unpaid bill.
 

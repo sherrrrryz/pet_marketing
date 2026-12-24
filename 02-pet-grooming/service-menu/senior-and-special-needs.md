@@ -61,7 +61,7 @@ Suggested structure (illustrative, unsourced estimates):
 
 - Long-standing clients whose dog has aged. Moving them to the senior line is a conversation, not a sale: "Max is 13 now, so I am changing how we do his appointments."
 - Owners turned away by chains or other salons for age, health or behavior.
-- Vet referrals: sedated grooming at a clinic is often the alternative, and it usually costs more (unsourced).
+- Vet referrals: sedated grooming at a clinic is sometimes the alternative, and it can cost more. One Denver clinic posts $345 to $485 for groom plus sedation, and one in Hamilton, Ontario from $153 CAD before the vet visit (read December 2026). Ask your local clinics.
 - Mobile and house-call clients. One-on-one service at the curb or in the home is the natural format for these dogs, which is part of the mobile price premium (see `../mobile-grooming-operations/pricing-premium-and-minimums.md`).
 
 ## Paperwork and rules before the first appointment

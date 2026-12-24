@@ -19,7 +19,7 @@ Releasing a client is a capacity decision: the slot goes to someone who costs le
 ## What the trade says
 
 - A Groomer to Groomer advice column, answering an overbooked owner who had lost a groomer, sorts candidates into four groups: difficult or dangerous pets (injury and workers' compensation risk), very large dogs (wear on bodies and equipment), problem humans (always late, abusive, never satisfied, complains about price every visit) and non-committed clients (no prebooking, dogs always overgrown). Her test: would you be sad or relieved if this client said they were not coming back? Relieved means release; sad means try a policy first ([Michell Evans, Groomer to Groomer, April 2020](https://www.groomertogroomer.com/?p=47411)).
-- The same column suggests softer tools before release: a pre-book-every-six-weeks requirement, a substantial price increase, a weight limit for new clients, and a waiting list.
+- The same column suggests softer tools before release: a pre-book-every-six-weeks requirement, a substantial price increase, a weight limit for new clients, and a waiting list. Tell clients in writing first, and give at least 60 days before you let anyone go.
 - A groomer newsletter's reader poll found no respondent who had never fired a client; one reader had released three clients in four years ([The Daily Groomer, October 2024](https://thedailygroomer.beehiiv.com/p/how-to-fire-a-grooming-client); informal poll, numbers not published). It also describes the "slow fizzle" of never having openings. That avoids a conversation, but the client keeps calling and the reason is never recorded. A clear, short message is cleaner.
 
 ## Criteria

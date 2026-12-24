@@ -97,9 +97,9 @@ Policy and fees are in [`../no-shows-deposits/late-pickups-and-late-arrivals.md`
 
 > "I'm sorry - I've had to give Milo's time to the next dog, because I can't rush him safely. This is the first time, so your deposit moves to the new date. [Not the first, and a person has checked: "Under the policy you signed, today's deposit is used."] Any change in his health, or any bite, since last time? If not, I can see him Friday at 10:00; shall I book that?"
 
-**Late for pickup, shop closing** (only if the client signed a policy with this fee; in Quebec, get local advice before charging any fixed late fee):
+**Late for pickup, shop closing** (only if the client signed a policy with this fee; in Quebec, get local advice before charging any fixed late fee). Check first that there was no emergency, and say "water and a walk" only if it is true:
 
-> "He's fine and he's had water and a walk. We close at 5:00 and it's 5:25, so there's the $15 late fee from the policy you signed. If you're ever running behind, text me before 4:30 and I'll see what I can do."
+> "He's fine and he's had water and a walk. We close at 5:00 and it's 5:25, so the late fee from the policy you signed is $25, at $1 a minute. If you're ever running behind, text me before 4:30 and I'll see what I can do."
 
 ## 6. The bad-review threat
 

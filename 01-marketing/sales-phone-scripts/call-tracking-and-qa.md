@@ -78,7 +78,7 @@ Rules: the owner's calls get reviewed too. Recordings are for coaching, never fo
 
 ## Mystery shopping your own desk
 
-Once a quarter, have a friend with a dog your staff do not know call as a price shopper and text as a second inquiry. Give them the scorecard. Also shop three competitors with the same script; method in [mystery-shopping](../competitive-analysis/mystery-shopping.md). You will learn what the caller hears when they "call around."
+Once a quarter, have a friend with a dog your staff do not know call as a price shopper and text as a second inquiry. Give them the scorecard. For three competitors, check their public prices and next opening online. If you call, say you are a groomer and ask only if they take new clients. Method in [mystery-shopping](../competitive-analysis/mystery-shopping.md). You will learn what the caller finds when they shop around.
 
 ## Text and DM QA
 
@@ -97,5 +97,5 @@ A two-groomer salon reviews 20 new-inquiry calls from one month. Twelve did not 
 - This week: switch on the recorded-line greeting and recording in your phone system (on calls you make, say it is recorded first), or start a paper tally.
 - Score five calls per person per week on the 10-point card. Count the "N" codes and drive them to zero.
 - Hold the 20-minute review every week at a fixed time; skipped reviews are why script training fades after a month.
-- Mystery-shop yourself and three competitors once a quarter and adjust your price-shopper answer to beat what callers hear elsewhere.
+- Mystery-shop yourself and check three competitors' public prices once a quarter, then adjust your price-shopper answer.
 - If you buy ads, use tracking numbers so cost per booked new client is visible by source; cut the source whose calls do not book.

@@ -64,7 +64,7 @@ Subscription and texting only; processing is added in the payments file. Volumes
 | Option | Subscription | Texting | Monthly | Annual |
 |---|---|---|---|---|
 | Square Appointments Free | $0 | Reminders included; no shared texting inbox verified | $0 | $0 |
-| MoeGo Basic, salon | $79 (confirm; $49 is the mobile price) | Allowance not confirmed; overage price not published | $79 + overage | $948+ |
+| MoeGo Basic, salon | $79 ($49 is the mobile price) | 300 included; $15 for 100 more | $79 + overage | $948+ |
 | DaySmart Basic (DaySmart payments) | $29 | 500 included; two-way texting is an add-on | $29+ | $348+ |
 | Pawfinity Groom & Train (annual) | $60 | 650 × $0.045 = $29.25 (complimentary credits not counted) | $89.25 | $1,071 |
 | Groomer.io | $79 | Unlimited | $79 | $948 |

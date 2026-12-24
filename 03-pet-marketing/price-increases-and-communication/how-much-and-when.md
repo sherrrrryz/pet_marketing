@@ -98,7 +98,7 @@ If clients book further ahead than your notice, give longer notice instead of ho
 | T-7 weeks | Decide grandfathering rules ([grandfathering-and-tiers.md](grandfathering-and-tiers.md)). Write the notice. |
 | T-6 weeks | Brief staff; role-play the three common objections ([objection-scripts.md](objection-scripts.md)). |
 | T-6 to T-5 weeks (at least 30 days; start about 2 weeks earlier for 15% or more) | Email all clients active in the last 12 months ([members on a plan](../memberships-and-subscriptions/legal-and-cancellation.md) get their own notice). Put the sign at the desk. Start telling every client at checkout. |
-| T-3 weeks | Short SMS to clients who have not opened the email (only those who consented to texts; see [`../marketing-compliance-and-legal/_overview.md`](../marketing-compliance-and-legal/_overview.md)). |
+| T-5 weeks (at least 30 days before the date) | Short SMS to clients who have not opened the email (only those who consented to texts; see [`../marketing-compliance-and-legal/_overview.md`](../marketing-compliance-and-legal/_overview.md)). Say it again at the next visit. |
 | T-1 week | Update booking software, website, Google Business Profile, printed menu, social bios, so every surface flips on the same day. |
 | Day 0 | New prices live. Fix any wrong charge on the spot in the client's favour. |
 | T+1 to T+8 weeks | Track weekly: rebook rate, cancellations, average ticket, clients lost by name. Zenoti's benchmark for human salons is that a short cancellation bump settles in 4-6 weeks and rebooking should stay within 5% of baseline ([Zenoti](https://www.zenoti.com/thecheckin/how-to-raise-salon-prices)). |

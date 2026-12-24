@@ -25,7 +25,7 @@ Fix: one primary Book button in the header, hero and sticky mobile bar, going st
 **2. "Call for pricing."**
 Symptom: frequent price-only calls; visitors leave the services page quickly in recordings.
 Why it hurts: a price list is the second most-wanted item on local business sites ([BrightLocal](https://www.brightlocal.com/research/gender-age-what-consumers-want-from-local-business-websites/)).
-Fix: "starting at" prices by size plus what changes them ([`service-and-pricing-pages.md`](service-and-pricing-pages.md)).
+Fix: a price range by size plus what changes it ([`service-and-pricing-pages.md`](service-and-pricing-pages.md)).
 
 **3. Slow, heavy mobile pages.**
 Symptom: LCP over 4 seconds; hero slider or background video; 5 MB images.

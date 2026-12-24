@@ -39,7 +39,7 @@ The 11.8 times EBITDA average in that report is for the whole pet sector, includ
 | June 2026 | Great Hill Partners | Woof Gang Bakery & Grooming (growth investment) | Investors back franchisors, not single shops ([Pet Age](https://www.petage.com/woof-gang-bakery-grooming-secures-strategic-growth-investment-from-great-hill-partners/)) |
 | Sept 2026 | Paw Control, a mobile groomer | A boarding facility in Denton, Texas | Groomers can be the buyer (Salt Creek, same page) |
 
-Search results also mentioned a 2026 purchase of a Greenwich, Connecticut salon by Top Dog. I could not confirm it.
+In a paid press release of October 26, 2026, Top Dog Holdings says it bought a Greenwich, Connecticut grooming salon more than 21 years old, through Dogfather Grooming. The name stays, the founder is retiring, some staff remain and three groomers are new. No price is given, and this is the buyer's own account ([release](https://finance.yahoo.com/small-business/articles/21-years-greenwich-k9-studio-202100743.html)).
 
 ## Who else is buying pet care
 

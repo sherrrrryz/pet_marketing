@@ -33,7 +33,7 @@ Three lessons:
 
 1. **Members' extra spending matters.** At Scenthound, extras add 62 cents to every fee dollar. That only happens when members show up.
 2. **Memberships do not repair a weak shop.** The bottom quarter of reporting centers lost money on average, before owner costs such as debt service.
-3. **Nobody in grooming publishes churn.** The Scenthound document counts members net of cancellations and failed cards but gives no cancellation rate. A 5% monthly churn, the car-wash figure, means about 46% of today's members are gone in a year (1 - 0.95^12). Plan on it until your own data says better.
+3. **We found no chain-wide churn rate.** One franchisee's teaching case gives about 3% a month. The Scenthound document counts members net of cancellations and failed cards but gives no cancellation rate. A 5% monthly churn, the car-wash figure, means about 46% of today's members are gone in a year (1 - 0.95^12). Plan on it until your own data says better.
 
 ## Cash is not revenue: a package month by month
 

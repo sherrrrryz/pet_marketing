@@ -38,6 +38,8 @@ Franchisors file $1,000 to $6,700 for licences and permits, and $3,000 to $15,00
 
 Groomer to Groomer's location guide tells owners to confirm with the zoning authority directly and not to rely on the landlord or the previous occupant, because a prior tenant may have had grandfathered status or a variance that does not transfer; it also lists parking, signs, water restrictions, air quality, waste, noise and pesticide use as things zoning may regulate, with pet businesses often held to stricter rules ([Kathy Rose, Groomer to Groomer, 2017](https://www.groomertogroomer.com/the-new-grooming-salon-part-one-choosing-a-location/)).
 
+**Already open?** Being open for years does not prove the use is approved. One Los Angeles owner says a zoning problem shut her shop within two weeks after four and a half years. Get the city's written yes for your address and every service, and ask again before you add one.
+
 Examples of how cities handle it:
 
 | Place | What applies | Source |

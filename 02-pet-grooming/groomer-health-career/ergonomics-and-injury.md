@@ -72,7 +72,7 @@ There is no official safe weight for lifting a dog. NIOSH researchers discuss 35
 | Light | What you notice | What to do |
 |---|---|---|
 | Green | Ordinary tiredness, no ache, gone by morning | Keep the routine. If the same spot aches during work, even if it fades overnight, change the task now ([CCOHS](https://www.ccohs.ca/oshanswers/diseases/rmirsi.html)) |
-| Amber | Same spot sore three workdays running, stiffness on waking, dropping tools | Change the task this week; book a clinician if it lasts two weeks |
+| Amber | Same spot sore three workdays running, stiffness on waking, dropping tools | Change the task this week; book a clinician if it lasts two weeks. If in doubt, go sooner |
 | Red | Numbness or tingling that persists or wakes you; weakness; pain spreading down an arm or leg; pain after a specific pop or fall | See a clinician now, and stop the task that causes it |
 | Emergency | New loss of bladder or bowel control, numbness in the groin, sudden leg weakness | Emergency department the same day |
 

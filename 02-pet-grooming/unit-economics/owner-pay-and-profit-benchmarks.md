@@ -25,6 +25,7 @@ What grooming business owners actually take home, what the same person would ear
 | Employed animal caretaker, median wage | $35,360 a year (lowest 10% under $27,250, highest 10% over $50,060) | [BLS](https://www.bls.gov/ooh/personal-care-and-service/animal-care-and-service-workers.htm), May 2025; includes kennel and shelter staff, excludes the self-employed; BLS has no groomer-only figure |
 | Employed pet groomer, average posted pay | $24.20 an hour (low $13.55, high $43.21) | [Indeed](https://www.indeed.com/salaries/Pet-Groomer-Salaries), updated December 13, 2026, from job postings |
 | Employed dog groomer, Canada | C$19.00 median, C$15.00 low, C$26.00 high per hour | [Job Bank](https://www.jobbank.gc.ca/marketreport/wages-occupation/14242/ca), 2024-2025 reference period |
+| Owners of all kinds of independent pet business, 2023 pay | 25% at $25,000 or less; 25% over $100,000 | [PETS+ Big Survey 2024](https://petsplusmag.com/the-big-survey-2024-you-the-pro/); only [8% were mainly grooming salons](https://petsplusmag.com/the-big-survey-2024-the-basics/) |
 
 **Do not plan a bigger shop, or a loan, on 28% to 33%.** The survey does not say whether the owner was paid first. Two 11-staff salons for sale state owner cash of only [11% and 17% of sales](../../07-community-insights/reported-income-and-owner-numbers/multi-groomer-salons.md) (sellers' claims, not audited), and owner cash includes the owner's own pay.
 
@@ -56,7 +57,7 @@ Three conclusions:
 
 Rough stages with my estimates of total owner take (unsourced estimates), to place yourself.
 
-| Stage | Typical owner take | What gets you to the next rung |
+| Stage | Our estimate of owner take | What gets you to the next rung |
 |---|---|---|
 | Employed groomer | $35,000 to $60,000 plus tips | Client following, savings for equipment |
 | Solo, book half full | $30,000 to $45,000 | Fill the book; do not discount to do it |

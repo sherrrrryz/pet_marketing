@@ -59,7 +59,7 @@ Name | Type (salon/mobile/home/big-box/vet) | ZIP | Groomers (est.) | Google rat
 Small-dog full groom price | Next Saturday opening (date called) | Niche / claim | Notes
 ```
 
-Phone line for the availability check: "Hi, I have a [breed], about [weight]. What is your next Saturday opening for a full groom, and roughly what would it cost?" More in [../competitive-analysis/mystery-shopping.md](../competitive-analysis/mystery-shopping.md).
+Availability check: read the next opening on five nearby booking pages. If you call, say you are a groomer and ask only if they take new clients. More in [../competitive-analysis/mystery-shopping.md](../competitive-analysis/mystery-shopping.md).
 
 ## 3. Interview recruitment
 

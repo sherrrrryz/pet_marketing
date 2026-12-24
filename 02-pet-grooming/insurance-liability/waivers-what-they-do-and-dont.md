@@ -38,7 +38,7 @@ Law here is state and provincial contract and tort law. Nothing below is legal a
 3. **It does not bind people who did not sign.** A customer bitten in your lobby, the spouse who co-owns the dog, a passer-by.
 4. **It does not affect workers' compensation.** An employee's bite claim proceeds regardless of what the dog's owner signed. (You can, separately, require owners to disclose bite history and to indemnify you for bites by a dog they knew was aggressive. Recovery is uncertain; see [workers-comp-and-bites.md](workers-comp-and-bites.md).)
 5. **It does not stop a complaint, a bad review, a licensing or animal-control report, or a cruelty investigation.**
-6. **It does not replace your insurer's defence.** Even a winning waiver defence costs legal fees. Liability policies pay for the defence; paper does not.
+6. **It does not replace your insurer's defence.** Even a winning waiver defence costs legal fees. Many liability policies pay for a lawyer, but an insurer can refuse if it says the claim is left out, such as harm on purpose or a trademark fight. Ask in writing what yours does.
 7. **A vague or buried clause does little.** "Not responsible for anything that happens" in fine print is the weakest form. Specific, plain-language, separately initialled risks are the strongest.
 
 ## How waivers and insurance fit together

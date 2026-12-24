@@ -96,7 +96,7 @@ Both have built-in instant replies and away messages in Meta Business Suite (Inb
 Google Business Profile's own chat ended in July 2024; see [Google profile messages](../../general/chat-dm-and-gbp-messaging/google-business-profile-messages.md).
 
 **A10. Chat-widget greeting**
-> Thanks for contacting [Salon]. Tell us your pet's name, breed and what you need. We reply within [2 hours] during business hours, or book now: [link]. Pet hurt or unwell? Call your vet or [clinic, number] now.
+> Thanks for contacting [Salon]. Tell us your pet's name, breed, age, vaccines, any health problems, any bites, and what you need. We reply within [2 hours] during business hours. Pet hurt or unwell? Call your vet or [clinic, number] now.
 
 **A11. Web form confirmation page and auto-email**
 > Thanks, [First name]. We have your request for [Pet]. [Name] will text you from [number] within [2 business hours] with a price range and times. In a hurry? Book online: [link]. Pet hurt or unwell? Call your vet or [clinic, number] now.

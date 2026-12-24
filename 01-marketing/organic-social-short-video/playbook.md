@@ -58,7 +58,7 @@ Post 9 pieces over three days so the profile is not empty when people arrive:
 - Start the weekly routine from [`posting-cadence-and-workflow.md`](posting-cadence-and-workflow.md): 3 short videos + 2 photo/carousel posts + a Story on working days.
 - Save three quick replies in the inbox: price range, how to book, service area ([`dm-to-booking.md`](dm-to-booking.md)). The "how to book" reply asks about bites, health, age, vaccines and mats, and says "If your pet is hurt or unwell, call a vet now."
 - Follow 30 local accounts: neighboring businesses, vets, trainers, dog parks, rescues, neighborhood pages. Leave a genuine comment on 5 of them. This is how local accounts discover you.
-- Start the client loop: at pickup, "I got a great clip of Bella today — okay if I post it and tag you?" Check the consent on file, then send the clip. A text that also promotes something needs marketing consent.
+- Start the client loop: at pickup, "I got a great clip of Bella today — okay if I post it and tag you?" Get the yes in writing before you post. A text reply is fine. Check the consent on file, then send the clip. A text that also promotes something needs marketing consent.
 
 ## Week 3 — Local distribution
 

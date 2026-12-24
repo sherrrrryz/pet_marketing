@@ -45,7 +45,7 @@ Solo owners: track sore mornings, units, net per hour and weeks of cover. Four n
 | 4 | Answering demand with a sixth dog | More wear for about $1 more an hour | [Price first](./solo-owner-sustainability.md) |
 | 5 | Dryer on "for two minutes" without muffs | At 100 dBA the NIOSH daily allowance is 15 minutes | Muffs hang on the dryer |
 | 6 | Fearing hair, ignoring sprays | The published lung case involved pyrethrin | Stop routine spraying |
-| 7 | Waiting on a hand bite | Infection, surgery, lost grip | Wash 15 minutes with soap and running water, then a doctor the same day |
+| 7 | Waiting on a hand bite | Infection, surgery, lost grip | Wash at least 15 minutes with soap and running water, then a doctor the same day |
 | 8 | No disability cover, or applying after the injury | Pre-existing conditions are excluded | Quote while healthy |
 | 9 | Joining a state or EI scheme when already ill | Six- to twelve-month clocks | While healthy, compare cost, exit rules and what is excluded, then decide ([terms](./income-protection.md)) |
 | 10 | Writing income down to almost nothing | Benefits follow reported income | Balance tax and cover with an accountant |

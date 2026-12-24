@@ -51,7 +51,7 @@ The American Kennel Club warns that chasing triggers flight, and suggests turnin
 
 ## Scams
 
-A lost-dog post attracts fake finders. Leave one identifying detail out and ask callers for it; ask for a photo; be wary of anyone who wants money first (Humane World, above). Have one number for calls, answered by one person. Warn the owner the same day.
+A lost-dog post attracts fake finders. Leave one identifying detail out and ask callers for it; ask for a photo; be wary of anyone who wants money first (Humane World, above). A photo is not proof, because it can be faked. Look up the clinic or shelter's number yourself and call it before anyone pays. Have one number for calls, answered by one person. Warn the owner the same day.
 
 ## Reward and costs
 

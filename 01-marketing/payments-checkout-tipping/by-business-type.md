@@ -69,7 +69,7 @@ Rates and the salon's full breakdown are in [processing costs](payment-methods-a
 2. Cash counted against the POS.
 3. Tips assigned to a person.
 4. Deposits credited to the right invoice.
-5. Refunds and voids have a reason.
+5. Refunds and voids have a reason, and you know each one. Limit who can refund, whatever your type of business. Set a refund passcode if your machine has one. If not, turn refunds off for staff sign-ins.
 
 ## How a groomer makes money with this
 

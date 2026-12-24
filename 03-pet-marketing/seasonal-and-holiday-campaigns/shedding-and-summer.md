@@ -70,7 +70,7 @@ The same article recommends regular brushing, cool baths and trimmed paw fur as 
 
 **Why this is marketing and not only grooming advice:** the "should I shave my dog" question is searched and asked every May. A groomer who answers it publicly (a Google Business Profile post, a short video, a counter sign) wins trust and sells a higher-frequency service (de-shed baths every 4 weeks) in place of a once-a-summer shave. Use this script:
 
-> "We can absolutely get [Pet Name] comfortable for summer. For a double coat like this, the AKC advises against shaving because the coat works as insulation, so what we suggest is taking out the loose undercoat and tidying the feet and belly. I'd suggest that every four weeks through summer. Want me to set that up?"
+> "We can help get [Pet Name] ready for summer. Vets disagree on whether shaving cools a dog, but the coat can grow back patchy and bare skin can burn, so we suggest taking out the loose undercoat and tidying the feet and belly. I'd suggest that every four weeks through summer. Want me to set that up?"
 
 If the owner still insists, follow your salon policy and document the conversation; handling is in [../policies-and-client-communication/_overview.md](../policies-and-client-communication/_overview.md).
 

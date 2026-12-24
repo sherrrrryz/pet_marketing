@@ -90,7 +90,7 @@ Counting only no-shows hides late cancels; counting cancellations without refill
 - **Trading waivers for reviews**, or caving at the first threat of one.
 - **Forgetting commissioned staff.** If the owner keeps 100% of fees, the groomer who lost the income has no stake in the policy.
 - **Launching in December.** Announce in a quiet month; clients are least forgiving and staff least available during the holiday rush (`../seasonality/holiday-rush-playbook.md`).
-- **Assuming the vendor's numbers.** Published effects of deposits and fees are vendor claims (`./benchmarks.md`); measure your own.
+- **Assuming the vendor's numbers.** Published effects of deposits and fees are vendor claims and one survey of vet managers' opinions. Nobody has measured the effect in grooming (`./benchmarks.md`); measure your own.
 - **Ignoring local law.** Quebec prohibits fixed and percentage no-show fees in consumer contracts ([Quebec](../canada-specifics/quebec.md)), and California voids many (`./chargebacks-and-legal-limits.md`).
 - **Asking for the CVV on a paper form.** Visa's rules bar it (`./deposits-and-card-on-file.md`).
 

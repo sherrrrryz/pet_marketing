@@ -52,9 +52,9 @@ Try the website first, then the booking flow (stop before confirming), then a ph
 
 **Call script (two minutes):**
 
-> "Hi, I'm comparing prices for grooming in [Town]. What would a full groom usually cost for a 20 pound Shih Tzu with no mats? ... Does that include nails and ears? ... How long would he be there? ... And when's your next opening for a new client?"
+> "Hi, I run a grooming shop nearby and I'm checking public prices in [Town]. What would a full groom usually cost for a 20 pound Shih Tzu with no mats? ... Does that include nails and ears? ... How long would he be there? ... And when's your next opening for a new client?"
 
-You do not have to say you are a groomer. If you are asked, tell the truth: "Yes, I run a shop nearby and I'm checking where my prices sit." Some will still answer. Stop at their public prices.
+Say so at the start. Some will still answer. Stop at their public prices.
 
 Ask about two dogs per call at most. Get the rest online, or have a friend call another day.
 

@@ -69,7 +69,7 @@ Groomers in the 2026 poll who stayed busy said they rescheduled aggressively dur
 Routine:
 1. The evening before a forecast storm, text the next day's clients with two alternative slots each, before they cancel on their own.
 2. Keep a short-notice list of clients who live close and can come at 2 hours' notice. Offer them the gaps.
-3. Do not charge late-cancel fees for genuine weather; do require a new date in the same message.
+3. Do not charge for weather. Offer two new dates in the same message, and let the client answer when they can.
 4. Mobile: publish a weather policy in November and keep one float day a week.
 
 Waitlist mechanics are in [../../02-pet-grooming/capacity-scheduling/waitlists-and-fill-the-gaps.md](../../02-pet-grooming/capacity-scheduling/waitlists-and-fill-the-gaps.md).

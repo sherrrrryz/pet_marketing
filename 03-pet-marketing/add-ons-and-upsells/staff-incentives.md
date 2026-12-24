@@ -49,7 +49,7 @@ Most commissioned groomers have never seen this table. **Showing each groomer th
 
 **2. Flat spiff per add-on.** $1 to $3 per add-on to the person who performed it or the person who sold it (unsourced estimate of a workable range). Best for hourly bathers and front desk. On a $12 add-on, a $2 spiff is 16.7% of the price, far cheaper than a 50% commission and still meaningful: 6 add-ons a day is $12 a day, about $2,880 a year for a full-time bather.
 
-**3. Team attach-rate bonus.** If the shop's weekly attach rate hits the target, everyone on the floor shares a pool. Example: 3% of that week's add-on revenue per person. Use it in place of the spiff, not on top (see the cost check below). Aligns front desk, bather and groomer. Pooled bonuses reduce competition but dilute the individual incentive (model knowledge), so pair a team bonus with visible individual numbers.
+**3. Team attach-rate bonus.** If the shop's weekly attach rate hits the target, everyone on the floor shares a pool. Example: 3% of that week's add-on revenue per person. Use it in place of the spiff, not on top (see the cost check below). Aligns front desk, bather and groomer. Pooled bonuses reduce competition but dilute the individual incentive (model knowledge), so pair a team bonus with individual numbers shared privately.
 
 **4. Tiered commission that add-ons help reach.** Franpos gives an example of [45% up to $2,000 a week and 50% above](https://franpos.com/grooming-salon-commission). A groomer at $1,900 of base grooms needs $100 of add-ons to cross the line. At 50% on the amount above $2,000 only, the raise is modest; if your plan pays the higher rate on the whole week, crossing is worth $100, a strong pull. Decide which and write it down.
 

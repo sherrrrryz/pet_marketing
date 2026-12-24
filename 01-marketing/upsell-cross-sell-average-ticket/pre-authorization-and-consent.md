@@ -29,7 +29,7 @@ Condition fees are not upsells and should never count toward attach-rate incenti
 
 ## The four layers of consent
 
-1. **Published.** The website price page and the price list state base prices as "starting at" with the factors that change them (size, coat condition, behavior), and list condition fees with amounts or rates. See [`../website-conversion-optimization/service-and-pricing-pages.md`](../website-conversion-optimization/service-and-pricing-pages.md).
+1. **Published.** The website price page and the price list state a price range with the factors that move a dog up it (size, coat condition, behavior), and list condition fees with amounts or rates. See [`../website-conversion-optimization/service-and-pricing-pages.md`](../website-conversion-optimization/service-and-pricing-pages.md).
 2. **Quoted.** At booking and again at check-in, the client hears or sees a number for today's visit. A written estimate is best ([scripts-and-templates.md](scripts-and-templates.md), template 3).
 3. **Threshold.** The check-in form asks how to handle discoveries: text first, pre-approve up to $X, or add nothing.
 4. **Per-item approval.** Anything beyond the quote and outside the threshold gets a photo, a price and a yes/no before the work is done.
@@ -96,7 +96,7 @@ it will stop and my pet will see a vet first.
 
 ## Audit checklist (15 minutes, quarterly)
 
-- [ ] Website shows "starting at" prices and lists condition fees.
+- [ ] Website shows price ranges and lists condition fees.
 - [ ] Online booking add-ons are unchecked by default and a total is shown.
 - [ ] Check-in form has the three-option discovery threshold and initials.
 - [ ] Mid-groom text templates are saved on the shop phone.
@@ -107,6 +107,6 @@ it will stop and my pet will see a vet first.
 ## How a groomer makes money with this
 
 - Add the three-option threshold to your check-in form today; pre-approved amounts let you act on small mid-groom findings without chasing people by phone. They never cover clipping a matted coat short: that needs the owner's signed release.
-- Publish condition fees and "starting at" language on your price page; it removes the most common source of pricing complaints. For current clients, a new kind of fee also needs 30 to 60 days' notice and their written agreement.
+- Publish condition fees and a price range on your price page, with what moves a dog up. Get a written yes before any extra. For current clients, a new kind of fee also needs 30 to 60 days' notice and their written agreement.
 - Make "photo, price, yes" the rule for anything not on the ticket, and refund instantly when the record is missing.
 - Pull ten add-on tickets a quarter and match them to approvals before paying any incentive.

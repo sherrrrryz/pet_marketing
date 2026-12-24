@@ -30,7 +30,7 @@ Caveats: the vendor sells that feature, and the article does not say how the com
 - **Many clients dislike being prompted.** [Pew, August 2023](https://www.pewresearch.org/2023/11/09/how-americans-see-recent-developments-in-tipping/): 40% of US adults opposed suggested amounts, 24% favored them and 32% were neutral. Opposition was highest at 65 and older (47%). Automatic service charges were opposed by 72%.
 - **Personal care is a tipped habit.** In the same survey, 78% of people who get haircuts said they [usually tip](https://www.pewresearch.org/2023/11/09/services-americans-do-and-dont-tip-for-and-how-much/) (by search excerpt). Grooming was not asked about in what was read.
 
-Taxi riders are strangers who never return. A grooming client sees you every six weeks, so the cost of seeming pushy is probably higher than these studies show (our judgment).
+Taxi riders rarely meet the same driver again. In a random test at a US laundry app with repeat customers, higher suggestions did not change how often people came back, though a second look found slightly lower ratings. Nobody has tested it face to face in grooming, so start with gentle buttons and count.
 
 ## A sensible setup
 
@@ -68,11 +68,13 @@ Taxi riders are strangers who never return. A grooming client sees you every six
 | Low-ticket rule | Dollar buttons under $25 | Percentages look silly on $15 |
 | Payment links | Tip choice on, after the service | Never on deposits |
 
+**In Quebec,** since May 7, 2025, any merchant that suggests a tip may show only the suggested amounts and a box for the client's own amount, worked out before tax and all equally visible ([consumer protection office](https://www.opc.gouv.qc.ca/en/consumer/topic/price-discount/tips/)). The page does not mention a No tip button. Ask the office before you add one, and always let the client skip.
+
 **Screen message** (if allowed): "Tips are optional and go to your groomer." Use it only if it is true.
 
 ## Etiquette at the screen
 
-- Step back or turn away while they choose.
+- Step back while they choose, but keep the machine in sight. Never let a client carry it or type a card number.
 - Never comment on the choice, and never treat the dog or next visit differently because of it.
 - Say whose tip it is: "All of it goes to Jess, who did Milo today." Say that only if true.
 - Label the screen clearly; a tip must be voluntary.

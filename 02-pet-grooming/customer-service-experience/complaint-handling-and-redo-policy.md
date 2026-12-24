@@ -57,7 +57,7 @@ Consumer-protection law on refunds for services varies by state and province; ch
 | Situation | Decision | Who can approve |
 |---|---|---|
 | **Check first:** any mention of injury, soreness, illness, vet, lawyer | **Stop. Incident protocol.** Vet first if the pet needs one, tell the insurer the same day, and offer no refund, credit or payment until the insurer agrees | Owner |
-| Uneven, choppy, missed patch, one ear longer, nails or sanitary missed, still damp or dirty | **Redo**, free, if reported within 7 days | Any staff member |
+| Uneven, choppy, missed patch, one ear longer, nails or sanitary missed, still damp or dirty | **Redo**, free, if reported within 7 days. If the mistake was ours and the owner does not want the fix, refund the groom | Any staff member |
 | Left longer than the ticket says | **Redo**, free | Any staff member |
 | Add-on paid for and not done | **Refund the add-on** or do it now | Front desk |
 | Cut shorter than the written ticket, no approval on record | **Refund the groom**; apologise without excuses. A free or half-price next groom is extra: about $40 to $85 more on an $85 ticket, so offer it only to a client worth that | Owner / manager |

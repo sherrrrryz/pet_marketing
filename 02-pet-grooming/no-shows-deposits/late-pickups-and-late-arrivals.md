@@ -45,13 +45,13 @@ All were opened in December 2026. They are individual businesses' policies, so t
 | Clock starts | When the "ready" text is sent |
 | Grace | 30 minutes (60 for all-day drop-off shops that quote a pickup window) |
 | Daytime fee | $10 per 30 minutes after grace, or simply a "daycare/kennel fee" of $15-$20 |
-| After closing | $1 a minute from closing time, charged to the card on file |
+| After closing | $1 a minute from closing time, only if the client agreed in writing. A person checks each charge before the card is used |
 | Not collected by 30 minutes after close | Emergency contact called; then transfer to a named boarding kennel or vet at the owner's cost, only if the client signed for this and the kennel has agreed in advance. Never leave a pet alone in a closed shop or van |
 
 Naming the daytime charge a **kennel or daycare fee** rather than a "late fee" is easier to say, and it fits if you really are providing care. A new name does not by itself change how the law treats the charge. Some owners will happily pay it — which turns a problem into an add-on (see `../ancillary-revenue-lines/daycare-and-boarding-add-on.md`).
 
 ### Policy text
-> **Pickup.** We text you when your pet is ready. Please collect within 30 minutes. After that a kennel fee of $10 per half hour applies. We close at 5:00 pm; pets collected after closing are charged $1 per minute, to the card on file only if you signed our card authorization for this fee. If we cannot reach you or your emergency contact by 5:30 pm, your pet will be transferred to [Kennel name] at your expense. If you have an emergency, tell us and we'll waive the late fees. We never hold a pet over an unpaid bill.
+> **Pickup.** We text you when your pet is ready. Please collect within 30 minutes. After that a kennel fee of $10 per half hour applies. We close at 5:00 pm; pets collected after closing are charged $1 per minute, to the card on file only if you signed our card authorization for this fee. A person checks each charge. If we cannot reach you or your emergency contact by 5:30 pm, your pet will be transferred to [Kennel name] at your expense. If you have an emergency, tell us and we'll waive the late fees. We never hold a pet over an unpaid bill.
 
 ### Scripts
 **Ready text** (check the pet first; after any injury or worry, get care and phone the owner instead): "Bella is all done and looking great. She's ready for pickup any time in the next 30 minutes. Balance today: $92."
@@ -72,8 +72,8 @@ A dog arriving 25 minutes late for a 90-minute slot leaves three choices: rush (
 | Minutes late | Action | Fee |
 |---|---|---|
 | 0-15 | Groom as booked | None |
-| 16-30 | Slot no longer guaranteed. Groomer's choice: reschedule, shortened service (e.g., bath and tidy instead of full groom) at full price, or squeeze in if the day allows | Optional $10-$15 late fee |
-| Over 30, or no contact at 15 | Treated as a no-show; slot released | Late-cancel/no-show fee |
+| 16-30 | Slot no longer guaranteed. Groomer's choice: reschedule, shortened service (e.g., bath and tidy instead of full groom) at full price, or squeeze in if the day allows | Optional $10-$15 late fee, only if agreed in writing and a person checks |
+| Over 30, or no contact at 15 | Treated as a no-show; slot released | Late-cancel/no-show fee, only if agreed in writing; waive the first time; a person checks |
 
 Published examples: Le Paw Spa reschedules after a 15-minute grace period ([policy](https://lepawspagroomery.simdif.com/our_policies.html)), and Harvey's may re-book a client more than 15 minutes late and charge a no-show fee ([policy](https://cdn.shopify.com/s/files/1/0604/7160/7492/files/Additional_Charges_Harvey_s_Pet_Grooming.pdf)). If you print a stricter 15-minute rule, use the same number everywhere.
 
@@ -94,7 +94,7 @@ For a van, late is the same as absent — the route cannot wait.
 | No parking / gate code not provided | Same as nobody home, if the instructions were in the reminder |
 | Groomer running late | You text an updated ETA; no fee to the client, and a goodwill add-on if over 45 minutes |
 
-**Arrival text:** "I'm outside in the Suds on Wheels van. I can wait until 10:25, then I have to leave for my next stop and our missed-visit policy applies. If Max is hurt or ill, call his vet first, then tell me. There's no fee for that."
+**Arrival text:** "I'm outside in the Suds on Wheels van. I can wait until 10:25, then I have to leave for my next stop. If Max is hurt or ill, call his vet first, then tell me. There's no fee for that."
 
 A timestamped photo and the call log are your dispute evidence (`./chargebacks-and-legal-limits.md`).
 

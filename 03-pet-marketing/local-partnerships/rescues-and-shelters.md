@@ -37,7 +37,7 @@ None of these sources report redemption or retention results. The KSAT piece exp
 
 ## Choose the offer by coat mix
 
-Many shelter dogs are short-coated mixes that need a bath and nails a few times a year, not a haircut every six weeks (author's observation, unsourced). A "free full groom" for every adopter gives away your most expensive service to owners who mostly will not become regulars.
+Many shelter dogs are short-coated mixes that need a bath and nails a few times a year, not a haircut every six weeks (author's observation, unsourced). We found no count of how many adopters become regulars. A few groomers say many do. A free full groom gives away your most expensive service, so start with a bath, nails and ears, and count who comes back.
 
 | Shelter's typical dogs | Offer | Why |
 |---|---|---|

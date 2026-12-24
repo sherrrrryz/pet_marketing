@@ -25,7 +25,7 @@ Groomers resist because every dog is different. The evidence favors showing some
 
 What hidden prices cost you in practice (model-knowledge reasoning): price-only callers consume phone time; non-callers assume you are expensive and leave; and the visitors who do book arrive without an anchor, so the checkout price feels like a surprise.
 
-The fix is not a single fixed price. It is **"starting at" by size/coat, what is included, and what changes it.**
+The fix is not a single fixed price. It is **a price range by size and coat, what is included, and what changes it.** If you show a "from" price, show the top of the range beside it.
 
 ## The pricing table pattern
 
@@ -87,7 +87,7 @@ A salon gets 40 "how much for a…" calls a month at about 4 minutes each: 160 m
 
 ## How a groomer makes money with this
 
-- Publish a "starting at" table by size this week with the three lines beneath it (included, what changes it, text a photo for a quote).
+- Publish a price-range table by size this week with the three lines beneath it (included, what changes it, text a photo for a quote).
 - Add a Book button under every service and a visible add-on list to lift average ticket before the client arrives.
 - Disclose every mandatory fee beside the price; surprises at pickup cost you the rebook and the review.
 - Create a dedicated page for your two most profitable services and point the matching Google Business Profile service links and ads at them.

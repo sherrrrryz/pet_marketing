@@ -104,7 +104,7 @@ A monthly "at-risk list" built from these rows is more valuable than any churn p
 
 Turn reasons into dollars. Hypothetical: 400 clients, 30% annual churn = 120 lost. Exit calls reach 30; reasons split J forgot/drifted 9, A no availability 6, C haircut 5, B price 4, I unavoidable 3, other 3. Applied to all 120: about 36 drifted and 24 could not get in. At $467 annual value each (5.5 visits x $85), those two fixable causes are 60 clients who were worth about $28,000 a year. You will not save them all: keeping half is about **$14,000 of sales in a full year** (about $5,600 after groomer pay and other visit costs, if you have open slots), and roughly half that in the first year. Both are solved by rebooking and standing appointments, not by better grooming or lower prices. This is the same money as the churn lever in [revenue-impact.md](revenue-impact.md); do not add the two.
 
-Rule: fix the largest *fixable* category first. Price is rarely the top reason when you ask, and when it is, check whether those clients arrived on a discount.
+Rule: fix the largest *fixable* category first. Price may not be the top reason. In our small forum sample a few owners name it and more name care or booking. Ask your own clients. When it is price, check whether those clients arrived on a discount.
 
 ## Membership churn: an extra split
 

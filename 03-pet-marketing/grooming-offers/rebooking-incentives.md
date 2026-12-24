@@ -59,7 +59,7 @@ One more non-cash lever: a longer or more flexible cancellation window for prebo
 ## Scripts
 
 **Standard checkout (assumptive, access-based):**
-"[Pet Name] looks great. To keep the coat like this, [he/she] should be back in [6] weeks, the week of [date]. I can give you this same [Thursday 10 a.m.] with [Groomer Name]. Our regulars with standing appointments get first pick of holiday dates, and December is already filling. Shall I lock it in?"
+"[Pet Name] looks great. To keep the coat like this, [he/she] should be back in [6] weeks, the week of [date]. I can give you this same [Thursday 10 a.m.] with [Groomer Name]. Our regulars with standing appointments get first pick of holiday dates, and December is already filling. We'll check in about health before the day. Shall I lock it in?"
 
 **If the client hesitates ("I'll call you"):**
 "No problem. I will pencil in [date] so you do not lose the spot, and text you a week before. Reply YES to keep it, and tell me if [he/she] has been ill or hurt or has bitten anyone. If I do not hear back I will release it, no charge. Fair?"

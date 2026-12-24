@@ -64,7 +64,7 @@ If you use an AI assistant to summarize reviews, paste the text in yourself and 
 
 From each website and booking flow:
 
-1. **Price for your three reference dogs.** If no menu is public, start an online booking and stop before payment or confirmation, or call and ask for a quote. Note any "from" language, weekend surcharge or add-on prompts. Chains often hide prices behind a login or a store selection: PetSmart asks you to sign in for an estimate ([PetSmart](https://services.petsmart.com/grooming)).
+1. **Price for your three reference dogs.** If no price is published, write "not public" and move on. Do not start a booking or call posing as a customer. Note any "from" language, weekend surcharge or add-on prompts. Chains often hide prices behind a login or a store selection: PetSmart asks you to sign in for an estimate ([PetSmart](https://services.petsmart.com/grooming)).
 2. **New-client offer.** Example to compare against: PetSmart's $20 off a prepaid first bath or groom ([PetSmart](https://services.petsmart.com/content/salon-welcome-package-faq)).
 3. **Membership, package or loyalty terms.** Monthly fee, what is included, commitment length. Reference plans are in [competitor-models](../memberships-and-subscriptions/competitor-models.md).
 4. **Policies and fees.** Late cancel, no-show, matting, lateness. Example: Barkbus charges 100% for changes inside 24 hours and $100 for severe matting ([Barkbus policy](https://www.barkbus.com/grooming-policy)); a Woofie's location lists no-show and late-cancel fees from $55 ([Woofie's of Fishers](https://www.woofies.com/fishers/services/mobile-pet-grooming/)).
@@ -75,11 +75,11 @@ For a franchise, add 15 minutes: search "[brand] FDD Item 19" and read a summary
 
 ## Step 4: The inquiry test (45 minutes)
 
-Contact each competitor the way a new client would, once by phone and once by web form or text, with a real question about one of your reference dogs:
+Check the next opening on each competitor's booking page. If you call, say you are a groomer and ask only if they take new clients. Run the full test on your own shop: have a friend with a real dog contact you once by phone and once by web form or text:
 
 > "Hi, I have a [age] [breed], about [weight] lb, last groomed [X] weeks ago. How much would a full groom be, and when is your next opening?"
 
-Record:
+Record (for rivals, only what you can see online or were told as a groomer):
 
 | Measure | A | B | C | You |
 |---|---|---|---|---|
@@ -90,7 +90,7 @@ Record:
 | Did they offer a specific slot? | | | | |
 | Did they follow up if you did not book? | | | | |
 
-Then have a friend run the same test on your business. Most owners find their own shop loses on speed of reply. Scripts to fix that: [phone-scripts](../inquiry-and-phone-conversion/phone-scripts.md) and [missed-call-and-after-hours](../inquiry-and-phone-conversion/missed-call-and-after-hours.md).
+Most owners find their own shop loses on speed of reply. Scripts to fix that: [phone-scripts](../inquiry-and-phone-conversion/phone-scripts.md) and [missed-call-and-after-hours](../inquiry-and-phone-conversion/missed-call-and-after-hours.md).
 
 ## Step 5: Ads and social (30 minutes)
 

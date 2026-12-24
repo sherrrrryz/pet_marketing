@@ -155,7 +155,7 @@ Feel free to share it — if you post, tag us @[handle] so we can see!
 
 Send this by text only to clients who agreed to texts. The tag request makes it partly promotional, so use the marketing-consent list, or send it by email or DM ([rules](../legal-compliance/tcpa-sms-and-calls.md)). Offer nothing for the post; a reward would have to be disclosed.
 
-Permission ask at check-in (if not on the intake form): "Is it okay if we post a quick video of [Dog] on our Instagram and Facebook? We don't show owners or addresses, and no is completely fine." Formal release language: [`../creative-production-photo-video/photo-release-and-consent.md`](../creative-production-photo-video/photo-release-and-consent.md).
+Permission ask at check-in (if not on the intake form): "Is it okay if we post a quick video of [Dog] on our Instagram and Facebook? We don't show owners or addresses, and no is completely fine." Get the yes in writing before you post. A text reply is fine. Formal release language: [`../creative-production-photo-video/photo-release-and-consent.md`](../creative-production-photo-video/photo-release-and-consent.md).
 
 **Staff post on a personal account** (consented dogs only)
 ```

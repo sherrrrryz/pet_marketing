@@ -53,7 +53,7 @@ If you would be embarrassed to have the competitor learn exactly what you did, d
 
 **Recording your own staff.** If you mystery shop your own shop and record, you are still a party recording another party. Put call recording and mystery shopping in the employee handbook, get written acknowledgment, and add the usual "calls may be recorded" notice on your line. Check state law.
 
-**Misrepresentation to obtain confidential information.** Asking for a public price under a customer's name is ordinary shopping. Lying to obtain non-public information (posing as an inspector, a job applicant or a vendor to see client lists, pricing models or contracts) can cross into trade-secret law: the federal definition of "improper means" names misrepresentation, alongside theft and bribery ([18 U.S.C. 1839](https://www.law.cornell.edu/uscode/text/18/1839)). State statutes add their own rules; consult an attorney in your state.
+**Misrepresentation to obtain confidential information.** Use prices the shop has made public. If you call, do not give a false name or invent a dog, and say you are a groomer if asked. Lying to obtain non-public information (posing as an inspector, a job applicant or a vendor to see client lists, pricing models or contracts) can cross into trade-secret law: the federal definition of "improper means" names misrepresentation, alongside theft and bribery ([18 U.S.C. 1839](https://www.law.cornell.edu/uscode/text/18/1839)). State statutes add their own rules; consult an attorney in your state.
 
 **Prices.** Asking a public price as a shopper is not price fixing, because there is no agreement. Calling the owner as an owner to compare or align prices is a different act; the line is drawn in [`price-benchmarking.md`](price-benchmarking.md).
 

@@ -98,7 +98,7 @@ Common reasons, from the policy features described in [coverage-types.md](covera
 - The worker involved was an unlisted independent contractor.
 - The vehicle was on a personal auto policy.
 
-**When the owner loses instead.** In *Sethna v. Woof! Dog Shoppe Inc.*, 2022 BCCRT 887, an owner claimed about $2,600 of vet bills for an alleged grooming burn, and British Columbia's Civil Resolution Tribunal did not order the groomer to pay. Per search excerpts of the [decision](https://decisions.civilresolutionbc.ca/crt/crtd/en/522199/1/document.do), the dog had chronic conditions and a dermatologist could neither confirm nor deny a burn (search excerpt, page not opened; the tribunal's full reasoning was not read). Your intake notes and photos are what create that kind of doubt.
+**When the owner loses instead.** In a [2022 British Columbia tribunal case](https://decisions.civilresolutionbc.ca/crt/crtd/en/522199/1/document.do), a groomer was not ordered to pay about $2,600 in vet costs for an alleged burn. Search summaries mention both a signed release and vets who could not confirm a burn. We could not open the ruling, so do not rely on either point.
 
 ## Small claims are a retention decision
 

@@ -89,10 +89,10 @@ This turns a lost call into a lead you can follow up ([quote follow-up](quote-fo
 
 **"The place down the road is $60."**
 Do not match and do not criticise. One sentence of difference, then the offer again:
-> They may well be. Ours includes {difference}, and the price I gave you is the whole price. How old is she, is she well, has she ever bitten anyone, and are her vaccines current? Then I'll find you a day.
+> They may well be. Ours includes {difference}, and nothing is added without your yes. How old is she, is she well, has she ever bitten anyone, and are her vaccines current? Then I'll find you a day.
 
 **You genuinely cannot price without seeing it.**
-> For that I'd want to see {a photo / it in person} so I don't guess wrong. Typical jobs like yours run $A to $B. Can you text me a photo at this number? I'll confirm the price within ten minutes.
+> For that I'd want to see {a photo / it in person} so I don't guess wrong. Typical jobs like yours run $A to $B. Can you text me a photo at this number? I'll send you a closer range within ten minutes, and confirm the total when I see {pet}, before we start.
 
 For grooming, see [photo-based quoting](../../pet-industry-specifics/photo-based-quoting/playbook.md).
 

@@ -281,7 +281,7 @@ Strategy and objections: [../offers-pricing-psychology/price-increase-playbook.m
 
 - **Price:** "Most [size] dogs are $[X]-$[Y] for a full groom depending on coat. A photo helps me narrow it, and we confirm when we see the coat. Any mats, sores or health problems? If your pet is hurt or unwell, please call your vet now, don't wait for us."
 - **Availability:** "Happy to check. If [Pet name] is hurt or unwell, please call your vet now. If not: how old, vaccines current, any health problems, any bites or snapping, any mats?" Then, if clear: "Soonest with [Groomer] is [day/time]. Want me to book it?"
-- **After hours auto-reply:** "Thanks for texting Paws & Co! We're closed and will reply by 9am. If your pet is hurt or unwell, call a vet now. Book anytime: [link]"
+- **After hours auto-reply:** "Thanks for texting Paws & Co! We're closed and will reply by 9am. If your pet is hurt or unwell, call a vet now. To ask for a visit, tell us your pet's age, vaccines, any health problems and any bites."
 - **Wrong number:** "Sorry about that! I've removed this number."
 
 ## 11. 10DLC campaign description (for the registration form)

@@ -78,7 +78,7 @@ Some owners want to learn. Charge for it. Get your insurer's written yes before 
 | Take-home | The plan card and a short list of tools |
 | When | Your slowest hour of the week |
 
-There is a market for teaching: Kodiak College in Alaska listed a two-hour class on ears, paws and nails at $59, a second on brushing and clipping at $59, and both for $99 ([Kodiak College](https://koc.alaska.edu/about/news/dog-grooming-april.cshtml)). I found no published price for a private lesson at a salon.
+There is a market for teaching: Kodiak College in Alaska listed a two-hour class on ears, paws and nails at $59, a second on brushing and clipping at $59, and both for $99 ([Kodiak College](https://koc.alaska.edu/about/news/dog-grooming-april.cshtml)). I found no salon's posted price for a private lesson. The nearest are one US owner who lists $200 for two lessons with a former groomer ([Apr 2025](https://katemcdermott.substack.com/p/327-mr-fluffys-styling-salon)), and an Ottawa-area seminar with one-to-one guidance at $250 plus HST ([Sep 2025](https://happeningnext.com/event/tame-the-tangles-eid3a0cmhdcj3)).
 
 Will teaching lose you clients? The person who takes a lesson was already doing it at home. The lesson makes the coat easier when it reaches you, and it makes you the one they text when the comb stops. Show body clipping only if you are happy for them to do it.
 

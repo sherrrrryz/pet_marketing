@@ -67,7 +67,7 @@ Edit each one so no two replies on your profile read the same. Half of readers p
 > Thank you for the honest feedback, [Owner First Name]. You're right that pickup ran 30 minutes behind, and we should have texted you sooner. We've started sending a ready-time update when a groom is running long. Glad [Pet Name]'s cut came out well, and we'd like to do better next visit.
 
 **3-star, haircut shorter than expected**
-> [Owner First Name], I'm sorry the length wasn't what you expected. [Pet Name]'s coat had tight matting close to the skin, and going shorter was the kinder choice. I'm sorry it came as a surprise. I'd like to talk through a plan to grow the coat back out. Please call me at [Phone] or ask for [Your Name]. - [Your Name], owner
+> [Owner First Name], I'm sorry the short cut was a shock. When a coat is matted close to the skin, brushing it out can hurt, so we suggest clipping. Please call me at [Phone]. - [Your Name], owner
 
 **Review that praises a specific groomer**
 > [Groomer Name] will be thrilled to read this. Thank you, [Owner First Name]. [Pet Name] is in good hands every visit.

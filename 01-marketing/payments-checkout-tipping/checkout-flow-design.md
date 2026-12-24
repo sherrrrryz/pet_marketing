@@ -25,7 +25,7 @@ Pickup is when the client sees the result, holds the dog and has their wallet ou
 3. **Book the next visit** ([rebook-at-checkout.md](rebook-at-checkout.md)). Ask before payment, while the finding that justifies the date is fresh.
 4. **One retail item at most**, tied to the finding ([point-of-sale scripts](../upsell-cross-sell-average-ticket/point-of-sale-scripts.md)).
 5. **Total, then payment.** The total must match what was quoted and approved.
-6. **Tip screen**, turned toward the client while you step back ([tipping-prompts.md](tipping-prompts.md)).
+6. **Tip screen**, turned toward the client while you step back but keep the machine in sight. Never let a client carry it or type a card number ([tipping-prompts.md](tipping-prompts.md)).
 7. **Receipt by text** with the next appointment on it.
 8. **Review request later**, by message, not at the counter ([review request system](../reviews-reputation/review-request-system.md)).
 

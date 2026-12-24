@@ -52,7 +52,7 @@ Full groom, medium dog (21-49 lb)
 
 Clients understand "longer costs more" at once, and it removes the argument about why the fluffy doodle costs more than the neighbor's shaved doodle.
 
-**2. Style tiers.** Essential trim (groomer's choice of practical length), Custom trim (client-specified style with a photo), Hand-scissor trim. Works for boutique shops and house-call groomers whose clients buy the look.
+**2. Style tiers.** Essential trim (groomer's choice of practical length), Custom trim (client-specified style with a photo and a written length for each part), Hand-scissor trim. Works for boutique shops and house-call groomers whose clients buy the look.
 
 **3. Hourly for anything above the base.** Base groom price covers a set time (for example 60 minutes of finishing for a medium dog); anything longer bills in 15-minute units at the hourly rate. Betty Peto's home-based model bills every component by time, for example full-body hairstyling 30 minutes and face-feet-fanny 30 minutes at one hourly rate ([The Home-based Groomer, April 2024](https://thehomebasedgroomer.substack.com/p/resetting-your-prices-clear-and-fair)).
 

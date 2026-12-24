@@ -80,10 +80,10 @@ The times and percentages are unsourced working targets. Rule 6 is the most valu
 
 **A mobile fleet arrives**
 - Salons: offer straight-through slots to seniors. Offer to drive dogs only after your insurer confirms in writing commercial auto cover and cover for pets in transit ([pet taxi costs](../ancillary-revenue-lines/pet-taxi-pickup-delivery.md)).
-- Mobile: fix your street days and match the franchise price.
+- Mobile: fix your street days. Check the franchise's public price, then set yours alone, from your own costs.
 
 **A chain salon closes**
-- Contact the groomers within a week. Ask what they signed before you hire or take their clients ([non-competes](../hiring-training-retention/non-competes-and-client-ownership.md)). Then hold ten new-client slots.
+- Contact the groomers within a week. Ask what they signed, and see a lawyer, before you hire or take their clients ([non-competes](../hiring-training-retention/non-competes-and-client-ownership.md)). Then hold ten new-client slots.
 
 ## By business type
 

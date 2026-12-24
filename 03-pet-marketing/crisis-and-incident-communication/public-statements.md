@@ -12,7 +12,7 @@ last_updated: 2026-12-24
 
 # Public statements
 
-Post publicly only when the story is already public, other clients are affected, or a reporter is asking. Get insurer review first after a death or serious injury.
+Post publicly only when the story is already public, other clients are affected, or a reporter is asking. If a pet was hurt, however slightly, your insurer sees any statement first.
 
 ## Holding statement (facts not yet known)
 
@@ -30,7 +30,9 @@ Do not name the pet or family without permission.
 
 ## Staff misconduct caught on video
 
-> "The handling shown is not acceptable here. [Person] is no longer working with animals while we investigate. We have contacted [authority] and are calling affected clients."
+If a pet was hurt, your insurer sees this first.
+
+> "We have seen the video. The groomer is not working with animals while we look into this. We have spoken with the family."
 
 Only say what is true, and take employment advice.
 

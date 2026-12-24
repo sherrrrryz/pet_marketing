@@ -93,7 +93,7 @@ Say you have another proposal only if you do:
 
 ## If you relocate
 
-- Stay within a few minutes' drive if you can. Clients follow a groomer they like, but not across town.
+- Stay within a few minutes' drive if you can. Some clients follow a groomer they like, even several miles, and others leave when the trip gets longer. We found no counted share for grooming, so ask your regulars before you sign, and plan for fewer than you hope.
 - Do not end the old lease, or let it run out, on a guessed date. Keep the right to stay (a written short extension) until the new unit has its certificate of occupancy and any grooming permit. If the build runs late, you could otherwise have no legal place to work.
 - Overlap the two leases by two to four weeks after that (at least one extra month of the old rent, $3,300 in the model, on top of any rent on the new unit during the build, $4,950 a month).
 - Tell clients three times: at checkout 60 days ahead, by text at 30 days, and in the reminder for their first visit.

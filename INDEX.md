@@ -33,7 +33,7 @@ Last safety audit, December 24, 2026. Agents who had edited nothing read random 
 
 Problems found were fixed. Agents then read every copyable text a script could list in all five folders, 22,911 in all, and fixed about 1,160 more serious problems. Nothing has been measured since, so the remaining rate is unknown. Skills was checked on a different scale (2 of 15 in its last sample). Community and industry data had no such audit. In Community, every topic had at least one independent fact-check, but 784 of its 5,603 sources were seen only as search summaries. Reddit blocked our tools, so its posts come mostly from press articles and search summaries.
 
-Late safety corrections made on December 24, 2026 across about 50 files (portable heaters, dryers, mat scissoring, incident footage and others) were not independently re-checked.
+Late safety corrections made on December 24, 2026 across about 190 files (portable heaters, dryers, mat scissoring, incident footage and others) were not independently re-checked.
 
 - **Good to use for learning and planning:** topic maps, market data and worked sums, with their labels.
 - **Use with clients:** only the [master scripts](MASTER-SCRIPTS.md), and only after a vet, a lawyer and your insurer have reviewed them.

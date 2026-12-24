@@ -41,11 +41,11 @@ Meta Business Suite offers an instant reply, an away message and question button
 
 **Instant reply**
 
-> "Hi! Thanks for messaging [Salon Name] 🐾 We're usually mid-groom, so replies take an hour or two. To get you a quote fast, send: 1) your dog's breed, age and weight 2) when they were last groomed 3) a current photo 4) any bites, health problems or missed vaccines. Or book now: [link]. If your pet is hurt or unwell, please call your vet or an emergency vet now."
+> "Hi! Thanks for messaging [Salon Name] 🐾 We're usually mid-groom, so replies take an hour or two. To get you a quote fast, send: 1) your dog's breed, age and weight 2) when they were last groomed 3) a current photo 4) any bites, health problems or missed vaccines. To ask for a visit: [link]. If your pet is hurt or unwell, please call your vet or an emergency vet now."
 
 **Away message**
 
-> "We're closed until [time]. Send your dog's breed, age, weight, a photo and any bites, health problems or missed vaccines, and we'll reply in the morning with pricing and openings. Booking link: [link]. If your pet is hurt or unwell, please call your vet or an emergency vet now."
+> "We're closed until [time]. Send your dog's breed, age, weight, a photo and any bites, health problems or missed vaccines, and we'll reply in the morning with pricing and openings. To ask for a visit: [link]. If your pet is hurt or unwell, please call your vet or an emergency vet now."
 
 **FAQ buttons (four)**
 

@@ -76,7 +76,7 @@ Do it for your ten most common tickets:
 | Situation | Model |
 |---|---|
 | Solo, full book, mostly regulars | Hybrid; per-client prices set from tracked time |
-| Mobile or house-call | Hourly with a per-stop minimum; see [mobile-and-house-call-pricing.md](./mobile-and-house-call-pricing.md) |
+| Mobile or house-call | Price by time, show the client one total. Work it out from your hourly rate with a per-stop minimum, and quote a range that includes normal driving. Say what would change it, and get a written yes before going over. See [mobile-and-house-call-pricing.md](./mobile-and-house-call-pricing.md) |
 | Salon with front desk and several groomers | Hybrid matrix; front desk quotes "from" ranges, groomer confirms at check-in |
 | Multi-location | Central price book by size and coat, with local zone multipliers; see [pricing-by-business-type.md](./pricing-by-business-type.md) |
 | Hygiene-only membership concept | Flat price, haircuts separate |

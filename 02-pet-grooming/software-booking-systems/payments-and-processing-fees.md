@@ -107,6 +107,7 @@ Most grooming platforms tie deposits, card on file and no-show fees to their own
 5. If I leave, can stored cards be migrated to my new processor? (See `./migration-playbook.md`.)
 6. Can I bring my own processor, and which features stop working if I do?
 7. At what volume do rates become negotiable?
+8. Can the machine give a refund without a passcode, and how do I turn that off?
 
 ## Five ways to lower the effective rate without annoying clients
 

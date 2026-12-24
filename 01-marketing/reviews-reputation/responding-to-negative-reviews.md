@@ -65,7 +65,7 @@ Keep it short. Do not debate cause in public, do not write anything your insurer
 
 **3. Price complaint ("way more than quoted")**
 
-> [Name], thank you for raising this. Our quote of $[85] was the starting price for [a standard poodle] in regular condition, and the final $[115] included [extra de-matting time]. We should have called you for approval before going over the estimate, and we didn't — that's on us. I've refunded the $[30] difference to your card and we've changed our process so any increase over $10 gets a text first. — [Your name]
+> [Name], I'm sorry the total was a surprise. We should call before going over an estimate. Please call me at [phone] so I can put this right. — [Your name]
 
 **4. No-show or late-cancel fee** (phone first; if the pet was ill, hurt or has died, refund the fee, ask about the pet, and do not post this reply)
 
@@ -101,7 +101,7 @@ Then flag it if there is evidence of a conflict of interest or that it concerns 
 
 ## When the review is unfair or false
 
-You may state your side once, briefly and factually ("Our records show the appointment was cancelled 20 minutes before the start time"). You may not reveal private details to win the argument. If the review breaks platform policy, pursue removal in parallel. Do not sue, or threaten to, without talking to a lawyer; see the legal notes in [`review-removal-and-disputes.md`](review-removal-and-disputes.md).
+You may state your side once, briefly and factually ("We see this differently, and I'd like to go through it with you. Please call me at [phone]."). You may not reveal private details to win the argument. If the review breaks platform policy, pursue removal in parallel. Do not sue, or threaten to, without talking to a lawyer; see the legal notes in [`review-removal-and-disputes.md`](review-removal-and-disputes.md).
 
 ## How a groomer makes money with this
 

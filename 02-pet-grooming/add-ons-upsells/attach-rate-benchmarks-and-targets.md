@@ -32,8 +32,9 @@ I found no industry survey that reports attach rates for grooming add-ons. Softw
 | Planning scenarios used by a trade educator | 25% and 50% of dogs taking a $10 add-on | Joe Zuccarello, [Groomer's Choice blog](https://groomerschoice.com/blog/how-about-a-raise) (illustrative, not measured) |
 | Income a salon without an upgrade program may be missing | About 30% | Mary Oquendo, [Groomer to Groomer, October 2024](https://digital.groomertogroomer.com/issue/october-2024/overcoming-your-upselling-fears-for-increased-profits/) (author's estimate) |
 | Vendor claim of revenue per visit lift from upsell tools | 30% | MoeGo marketing page for boarding and daycare ([MoeGo](https://www.moego.pet/lp/boarding-daycare); no method given, not grooming-specific) |
+| Package upgrades at one Virginia shop | 47% of scheduled grooms in September 2021, up from an average of 34% over six months, with a staff goal and an incentive | Self-reported to [PETS+](https://petsplusmag.com/a-gently-cooked-food-cheaper-than-fresh-pet-plus-more-bestsellers-in-september/); price and incentive not given |
 
-None of the four measures an attach rate. Treat them as directional. Your own baseline is the only benchmark you can trust.
+None of the first four measures an attach rate. The fifth is a package upgrade in one good month, so it is not a target. Treat them all as directional. Your own baseline is the only benchmark you can trust.
 
 ## Working targets
 
@@ -53,7 +54,7 @@ None of the four measures an attach rate. Treat them as directional. Your own ba
 | Add-on | Target | Reasoning |
 |---|---|---|
 | Nail grind (where not included) | 30 to 40% | Clients feel the smooth nails at once; low price |
-| Teeth brushing | 20 to 30% | Easy health story; weak if staff do not mention breath |
+| Teeth brushing | 20 to 30% | "Fresh breath, not a dental cleaning"; weak if staff do not mention breath |
 | Upgraded shampoo | 15 to 25% | Sells when tied to an observed skin or coat issue |
 | Conditioning treatment | 10 to 20% | Seasonal: winter dryness, post-shave coats |
 | Blueberry facial | 10 to 20% | Strong on white and short-faced breeds with tear stains |
@@ -100,7 +101,7 @@ The gap between A and C is worth about $500 a month in sales on C's book, before
 
 1. Pull the last 8 weeks from your booking software or count paper tickets: appointments, appointments with an add-on, add-on revenue. That is your baseline.
 2. Set a 90-day goal one row up the maturity table, not three rows.
-3. Post attach rate and add-on revenue per appointment by staff member weekly.
+3. Post a weekly shop total for attach rate and add-on revenue per appointment. Share individual numbers privately.
 4. Chase the two highest-leverage items first: nail grind and teeth brushing at 30% each on 1,400 grooms a year is 840 sales at about $10, or $8,400 of sales before groomer pay, product and card fees.
 5. In March and September, set a separate de-shed target for double-coated dogs.
 6. Fold any add-on that passes 80% into the base price, with 30 to 60 days' notice, and replace it with a new one.

@@ -129,6 +129,8 @@ Then write: "Owner informed [date], declined vet visit at this time." This line 
 **Owner upset or embarrassed ("Are you saying I neglect him?")**
 > "Not at all. This is in a spot nobody sees until the coat is wet and blown apart; that's exactly why we check. You know about it now because you bring him in."
 
+**If you suspect neglect,** get the dog to a vet and call animal control. Rhode Island requires vets, shelters, kennels "or other person entrusted with the care or custody of an animal" to report, with a fine of up to $500 ([4-1-26.1](https://webserver.rilegislature.gov/Statutes/TITLE4/4-1/4-1-26.1.htm)). It does not name groomers but may reach salons. Ask animal control or a lawyer what applies to you.
+
 ## Texts and follow-up
 
 **Photo text during the groom (yellow finding).** Say the pet is comfortable only if you have just checked. If the lump is bleeding, open or growing fast, phone instead.

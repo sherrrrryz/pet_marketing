@@ -51,11 +51,19 @@ No reply by 9:20 — phone once, leave voicemail, then:
 
 ## No-show — first occurrence, pass given (text or email)
 
-> "Hi Dana, sorry we missed Bella today. Our missed-appointment fee is $46.50. Since this is the first time, I've waived it — it's noted on your account as your one courtesy pass. If she's hurt or ill, please call her vet first, and we'll rebook once the vet agrees. Otherwise, to rebook, reply here and tell us about any change in her health, or any bite, since last time. After this, a missed or late-cancelled visit is half the groom, unless she's ill or there's an emergency."
+**That day,** say nothing about a fee:
+
+> "Hi Dana, we missed you and Bella today. Is everything all right? If Bella is unwell, please call your vet. There's no charge for that."
+
+**Later, once a person has checked** that she was not ill and has not died:
+
+> "Hi Dana, our missed-appointment fee is $46.50. Since this is the first time, I've waived it — it's noted on your account as your one courtesy pass. If she's hurt or ill, please call her vet first, and we'll rebook once the vet agrees. Otherwise, to rebook, reply here and tell us about any change in her health, or any bite, since last time. After this, a missed or late-cancelled visit is half the groom, unless she's ill or there's an emergency."
 
 ## No-show — fee charged
 
-> "Hi Dana, it's [Salon]. We missed Bella at her 9:00 appointment today. If she's hurt or ill, please call her vet now. Under the policy you agreed to, the fee is $46.50. If Bella was ill or has died, or something else happened, please tell us by [day, time] and we won't charge it. Otherwise we'll charge your card ending 4242 after that and send the receipt. To rebook, reply with any change in her health, or any bite, since last time."
+Send this later, not on the day of the miss, and only after a person has checked.
+
+> "Hi Dana, it's [Salon]. We missed Bella at her 9:00 appointment on [day]. If she's hurt or ill, please call her vet now. Under the policy you agreed to, the fee is $46.50. If Bella was ill or has died, or something else happened, please tell us by [day, time] and we won't charge it. Otherwise we'll charge your card ending 4242 after that and send the receipt. To rebook, reply with any change in her health, or any bite, since last time."
 
 This message goes out **before** the charge, so an emergency can stop it.
 

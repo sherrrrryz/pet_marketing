@@ -86,7 +86,7 @@ Courts uphold these far more readily because the buyer paid for the goodwill. Ex
 
 - **"Repay your training" clauses.** PetSmart settled with Colorado over them, and New York now bans most; see [first-employee set-up](./first-employee-compliance-setup.md).
 - **A fixed penalty per client taken** ("$500 per dog"). It may be struck down as a penalty, or treated as a disguised non-compete (model knowledge).
-- **Holding the last paycheck** until clients or keys are returned. That is a wage violation.
+- **Holding the last paycheck** until clients or keys are returned. Do not do this. State deadlines for the last paycheck differ, and holding it can break wage law. Check with your state labor office.
 - **"Any client of the salon, ever, anywhere."** Courts in many places will not trim an overbroad clause for you; the Supreme Court of Canada refused to in *Shafron* (see the linked file).
 
 ## Signing it properly

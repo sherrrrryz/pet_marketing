@@ -83,10 +83,10 @@ Replace everything in {braces}. Prices shown are placeholders (unsourced estimat
 > No problem, here's the quick version: small dogs {$70–$90}, medium {$80–$110}, large and doodles {$100–$160}, by coat. Want a time? Tell me your dog's age, any health problems or bites, and whether vaccines are up to date, and I'll send you two.
 
 **Photo request**
-> Easiest way to get an exact price: text me a photo of {pet} from the side, and one of any tangles. I'll reply within {15 minutes}. If {pet} is hurt or unwell, call your vet now.
+> Easiest way to get a closer range: text me a photo of {pet} from the side, one of any tangles, and {pet}'s weight. I'll reply within {15 minutes} with a range, and we'll confirm the total when we see the coat, before we start. If {pet} is hurt or unwell, call your vet now.
 
 **Quote after a photo** (vet first, no clipping, if you see a mat circling a leg, tail, ear or neck, open sores, swelling or maggots, or the owner mentions a bad smell)
-> Thanks for the photos. {Pet}'s coat looks {in good shape / quite tangled behind the ears and legs}, so the groom would be about {$110}. {If tangled: Any sores, swelling, bad smell, or a mat round a leg, tail, ear or neck? If so, please see your vet first. If not, the kindest option may be a shorter cut; I'll talk you through it at drop-off.} How old is {pet}, any health problems or bites, and are vaccines up to date? If that's all clear, I'll send you two times.
+> Thanks for the photos. {Pet}'s coat looks {in good shape / quite tangled behind the ears and legs}, so the groom would usually be {$105 to $125}. We'll confirm the total when we see the coat. {If tangled: Any sores, swelling, bad smell, or a mat round a leg, tail, ear or neck? If so, please see your vet first. If not, the kindest option may be a shorter cut; I'll talk you through it at drop-off.} How old is {pet}, any health problems or bites, and are vaccines up to date? If that's all clear, I'll send you two times.
 
 ## 4. Instagram and Facebook DMs
 

@@ -34,7 +34,7 @@ These are one groomer's hands-on allocations for her own shop and pace, not an i
 
 ## The speed standard behind the small-dog numbers
 
-Paragon's Melissa Verplank teaches a target of about one small-to-medium dog an hour, or a little less, including bath, dry and haircut ([Paragon, 2025](https://paragonpetschool.com/2025/04/28/time-money-in-a-pet-grooming-salon/)) (search excerpt, page not opened). A stage split that adds up to that pace (I could not confirm these stage figures on a Paragon page, so treat them as unverified):
+Paragon's Melissa Verplank teaches a target of about one small-to-medium dog an hour, or a little less, including bath, dry and haircut ([Paragon, 2025](https://paragonpetschool.com/2025/04/28/time-money-in-a-pet-grooming-salon/)) (search excerpt, page not opened). A stage split that adds up to that pace ([her 2015 post](https://www.learn2groomdogs.com/time-money-pet-grooming-salon/) gives prep 5 to 15, bath 5 to 10, dry 5 to 10 and clipping 20 to 30 minutes; it has no separate towel-dry stage):
 
 | Stage | Target for a small, maintained dog |
 |---|---|
@@ -77,7 +77,7 @@ When the person booking is not the person grooming, a simple code prevents overl
 | Condition | Add | Why |
 |---|---|---|
 | First visit, any breed | +0.5 to 1 unit (the grid charges 15 min) | Consultation, paperwork, unknown behaviour. The author of one trade article holds a 5 to 10 minute in-person meet-and-greet before booking ([Groomer to Groomer, July 2023](https://digital.groomertogroomer.com/issue/july-2023/make-scheduling-work-for-you/)) |
-| More than 8 weeks since last groom (coated breeds) | +0.5 to 1 unit | Coat volume and tangles; the same article adds points for time since last groom |
+| 8 weeks or more since last groom (coated breeds) | +0.5 to 1 unit to start, then the dog's own average | Coat volume and tangles; the same article adds points for time since last groom. Two groomers' estimates run higher, and one adds time from six weeks, so time your own dogs |
 | Pelted or heavily matted | Book as a shave-down and add 1 unit; do not promise a style | Dematting time is unbounded; see [`../breed-coat-knowledge/matting-science-and-dematting-policy.md`](../breed-coat-knowledge/matting-science-and-dematting-policy.md) |
 | Puppy under 6 months, first groom | Half the work, same time | Training time, not cutting time |
 | Senior or arthritic, able to stand | +0.5 to 1 unit, book late in the day, but in the cool early morning in hot weather | Breaks and support ([`../service-menu/senior-and-special-needs.md`](../service-menu/senior-and-special-needs.md)) |

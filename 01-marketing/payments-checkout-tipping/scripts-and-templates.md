@@ -27,7 +27,7 @@ For a finished $85 groom where the price is already agreed. Before the client re
 | 0:25-0:40 | One finding | "One thing: he's starting to mat behind both ears. A quick comb there twice a week will hold it." |
 | 0:40-0:55 | Next date | "At seven weeks those will be tight, so I'd like him back at six. I'm holding Thursday, February 4th at 10 for you. We'll check in about health and any bites before the day. Does that work?" [Stop. Wait.] |
 | 0:55-1:05 | Total | "Great, he's in. Today is $85, as we agreed. You can tap right here." |
-| 1:05-1:20 | Screen | "It'll ask you one question, then you're done." [Turn the screen, step back, pet the dog.] |
+| 1:05-1:20 | Screen | "It'll ask you one question, then you're done." [Turn the screen and step back, but keep the machine in sight. Pet the dog.] |
 | 1:20-1:30 | Close | "You'll get a text with the receipt and February 4th on it. Bye, Milo!" |
 
 About 120 spoken words. The rest is silence, on purpose: after the date question and at the tip screen.

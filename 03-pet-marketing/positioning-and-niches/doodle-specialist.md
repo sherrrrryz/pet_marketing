@@ -29,13 +29,13 @@ The gap: groomers who say no leave owners searching. A groomer who says "yes, on
 
 ## The core rule: sell a schedule, not a haircut
 
-The doodle problem is matting between visits, usually because the owner was told the coat was low maintenance. DaySmart's guidance for groomers is to correct that belief patiently and choose the cut around the owner's lifestyle and how much home care they will actually do ([DaySmart Pet](https://www.daysmart.com/pet/?p=3049)). Build that into the offer:
+The doodle problem is matting between visits, often after the owner was told the coat was low maintenance. DaySmart's guidance for groomers is to correct that belief patiently and choose the cut around the owner's lifestyle and how much home care they will actually do ([DaySmart Pet](https://www.daysmart.com/pet/?p=3049)). Build that into the offer:
 
 | Coat length the owner wants | Maximum interval | Home brushing | Program |
 |---|---|---|---|
 | Long and fluffy (1 inch+) | 4 weeks, with a bath and brush-out at week 2 | Line-brush 3 to 4 times a week | "Fluffy" plan |
 | Medium teddy bear (1/2 to 1 inch) | 5 to 6 weeks | Twice a week | "Teddy" plan |
-| Short and practical (under 1/2 inch) | 8 weeks | Weekly | "Sport" plan |
+| Short and practical (under 1/2 inch) | 8 weeks, or longer only if the coat comes back with no mats | Weekly | "Sport" plan |
 
 Intervals are the author's working guidance (unsourced estimate), consistent with the four-to-six-week policies in the sources above. Coat schedules by type are covered in [../../02-pet-grooming/recurring-revenue-programs/maintenance-schedule-by-coat.md](../../02-pet-grooming/recurring-revenue-programs/maintenance-schedule-by-coat.md).
 

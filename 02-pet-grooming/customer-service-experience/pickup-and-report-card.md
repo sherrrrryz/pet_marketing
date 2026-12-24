@@ -22,7 +22,7 @@ At pickup the owner sees the work, hears about the dog and can book the next vis
 |---|---|---|
 | 1. Ready text | 20 minutes before finish | "Murphy will be ready at 1:30. He did great." Promised at intake, so send it, but check the pet first. After any nick, injury or illness, do not send it: get care, then phone the owner |
 | 2. Final check | Before the owner arrives | Second person (or the groomer with the cut card in hand) checks length against the ticket, eyes, ears, nails, sanitary, feet, bow or bandana, "after" photo taken |
-| 3. Tell first | Owner at the counter, dog still in the back | Anything they might notice or dislike is said **before** they see the dog and before payment |
+| 3. Tell first | Owner at the counter, dog still in the back | Before anything else, ask the person for their name, the pet's name and the booking, and check ID against the names on file. Never say the pet's name first. Then: anything they might notice or dislike is said **before** they see the dog and before payment |
 | 4. Show | Dog brought out | Point at the result: "Here's the round face you asked for; I kept the ears long" |
 | 5. Report card | 60-90 seconds | Talk it through; do not just hand it over |
 | 6. Rebook | Before the card reader comes out | Offer a specific date, and ask to hear of any change in health, or any bite, before then |

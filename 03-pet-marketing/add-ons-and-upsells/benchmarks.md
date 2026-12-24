@@ -82,7 +82,7 @@ The boarding survey's top quartile (6+ in 10) shows that 60% is achievable in pe
 - **Commission.** [40% to 60% to the groomer, add-ons usually at the same rate; retail 5% to 10%](https://franpos.com/grooming-salon-commission) (Franpos, 2026). So the owner of an employee salon keeps well under half of each add-on dollar; see [revenue-impact.md](revenue-impact.md).
 - **Member pricing.** At least one Scenthound location advertises [25% off additional services for members](https://www.scenthound.com/dunwoody) (location pages vary). Do not copy that level where groomers earn commission: keep it to 5%. See [`../memberships-and-subscriptions/_overview.md`](../memberships-and-subscriptions/_overview.md).
 - **Demand backdrop.** APPA's 2026 Dog Report: [71 million US dog-owning households, professional grooming spend down in 2025, 51% groom at home](https://americanpetproducts.org/news/americas-dog-owners-are-becoming-smarter-spenders). Expect more price sensitivity; lead with need-based recommendations.
-- **Canada.** We found no Canadian add-on price or attach data. Use local competitor menus.
+- **Canada.** Five Ontario [price lists](../../07-community-insights/add-ons-retail-and-packages-talk/canadian-add-on-prices.md) (December 2026) show nail trims at $12 to $17 and teeth brushing at $7 to $10. These are asking prices, not a survey, and some pages leave out tax or currency. We found no Canadian figure for how many clients say yes. Check local menus.
 
 ## 6. How to build your own benchmark
 

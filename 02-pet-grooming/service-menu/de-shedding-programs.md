@@ -32,7 +32,7 @@ What it is not: a shave-down. Whether to shave double coats is a separate argume
 
 | | Extra over a standard bath |
 |---|---|
-| Bather time | 15-30 min on a lab or corgi; 30-60 min on a husky, malamute or Pyrenees in full blow (unsourced estimates) |
+| Bather time | 15-30 min on a lab or corgi; 30-60 min on a husky, malamute or Pyrenees with a kept-up coat, and often more in full blow (unsourced estimates). This is extra time, not the whole visit. For the whole visit, one grooming business posts 3 to 4 hours for a husky blowing its coat and 6 or more for a large Samoyed or Pyrenees; one mobile groomer posts 75 to 95 minutes for a medium husky ([details](../../07-community-insights/double-coated-and-shedding-breeds/how-long-it-takes-and-what-loses-money.md)). Feel the coat before you give a time |
 | Product | $1-$3 of shampoo and conditioner. Concentrates keep this low: a $25 gallon that dilutes into 25 gallons costs $1 per diluted gallon, in the example given in [Groomer to Groomer (November 2016)](https://www.groomertogroomer.com/choosing-the-right-shampoos/) |
 | Equipment | HV dryer hours, filters, hair disposal; see `../equipment-tools-products/dryers.md` |
 
@@ -51,7 +51,7 @@ Reading the Hollywood Feed menu: the de-shed package costs $10-$25 more than the
 **Setting your price.** Extra bather minutes x your hourly floor, plus product:
 
 ```
-Husky in season: 45 extra minutes x $60 / h = $45 + $3 product  -> $48 step, charge $48-$55
+Husky in season: 45 extra minutes x $60 / h = $45 + $3 product  -> $48 step, charge $48-$55 for a coat that takes 45 extra minutes; charge by time past that
 Lab, maintained:  15 extra minutes x $60 / h = $15 + $2 product  -> $17 step, charge $18-$20
 ```
 

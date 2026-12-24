@@ -41,7 +41,7 @@ Hosted AI agents that answer a pet business's phone and texts. The primary home 
 
 **Seen only in directories or search results (not opened on the vendor's site)**
 
-- **FetchDesk AI.** Directories describe a voice receptionist for grooming salons, boarding, vets and pet resorts, about $500 a month for up to 500 calls and $1 a call after, able to register new customers and book, with integrations for Gingr, MoeGo, HighLevel and ProPet. Its site did not load.
+- **FetchDesk AI.** Directories describe a voice receptionist for grooming salons, boarding, vets and pet resorts, about $500 a month for up to 500 calls and $1 a call after, able to register new customers and book, with integrations for Gingr, MoeGo, HighLevel and ProPet. It has a landing page and very few reviews. One five-star review reports 149 bookings in 30 days but does not name its trade. Results are unverified.
 - **Scritch.** Veterinary clinics only: a receptionist called "Emily" plus a consumer membership with revenue share for clinics. Shepherd, a clinic-software vendor, told its users to move off Scritch by 2026-12-15, so check it is still trading.
 - **Goodcall.** General small-business AI phone agent; it publishes a veterinary answering guide. "Goodcall for groomers" as a distinct product was not found.
 - **My AI Front Desk, Picktime.** General AI receptionist and scheduling vendors with groomer-targeted blog posts.
