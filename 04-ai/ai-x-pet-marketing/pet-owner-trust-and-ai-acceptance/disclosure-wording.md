@@ -112,7 +112,7 @@ Trigger this after two failed attempts to understand, or instantly on any of: hu
 **Missed-call text-back:**
 
 ```
-Hi, this is [SALON]'s automated assistant. Sorry we missed you, we're
+Hi, this is [SALON]'s AI assistant. Sorry we missed you, we're
 mid-groom. Reply here to book or ask a question, or reply CALL and [OWNER]
 will ring you back today. If your pet is hurt or ill, call a vet now.
 Reply STOP to opt out.

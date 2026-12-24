@@ -57,7 +57,7 @@ Dollar costs use the worked examples in this folder. Follow the links for the in
 
 ## Three public cases
 
-**System cut-off and dispute.** In *Fetch! Pet Care v. Atomic Pawz* (6th Cir. 2026), many franchisees of newer, higher-fee models said they never became profitable. The court [declined to stop 31 former franchisees from competing](https://www.mcdonaldhopkins.com/insights/news/sixth-circuit-decision-emphasizes-that-transparency-matters-with-franchisees) and criticised the franchisor's sales practices (law-firm summary; unverified: ruling not read). *Lesson:* ask which version of the model you are buying, and how that version's units perform.
+**System cut-off and dispute.** In March 2026 a federal appeals court [refused to stop 31 former owners of the Fetch! Pet Care franchise from competing](https://www.michbar.org/Portals/0/opinions/us_appeals/2026/032026/85464.pdf) while their dispute goes on. Owners on newer, higher-fee plans testified that they never made a profit. The trial judge found, at an early stage, that those plans had been sold aggressively and dishonestly, and the appeals court let that stand. The full dispute went to arbitration (ruling read December 24, 2026). *Lesson:* ask which version of the model you are buying, and how that version's units perform.
 
 **Leaving without a plan.** A Florida Three Dog Bakery operator continued trading after termination, was sued, and [filed for Chapter 11](https://www.ntd.com/popular-pet-retailer-files-chapter-11-bankruptcy-after-franchise-dispute_1120294.html). *Lesson:* agree the exit before you de-brand.
 

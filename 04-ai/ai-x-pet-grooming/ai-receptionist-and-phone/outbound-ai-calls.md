@@ -68,12 +68,12 @@ Store the date and the form version per client. Without that record, treat the c
 
 ## Scripts
 
-Each script opens with the business name, says it is an automated assistant, and gives a way out. Check the opt-out list just before each call. Delete the recording sentence only if recording and transcription are both off. Keep every call under 40 seconds.
+Each script opens with the business name, says it is an AI assistant, and gives a way out. Check the opt-out list just before each call. Delete the recording sentence only if recording and transcription are both off. Keep every call under 40 seconds.
 
 **Confirmation (informational, no offer):**
 
 ```
-Hi, this is the automated assistant for [BUSINESS NAME], calling about
+Hi, this is the AI assistant for [BUSINESS NAME], calling about
 [PET NAME]'s grooming appointment on [DAY] at [TIME].
 This call is recorded and transcribed.
 Say "confirm" to keep it, "change" if you need a different time,
@@ -85,7 +85,7 @@ Someone from our team will call you before the visit. Goodbye.
 [If no] Great, [PET NAME] is confirmed. Please arrive five minutes early.
 Our number is [PHONE]. Goodbye.
 [If stop] Done. You won't get automated calls from us again. Goodbye.
-[If no answer: leave] This is [BUSINESS NAME]'s automated assistant confirming
+[If no answer: leave] This is [BUSINESS NAME]'s AI assistant confirming
 [PET NAME] on [DAY] at [TIME]. Call or text [PHONE] to change it,
 to tell us about any change in health or any bite, or to stop automated calls.
 ```
@@ -95,7 +95,7 @@ Do not add "and ask about our de-shed special". That sentence turns an informati
 **Waitlist slot (only to clients who joined the waitlist and agreed to automated contact):**
 
 ```
-Hi, this is the automated assistant for [BUSINESS NAME]. This call is recorded
+Hi, this is the AI assistant for [BUSINESS NAME]. This call is recorded
 and transcribed. Our number is [PHONE]. You asked us to let you know about an earlier opening for [PET NAME]. We have [DAY] at [TIME].
 Say "yes" to take it or "no" to stay on the list. To stop these calls, say
 "stop".
@@ -111,7 +111,7 @@ after [10] minutes.
 **Win-back (only with written AI-voice consent on file):**
 
 ```
-Hi [CLIENT NAME], this is the automated assistant for [BUSINESS NAME].
+Hi [CLIENT NAME], this is the AI assistant for [BUSINESS NAME].
 This call is recorded and transcribed. Our number is [PHONE].
 It has been about [N] weeks since [PET NAME]'s last groom, and [GROOMER NAME]
 has openings on [DAY 1] and [DAY 2]. Say "book" or "person" for a call back.

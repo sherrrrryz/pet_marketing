@@ -12,7 +12,7 @@ last_updated: 2026-12-24
 
 # Puppy intro program
 
-A puppy's first groom is the cheapest moment to acquire a client who may stay for 10-15 years, and the moment that decides whether the dog will be easy or difficult on the table for life. A puppy program is a short series of low-pressure visits sold as one product. It is priced to cover its time, not to make a margin; the return is the lifetime of full grooms that follows.
+A puppy's first groom is the cheapest moment to acquire a client who may stay for 10-15 years, and a moment that can shape how the dog feels about grooming. A puppy program is a short series of low-pressure visits sold as one product. It is priced to cover its time, not to make a margin; the return is the lifetime of full grooms that follows.
 
 > **Safety first, on every script, price and time below.** A hurt or unwell pet: vet now, no slot, no waiting for a callback. A mat circling a leg, tail, ear or neck, or sores, swelling, a bad smell or maggots: vet first, no clipping. Before you give a time, ask a new pet's owner about bites, health, age and vaccines; ask a regular, "Any change in health, or any bite, since last time?" A bite that broke skin: refer to a vet clinic that grooms. A serious health problem: the vet's OK first. No clear answer: no time yet. Voicemails, automatic texts, forms, booking pages and AI tools must say or ask this themselves. More: [rules for every page](../../BEFORE-YOU-ACT.md).
 

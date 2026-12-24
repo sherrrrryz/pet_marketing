@@ -106,7 +106,7 @@ Daily and weekly items adapted from a mobile-groomer newsletter checklist ([The 
 - [ ] Clean A/C and dryer filters
 - [ ] Flush bathing system; disinfect tub, table, loops. Never use bleach and vinegar on the same day ([why](./maintenance-and-downtime.md))
 - [ ] Empty bin, shop vac and hamper; laundry started
-- [ ] Plug in shore power; in freezing weather, thermostat heater on, upright and clear of towels ([rules](./weather-winter-and-heat.md)); generator and propane off overnight
+- [ ] Plug in shore power; portable heaters off and unplugged; in freezing weather, use built-in heat rated to run unattended, heated parking, or drain the tanks ([rules](./weather-winter-and-heat.md)); generator and propane off overnight
 - [ ] Note odometer and generator hours; log any fault
 - [ ] Tomorrow's route checked for gaps; if under the daily floor, waitlist texted (written marketing consent and a STOP line only) or phoned; ask about any change in health, or any bite, since last time, before you confirm
 

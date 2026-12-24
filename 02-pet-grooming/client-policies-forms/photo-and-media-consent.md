@@ -68,7 +68,7 @@ Signature: ____
 
 1. Ask at onboarding, on its own screen or page.
 2. Put exactly what was ticked on the pet record as visible flags: `SOCIAL OK`, `ADS OK`, `NAME OK`, `OWNER/CHILD OK`, `TAG OK`, or `RECORD ONLY`. No flag means record only. Never use a photo in an ad without `ADS OK`.
-3. Staff post only from the business's accounts and devices, or move photos there the same day and delete them from personal phones. State this in the staff handbook, including what happens when a groomer leaves.
+3. Staff post only from the business's accounts and devices, or move photos there the same day and delete them from personal phones. Never delete anything from a visit with an injury or a complaint: copy it to the incident file first. State this in the staff handbook, including what happens when a groomer leaves.
 4. Before posting, check the background: other clients, their pets, whiteboards with names and numbers, house numbers on mobile stops.
 5. Log removal requests with the date done.
 6. If a pet dies or a client leaves unhappy, pull their photos from scheduled posts.

@@ -47,7 +47,7 @@ Capture budget: 30-60 seconds of recorded footage per featured dog, and no more 
 
 ## Stage 2: select (end of day, 10 minutes)
 
-- Open the day's clips, favorite the keepers, delete the rest immediately. Unsorted footage is the main reason salons stop making video.
+- Open the day's clips, favorite the keepers, delete the rest. Never delete anything from a visit with an injury or a complaint: copy it to the incident file first. Unsorted footage is the main reason salons stop making video.
 - Move keepers to a shared album named by week, with consent status confirmed ([consent and photo releases](../social-media-content/consent-and-photo-releases.md)).
 - Note the one or two dogs with a complete set (before, two process clips, after). Those are this week's videos.
 

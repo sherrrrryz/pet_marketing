@@ -115,6 +115,6 @@ Other possible returns (not measured):
 
 - Sell a straight-through / low-stress appointment at a 20 to 35% premium (unsourced estimate) and cap the number per day so the book still fills ([../capacity-scheduling/scheduling-models.md](../capacity-scheduling/scheduling-models.md)).
 - Convert fearful dogs to a 4-week maintenance cadence; shorter coats of work per visit, more visits per year ([../recurring-revenue-programs/maintenance-schedule-by-coat.md](../recurring-revenue-programs/maintenance-schedule-by-coat.md)).
-- Launch a puppy programme, for puppies whose vet has said a salon visit is safe: three short visits before the first full groom is an investment in a dog that is easier to groom for life.
+- Launch a puppy programme, for puppies whose vet has said a salon visit is safe: three short visits before the first full groom may help the dog cope with grooming later.
 - Put the FAS scores on the report card. It is proof of care the owner can read, and it documents why a groom was stopped.
 - Certify the lead groomer first and use the credential in recruiting.

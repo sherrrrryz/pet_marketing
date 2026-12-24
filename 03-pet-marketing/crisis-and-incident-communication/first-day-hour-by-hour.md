@@ -34,7 +34,7 @@ Example clock: something goes wrong at **10:40 a.m.** in a two-groomer salon wit
 
 **Staff, two minutes:**
 
-> "At 10:40 [Pet] was hurt. She's at [clinic]. The family knows. Please don't discuss it or post, not even to defend us. If anyone asks, say 'I'll have [Owner] call you' and write down their name. Write what you saw, now, on your own, before you talk about it with each other. If you'd rather go home, that's fine and you'll be paid."
+> "At 10:40 [Pet] was hurt. She's at [clinic]. The family knows. Please don't share client or pet details, or speak for the shop. You can still talk about your own pay, safety and working conditions, and report a concern to the authorities. If anyone asks, say 'I'll have [Owner] call you' and write down their name. Write what you saw, now, on your own, before you talk about it with each other. If you'd rather go home, that's fine and you'll be paid."
 
 Pay the hours. It costs little and people remember it.
 

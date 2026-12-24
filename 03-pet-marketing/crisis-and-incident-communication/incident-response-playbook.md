@@ -22,7 +22,7 @@ Day one with clock times is in [hour by hour](first-day-hour-by-hour.md).
 
 | When | Owner | Staff | Public | Back office |
 |---|---|---|---|---|
-| 0-1 hour | Phone call from the decision-maker | "Don't post, don't discuss" | Nothing | Start log, save footage |
+| 0-1 hour | Phone call from the decision-maker | "Please don't share client or pet details, or speak for the shop. You can still talk about your own pay, safety and working conditions, and report a concern to the authorities." | Nothing | Start log, save footage |
 | Same day | In-person or second call; vet costs offered only up to what the insurer has approved | Facts-only briefing | Holding statement drafted, not posted | Insurer notified |
 | 24 hours | Follow-up call; written summary after insurer review | Check on the groomer | Reply only if already public | Collect records |
 | 72 hours | Ask what they need | | Update if promised | Root cause started |

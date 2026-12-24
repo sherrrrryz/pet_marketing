@@ -55,7 +55,7 @@ Work from home? Give your area only here, and send the full address after they b
 
 ### Chatbot handoff line
 
-> I'm Bark Avenue's automated assistant. I can share prices, hours and openings. Want a person instead? Type "human" any time and [Maya] will text you. If your pet is hurt or unwell, call your vet or [emergency clinic] now.
+> I'm Bark Avenue's AI assistant. I can share prices, hours and openings. Want a person instead? Type "human" any time and [Maya] will text you. If your pet is hurt or unwell, call your vet or [emergency clinic] now.
 
 Set the bot to alert you at once if someone says a pet is hurt or ill, or has a mat circling a leg, tail, ear or neck, sores, swelling, a bad smell or maggots. It says vet first and offers no time. Set it to ask about bites, health, age and vaccines before it offers a time.
 

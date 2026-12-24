@@ -44,7 +44,7 @@ Only say what is true, and take employment advice.
 
 ## Staff briefing
 
-> "Here is what happened as far as we know. Please don't post or comment, even to defend us. Send questions to me. If this is hard for you, tell me."
+> "Here is what happened as far as we know. Please don't share client or pet details, or speak for the shop. You can still talk about your own pay, safety and working conditions, and report a concern to the authorities. Send questions to me. If this is hard for you, tell me."
 
 ## A real example to study
 

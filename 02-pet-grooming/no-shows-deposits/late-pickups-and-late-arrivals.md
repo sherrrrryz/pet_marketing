@@ -109,6 +109,6 @@ A timestamped photo and the call log are your dispute evidence (`./chargebacks-a
 
 - Add the three short rules (pickup, late arrival, mobile wait) to your policy and reminders this week.
 - Before selling a paid afternoon stay, ask the licensing and zoning office whether it counts as daycare or boarding, and ask your insurer in writing; some policies exclude more than 5 pets on site. If both clear it, offer it to commuters at $15-$20; 5 a week for 48 weeks is $3,600-$4,800 a year in sales.
-- Enforce the after-close per-minute fee from the first instance; it protects staff going home on time, which protects retention.
+- If the client agreed to the after-close per-minute fee in writing, apply it each time, after a person has checked that there was no emergency and no mistake of yours. Phone before closing as well, because a fee alone may not bring people back on time: in [one disputed study of child daycares in Israel](https://rady.ucsd.edu/_files/faculty-research/uri-gneezy/fine.pdf), late pickups about doubled after a small flat fine. Count your late pickups for eight weeks before and after.
 - For mobile, photograph and time-stamp every missed stop, then charge the fee the client agreed to in writing, after the checks at the top of this page; one missed stop a week at $125 is $6,000 a year in lost revenue.
 - Use the "reduced service at full price or reschedule with fee" choice for late arrivals so one late client does not make the next three late.

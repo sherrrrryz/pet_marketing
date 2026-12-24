@@ -114,7 +114,7 @@ Do not add advice on skin disease, sedation or diet.
 
 > **Mobile, one town:** "[Business] is a mobile groomer that comes to [suburb] on [Wednesdays]. A full groom is $[x] to $[y] in your driveway, one dog at a time, about 90 minutes. We need [a level space for a 22-foot van]."
 
-> **Puppy first groom:** "[Business] in [town] sees puppies from [age], once [vaccines you require] are done. The first visit is $[x], about 45 minutes: a bath, a face and feet tidy, and time to get used to the table."
+> **Puppy first groom:** "[Business] in [town] sees puppies from [age], with [vaccines you require] and your vet's go-ahead. The first visit is $[x], about 45 minutes: a bath, a face and feet tidy, and time to get used to the table."
 
 Write a town page only for a town you really serve and can say something particular about. Ten pages with the name swapped help nobody.
 

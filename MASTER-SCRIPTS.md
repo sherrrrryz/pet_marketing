@@ -48,7 +48,7 @@ By phone, open with the lines that are true:
 
 > If recorded: "This call is recorded."
 >
-> If an AI answers: "You're speaking with an automated assistant for {Business}."
+> If an AI answers: "You're speaking with an AI assistant for {Business}."
 >
 > Always: "If your pet is hurt or unwell, please hang up and call your vet, or {emergency vet} at {number}, now."
 

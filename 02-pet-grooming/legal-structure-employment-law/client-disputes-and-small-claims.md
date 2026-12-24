@@ -128,7 +128,7 @@ Refuse for conduct or safety, never for a protected characteristic. A service an
 
 ## Holding a pet for an unpaid bill
 
-Risky. Some states and provinces give groomers or animal keepers a lien; others do not, and wrongful detention can bring its own claim (model knowledge). Return the pet and pursue the money. For abandoned pets follow the [late pickup and abandonment policy](../client-policies-forms/late-pickup-and-abandonment.md).
+Do not do it. Some states and provinces give groomers or animal keepers a lien; others do not, and wrongful detention can bring its own claim (model knowledge). Return the pet and pursue the money. For abandoned pets follow the [late pickup and abandonment policy](../client-policies-forms/late-pickup-and-abandonment.md).
 
 ## Reviews and gag clauses
 

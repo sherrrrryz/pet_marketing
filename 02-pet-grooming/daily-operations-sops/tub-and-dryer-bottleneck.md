@@ -108,7 +108,7 @@ In the example above, the dryer is not the limit. A second one alone adds no dog
 
 ## Working alone
 
-You are every station, so your hands-on minutes set the limit. A dryer upgrade counts only for minutes you hold the nozzle. Kennel drying counts only if you can watch that dog while you work on the next one.
+You are every station, so your hands-on minutes set the limit. A dryer upgrade counts only for minutes you hold the nozzle. If you work alone, hand dry. Kennel drying needs a second person who watches that dog the whole time.
 
 ## Mobile
 

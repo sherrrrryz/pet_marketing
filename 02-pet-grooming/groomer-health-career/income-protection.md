@@ -42,7 +42,7 @@ No state paid-leave programme covers the self-employed automatically; several le
 
 Durations and maximums without another link come from a [March 2026 comparison table](https://legislature.vermont.gov/Documents/2026/Workgroups/Senate%20Economic%20Development/Economic%20Development/Workforce/Paid%20Family%20Leave/W~Gretchen%20Elias~Features%20of%20State%20Paid%20Family%20and%20Medical%20Leave%20Programs~4-17-2026.pdf). They are programme-wide figures; whether a self-employed claim pays the same is worth asking.
 
-**Employees** in California, New Jersey, New York, Rhode Island and Hawaii have state disability cover through payroll. New York's disability maximum is only $170 a week, against $1,119 in New Jersey ([Triage Cancer, 2026](https://triagecancer.org/QuickGuide-StateDisabilityInsurance)). I could not confirm whether owners can opt in in those states; ask the agency.
+**Employees** in California, New Jersey, New York, Rhode Island and Hawaii have state disability cover through payroll. New York's disability maximum is only $170 a week, against $1,119 in New Jersey ([Triage Cancer, 2026](https://triagecancer.org/QuickGuide-StateDisabilityInsurance)). Rhode Island leaves out partners and self-employed people who are not incorporated (state brochure, search summary only). I could not confirm whether owners can opt in in any of these states; ask the agency.
 
 **Worked comparison, $70,850 net profit:**
 

@@ -55,7 +55,7 @@ Many states also require animal bites to be reported ([Groomer to Groomer](https
 
 | Operator | Rabies | DHPP | Bordetella | Wait after shots | Proof |
 |---|---|---|---|---|---|
-| PetSmart salon ([policy](https://services.petsmart.com/content/vaccination-policy); the [Canadian page](https://services.petsmart.ca/content/vaccination-policy) reads the same) | Over 16 weeks (not Hawaii) | No, unless county rules say so | No | 1 hour; 48 hours where local law requires extra vaccines | Written record; no tags, no titers |
+| PetSmart salon ([policy](https://services.petsmart.com/content/vaccination-policy); the [Canadian page](https://services.petsmart.ca/content/vaccination-policy) reads the same) | Over 16 weeks (not Hawaii) | No, unless county rules say so | No | 1 hour on the policy pages, 24 hours on the grooming FAQs, US and Canada alike; 48 hours where local law requires extra vaccines. Ask the store | Written record; no tags, no titers |
 | Petco salon ([policy](https://www.petco.com/pet-education/dog/vet-qa/dog-vaccines-petco-grooming), search excerpt, page not opened) | From 16 weeks | Puppies under 16 weeks: at least two rounds of the starter series | Not listed | 24 hours | Vet record or letter; no tags; no owner-given rabies shots |
 
 What independents require varies widely; no survey was found.

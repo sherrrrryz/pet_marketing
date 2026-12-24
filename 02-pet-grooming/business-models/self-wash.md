@@ -70,7 +70,8 @@ These are judgement, not data: ground-floor retail with parking; near many apart
 - [ ] Posted rules: an adult stays with the dog at all times, dog on leash, no aggressive dogs, customer lifts own dog and uses the ramp or steps for a dog over 30 lb
 - [ ] Waiver and liability cover that names self-service (ask the insurer; do not assume grooming cover extends)
 - [ ] Sanitise between every customer
-- [ ] Staff member nearby during open hours
+- [ ] A trained staff member is in the shop and can see the wash the whole time it is open; the wash closes when the shop closes
+- [ ] One household's dogs in the room at a time; ask about bites, health, age and vaccines before a first wash
 
 ## Sign text
 "Wash your dog here: $20 includes shampoo, conditioner, towels and dryer for 30 minutes. Leashed, vaccinated, healthy, dog-friendly pets only. Never leave your dog alone in the tub. Please rinse the tub; we disinfect it. Short on time? Ask us about a bath appointment."
@@ -82,7 +83,7 @@ Installing bays in a low-traffic location; letting cleanup eat a groomer's table
 Washes per week, contribution per wash, attendant minutes per wash (under 10), conversion of self-wash users into grooming bookings.
 
 ## How a groomer makes money with this
-1. Test demand first: offer two weekend "self-wash hours" on an existing tub if your insurer agrees in writing and every item on the checklist above is met.
+1. Test demand first: offer two weekend "self-wash hours" on an existing tub if your insurer and landlord agree in writing and every item on the checklist above is met.
 2. Install only if the test shows 20 paid washes a week and the landlord, permits and plumber have all said yes in writing. That is about a third above the filed median store.
 3. Sell brushes and conditioner at the station ([what to stock](../retail-and-product-sales/what-to-stock.md)).
 4. Offer a "we finish it" upgrade: nails $15 to $20, towel-and-dry help $10 (unsourced prices).

@@ -40,9 +40,9 @@ The loan and the licence can each take up to 8 weeks, so 45 days is too short. O
 
 ### Ontario
 - [ ] 13% HST on every invoice
-- [ ] Ask WSIB in writing whether your business must register before your first hire. Cover is compulsory only for listed industries, and we could not confirm where pet grooming falls ([WSIB](https://www.wsib.ca/en/application-coverage-businesses), search excerpt, page not opened)
+- [ ] Ask WSIB in writing whether your business must register before your first hire. Cover is [not mandatory for every business](https://www.wsib.ca/en/businesses/registration-and-coverage/register-us), and we could not confirm where pet grooming falls. Owners are [not covered unless they apply](https://www.wsib.ca/en/businesses/registration-and-coverage/can-i-choose-have-wsib-insurance) (pages read December 24, 2026).
 - [ ] Wage floor $17.95 since October 2026
-- [ ] **Toronto:** Pet Establishment licence with grooming endorsement. The [City](https://www.toronto.ca/services-payments/permits-licences-bylaws/pet-establishments/) says groomers "will need to apply" from 1 February 2027. It does not say whether you must already hold one that day, or give any grace period, so ask the City now; non-slip tub; written vaccination, injury and cleaning procedures; no home studio with client visits under current zoning
+- [ ] **Toronto:** Pet Establishment licence with grooming endorsement. The [City](https://www.toronto.ca/services-payments/permits-licences-bylaws/pet-establishments/) says groomers "will need to apply" from 1 February 2027. It does not say whether you must already hold one that day, or give any grace period, so ask the City now; non-slip tub; written vaccination, injury and cleaning procedures; no home studio with client visits under current zoning. Home groomers can answer the City's zoning survey until January 22, 2027
 - [ ] Brampton, Vaughan: grooming permit categories exist; ask for the prerequisites list
 - [ ] Ottawa: check idling rules for vans
 

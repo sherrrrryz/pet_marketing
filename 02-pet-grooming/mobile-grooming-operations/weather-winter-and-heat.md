@@ -20,15 +20,15 @@ A van is a small metal box with 50 gallons of water in it. Below freezing the wa
 
 ### Overnight freeze protection
 
-An unattended heater in a van full of towels and hair is a fire risk, so do these first (general fire-safety practice): a thermostat model with tip-over and overheat cut-off, upright on a clear floor at least 3 feet from anything that burns; hair vacuumed out first; plugged straight into an outlet or a heavy-gauge cord on its own circuit, never a light cord or power strip; a working smoke alarm in the van. Never leave a propane or fuel-burning portable heater, or the generator, running overnight to keep the van warm.
+**Never leave a portable heater on in an empty van, even overnight in a freeze, and never run one from an extension cord or power strip.** The US product safety agency says never to leave a portable heater running unattended, and a van full of towels and hair burns fast. On freezing nights do one of these instead: use a built-in system whose maker says in writing that it can run with nobody there; park somewhere heated; or drain the tanks, pump and lines. Never leave the generator or a fuel-burning heater running overnight. Fit a working smoke alarm and a carbon monoxide alarm in the van.
 
-A long-time mobile groomer's routine ([Jodi Murphy, Dec 2024](https://jodimurphy.squarespace.com/blog/2024/12/9/mobile-grooming-climate-control-winter-summer)):
+Some of this comes from a long-time mobile groomer's routine ([Jodi Murphy, Dec 2024](https://jodimurphy.squarespace.com/blog/2024/12/9/mobile-grooming-climate-control-winter-summer)). She runs heaters in the parked van overnight; **we advise against that part.**
 
-- Below about 35°F (2°C), plug the van's shore line into the house overnight and run heaters inside the van.
-- Give the van its own breaker at the house panel if you can; otherwise confirm the circuit carries the heaters without tripping at 3 am.
+- Below about 35°F (2°C), start your freeze routine: built-in heat on shore power, heated parking, or drained tanks.
+- Give the van its own breaker at the house panel if you can; otherwise confirm the circuit carries the built-in heat without tripping at 3 am.
 - Put a wireless thermometer in the van and read it from indoors.
-- Use an oil-filled radiator with a thermostat, not a ceramic fan heater: fan heaters suck in hair, and she replaced them at least twice a winter. Turn the radiator off while dryers run, because of its amp draw.
-- Leave the water heater on in freezing weather (only with water in it: turn it off before draining the system).
+- If you use a portable heater while you are in the van, choose an oil-filled radiator with a thermostat, tip-over and overheat cut-off, at least 3 feet from anything that burns and plugged straight into an outlet. Fan heaters suck in hair, and she replaced them at least twice a winter. Turn it off while dryers run, because of its amp draw, and every time you leave.
+- Leave the built-in water heater on in freezing weather only if its maker allows it unattended, and only with water in it: turn it off before draining the system.
 
 Also (common practice, unsourced): open cabinet doors that hide plumbing; keep the grey tank empty overnight; heat tape or tank pads, rated for the pipe material and never overlapped, on exposed lines and tanks if the van lives outside in Canada or the northern states; keep shampoo, sprays and anything water-based from freezing; and know how to drain the system fully for a multi-day cold snap or a power cut.
 
@@ -40,7 +40,7 @@ Converter heating differs by model. On Wag'n Tails' spec pages, the Ultra, Dyna 
 
 ### Battery systems in the cold
 
-Lithium iron phosphate batteries should not be charged below 0°C (32°F) unless the pack has built-in heating, because it permanently reduces capacity ([REDARC tech tip](https://cdn2.shopify.com/s/files/1/2204/8993/files/Why_You_Should_not_charge_a_lithium_battery_below_0.pdf?438)). Ask the converter whether the pack is heated and insulated, and expect less usable capacity on very cold days. Keeping the van plugged in and warm overnight solves most of it.
+Lithium iron phosphate batteries should not be charged below 0°C (32°F) unless the pack has built-in heating, because it permanently reduces capacity ([REDARC tech tip](https://cdn2.shopify.com/s/files/1/2204/8993/files/Why_You_Should_not_charge_a_lithium_battery_below_0.pdf?438)). Ask the converter whether the pack is heated and insulated, and expect less usable capacity on very cold days. Heated parking, or built-in heat its maker rates to run unattended, solves most of it.
 
 ### Filling water
 
@@ -78,7 +78,7 @@ From the same Jodi Murphy post:
 - **Never open the rear door with a generator running at the rear of the van:** it lets carbon monoxide in. Without one, and with the dog secured so it cannot jump out, she opens the rear door while drying so a rear-mounted dryer breathes cooler air.
 - Deodorise the grey tank, which sours quickly in heat.
 
-Add (unsourced estimates): park in shade and nose-to-sun where you can; pre-cool the salon during the drive; schedule thick coats and brachycephalic dogs in the first slots; start at 6:30 or 7:00 in Texas, Arizona and Florida summers and finish by mid-afternoon; clean A/C filters daily and coils weekly in shedding season. Never leave a dog alone in the van, even with the A/C on: one tripped breaker turns it into a hot car.
+Add (unsourced estimates): park in shade and nose-to-sun where you can; pre-cool the salon during the drive; schedule thick coats and brachycephalic dogs in the first slots; in Texas, Arizona and Florida summers start early, but only where the city's noise hours and the client's neighbors allow it, and finish by mid-afternoon; clean A/C filters daily and coils weekly in shedding season. Never leave a dog alone in the van, even with the A/C on: one tripped breaker turns it into a hot car.
 
 ### Stop rule
 
@@ -101,13 +101,13 @@ You are working hard in a small, humid box. Drink before you are thirsty, take b
 | Region | Main risk | Must-have | Capacity effect |
 |---|---|---|---|
 | Prairies, Quebec, Northern Ontario, Upper Midwest | Deep cold for weeks; frozen tanks, slow charging, idling rules | Heated overnight parking or reliable shore power; engine-off furnace; tank and line heat | One fewer dog on the worst 20 to 30 days (unsourced estimate) |
-| Southern Ontario, BC Lower Mainland, Northeast, Pacific Northwest | Freeze-thaw nights, storms, narrow snowed-in streets | Overnight plug-in routine; storm policy | A handful of storm days |
+| Southern Ontario, BC Lower Mainland, Northeast, Pacific Northwest | Freeze-thaw nights, storms, narrow snowed-in streets | Overnight freeze routine; storm policy | A handful of storm days |
 | Southeast, Texas, Southwest | Three to five months of heat; A/C load; generator stress | Biggest A/C and power option; early starts; spare A/C capacitor and filters | Shorter afternoons in peak summer |
 | Hurricane and wildfire zones | Multi-day closures, smoke | Rebooking plan and cash reserve | Lumpy |
 
 ## How a groomer makes money with this
 
-1. Start the overnight plug-in routine at 35°F, not at the first burst pipe. One frozen pump or split fitting costs a day ($544 of contribution) plus the repair.
+1. Start the overnight freeze routine at 35°F, not at the first burst pipe. One frozen pump or split fitting costs a day ($544 of contribution) plus the repair.
 2. Buy for your climate: engine-off heat in the north, maximum A/C and power in the south. Ask the converter the questions above in writing.
 3. Publish weather rules in the service agreement and reminders so cancellations are quick and free of argument.
 4. Reshape the day by season (later starts in deep winter, early starts in peak heat) instead of losing whole days.

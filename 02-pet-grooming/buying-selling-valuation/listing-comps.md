@@ -22,7 +22,7 @@ Real advertised businesses, with the multiples worked out. Use them to see how s
 |---|---|---|---|---|---|---|
 | Grooming spa, Las Vegas NV | $390,000 | $450,000 | $165,000 | 2.36 | 0.87 | [Opened](https://us.businessesforsale.com/us/search/pet-grooming-businesses-for-sale) |
 | Salon, "80% repeat clients", La Mirada CA | $199,000 | $650,000 | $80,000 | 2.49 | 0.31 | [Opened](https://us.businessesforsale.com/us/search/pet-grooming-businesses-for-sale) |
-| Grooming business, Miami FL | $450,000 | $544,814 | $48,023 | **9.37** | 0.83 | [Opened](https://us.businessesforsale.com/us/search/pet-grooming-businesses-for-sale) |
+| Boarding, daycare and grooming, Miami FL (not a grooming-only figure) | $450,000 | $544,814 | $48,023 | **9.37** | 0.83 | [Opened](https://us.businessesforsale.com/us/search/pet-grooming-businesses-for-sale) |
 | Grooming and specialty retail, Loudoun County VA | $180,000 | $842,702 | $69,208 | 2.60 | 0.21 | [Opened](https://us.businessesforsale.com/us/search/pet-grooming-businesses-for-sale) |
 | Grooming shop, Broward County FL | $170,000 | $156,034 | $98,740 | 1.72 | 1.09 | [Opened, Oct 2026](https://sunbizbroker.com/blog/2026-10-05-broward-county-pet-grooming-business-for-sale-south-florida/) |
 | Mobile franchise, one 2024 van, Bergen County NJ | $239,000 | $187,028 | $80,000+ | 2.99 | 1.28 | [Opened](https://www.hedgestone.com/business-opportunity/72779/mobile-pet-grooming-business-serving-an-exclusive-272843/) |
@@ -55,11 +55,11 @@ Excerpts only, dates unknown: [Halton](https://loopnet.ca/biz/Business-Opportuni
 
 **1. Margin explains most of the revenue multiple.** The La Mirada salon shows owner earnings of 12 cents per dollar of sales, before any wage for the owner, and asks 0.31 times revenue. The Broward shop keeps 63 cents and asks 1.09 times. A buyer who shops by revenue would think Broward is the expensive one; on cash flow it is the cheapest in the table.
 
-**2. A 63% margin means the owner is the business.** No salon paying groomers keeps 63%. Expect the Broward seller to be doing most of the grooming, and value it like a solo van, not a salon. (My inference; the listing does not say.)
+**2. A 63% margin means the owner is the business.** A salon where hired groomers do most of the dogs is unlikely to keep 63%. Expect the Broward seller to be doing most of the grooming, and value it like a solo van, not a salon. (My inference; the listing does not say.)
 
 **3. Staff-run mobile fleets ask the most.** Los Angeles asks 3.23 times with no owner in a van. Bridge Point's broker guide makes the same distinction, putting multi-van groups on a higher scale than owner-operated shops ([Bridge Point, 2026](https://www.bridgepointbb.com/blog/buying-or-selling-a-pet-grooming-business-the-complete-guide)).
 
-**4. Some asks are simply wrong.** Miami at 9.37 times cash flow would take more than nine years to pay back before the owner earned a wage. Either the price includes something unstated, or it is a hope.
+**4. Some asks are hard to explain.** Miami asks 9.37 times cash flow. At that rate the cash takes over nine years to equal the price, before a wage, interest or tax. It also sells boarding and daycare, and a buyer gets a new lease at a higher rent that is not yet set ([advert](https://www.businessbroker.net/business-for-sale/pet-grooming-miami-florida/1022374.aspx)). Do not use it to price a grooming salon.
 
 **5. "Active clients" is elastic.** Bergen County claims 600+ active recurring clients on $187,028 of revenue. That is about $312 per client a year, or two to three mobile grooms at typical prices. Those are occasional clients, not six-week regulars. Do this division on every listing.
 

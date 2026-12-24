@@ -123,7 +123,7 @@ tell us; no fee. If no one is home at arrival we wait
 - Generate three variants of #2 and #3 in your voice, then rotate them monthly and compare confirmation rates ([prompts-and-templates.md](./prompts-and-templates.md)).
 - Translate the set for Spanish-speaking clients and have a fluent speaker check it.
 - Do not let an AI send free-form reminders on its own. Fixed, approved templates with merge fields are safer and cheaper; the AI's job is drafting.
-- An AI voice agent can make the step-4 calls and take reschedules. If the pet is ill or hurt it must say "please call your vet now, there's no charge", offer no date and alert a person. See [`../ai-receptionist-and-phone/`](../ai-receptionist-and-phone/); say at the start that it is an automated assistant and, if so, that the call is recorded, and check AI-voice consent rules first.
+- An AI voice agent can make the step-4 calls and take reschedules. If the pet is ill or hurt it must say "please call your vet now, there's no charge", offer no date and alert a person. See [`../ai-receptionist-and-phone/`](../ai-receptionist-and-phone/); say at the start that it is an AI assistant and, if so, that the call is recorded, and check AI-voice consent rules first.
 
 ## Texting rules in brief (not legal advice)
 

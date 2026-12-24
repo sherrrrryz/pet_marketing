@@ -80,7 +80,7 @@ As a share of payroll that is 0.9% to about 4%. Build it into the loaded cost of
 
 ## When a groomer is bitten: the sequence
 
-1. **Make it safe, then first aid and medical care.** Stop the groom. A second person takes the dog off the table and into a kennel; if you are alone, do that first, and never leave it tethered on the table. Wash the wound with soap and running water for 15 minutes, control bleeding, and get medical care the same day for any bite that breaks the skin. Send heavy bleeding to emergency care at once. Hand bites infect easily and are the ones that turn into surgery and weeks off (general medical guidance, unsourced).
+1. **Make it safe, then first aid and medical care.** Stop the groom. A second person takes the dog off the table and into a kennel; if you are alone, do that first, and never leave it tethered on the table. Wash the wound with soap and running water for at least 15 minutes, control bleeding, and get medical care the same day for any bite that breaks the skin. Send heavy bleeding to emergency care at once. Hand bites infect easily and are the ones that turn into surgery and weeks off (general medical guidance, unsourced).
 2. **Call the owner.** Do not finish the groom. Ask for the dog's rabies certificate, and **do step 3 before the dog goes home.**
 3. **Ask animal control or public health whether the bite must be reported** and whether the dog may leave. Many jurisdictions require bites that break skin to be reported, with rabies vaccination verification (varies; check locally).
 4. **Report to your comp carrier the same day.** States set short deadlines for the employer's first report of injury (often within days; check locally). Late reporting can damage a claim.

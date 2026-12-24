@@ -42,7 +42,7 @@ A puppy who completes the series is a likely long-term client; the base salon 5-
 
 ## Offer script
 
-> "Puppies who learn this early are usually easier to groom later. We do four short visits over about ten weeks, $185 together, starting once your vet has cleared her vaccines. When will that be? I'll put all four on the calendar from there."
+> "Puppies who learn this early are usually easier to groom later. We do four short visits over about ten weeks, $185 together, starting once your vet has cleared her vaccines. When will that be? I'll book the first visit from there. The full groom comes only once she stays calm for the bath, dryer and table; if not, we repeat a short visit first."
 
 Book all four at once; the calendar commitment matters more than the prepayment.
 

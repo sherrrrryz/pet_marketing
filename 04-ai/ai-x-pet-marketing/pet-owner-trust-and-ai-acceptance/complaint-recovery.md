@@ -69,7 +69,7 @@ Amounts are suggestions (unsourced estimates). Compare each to a client worth ro
 
 ```
 Hi Jen, it's Dana, the owner at Paws & Bubbles. I'm calling because our
-automated assistant quoted you $65 for Milo, and for a doodle his size the
+AI assistant quoted you $65 for Milo, and for a doodle his size the
 price is normally $95. That's our system's mistake, not yours, so today is
 $65 as quoted. I wanted you to hear the regular price from me rather than
 at the till next time. Does that work for you?
@@ -79,7 +79,7 @@ at the till next time. Does that work for you?
 
 ```
 Hi Mark, it's Dana. I listened to your call from this morning and I'm sorry.
-You asked for a person three times and our automated assistant kept you in
+You asked for a person three times and our AI assistant kept you in
 a loop. I put that system in so calls don't go to voicemail while we're
 grooming, and today it did the opposite of help. I've set your number to
 come straight to me from now on. What were you calling about? Let's sort
@@ -103,7 +103,7 @@ Do not mention other pets, offers or rebooking. Use a real memory or none.
 **4. Bot gave a health opinion**
 
 ```
-Hi Jen, it's Dana. I read the chat where our automated assistant told you
+Hi Jen, it's Dana. I read the chat where our AI assistant told you
 Milo's rash was "probably just dry skin". It should never have said that.
 It can't see him and it isn't a vet, and neither am I. Please call your vet
 today, or an emergency clinic if he seems unwell or it is spreading. I'll
@@ -116,7 +116,7 @@ Owner-written, posted within a day:
 
 ```
 Hi [Name], Dana here, the owner. You're right, and I'm sorry. I use an
-automated assistant so calls don't go to voicemail while our groomers have
+AI assistant so calls don't go to voicemail while our groomers have
 dogs on the table, but it should have offered you a person straight away
 and it didn't. I've changed that today. I'd like to make it right: my
 direct line is [number] and I answer it myself between 12 and 1.
@@ -166,7 +166,7 @@ Weekly, 20 minutes:
 
 ```
 Hi, it's Dana, the owner at Paws & Bubbles. I saw you tried to reach us
-on Tuesday and I don't think our automated assistant helped. If your pet is
+on Tuesday and I don't think our AI assistant helped. If your pet is
 hurt or unwell, please call your vet now, don't wait for us. Otherwise, can
 I call you, or is there something I can sort out by text?
 ```

@@ -76,7 +76,7 @@ Many pet owners will not call; many others will only call. A text agent does not
 
 ## Disclosure: say it is an assistant
 
-Tell people at the start that they are talking to an automated assistant. Reasons:
+Tell people at the start that they are talking to an AI assistant. Reasons:
 
 - Meta's messaging policy requires automated chats to disclose themselves where the law requires it, at the start of the conversation and when a chat moves from a human to automation, and recommends it everywhere ([Meta Messenger Platform and Instagram Messaging policy](https://developers.facebook.com/documentation/business-messaging/messenger-platform/policy), read Dec 2026).
 - A growing number of states have chatbot disclosure laws. Maine's Chatbot Disclosure Act took effect September 24, 2025 and covers businesses that use AI chatbots with consumers where a reasonable person could think they are talking to a human ([Fenwick summary](https://www.fenwick.com/insights/publications/chatbot-compliance-wave-californias-new-law-not-only-one-watch)). Bloomberg Law's tracker counted fifteen states with chatbot laws during 2026, and Washington's takes effect January 1, 2027 ([Bloomberg Law analysis](https://news.bloomberglaw.com/artificial-intelligence/ai-chatbot-laws-are-emerging-as-a-hot-ticket-item-for-states)). California has had a bot-disclosure statute for online sales since 2019 (Business and Professions Code section 17940 and following; stated from general knowledge, check the current text).

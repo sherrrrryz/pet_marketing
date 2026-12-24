@@ -51,7 +51,7 @@ Pet: ____ Owner: ____ Date: ____ Groomer: ____
 **Risks you should know about.** Matted coats hide the skin. Clipping under mats can:
 - reveal sores, rashes, parasites, bruising or wounds that were already there;
 - cause clipper irritation, redness, nicks or small cuts, because the skin under mats is thin and can be pulled into the blade;
-- lead to scratching or head-shaking afterwards, and, on matted ears, bruising or swelling of the ear flap when blood flow returns. Contact your vet if you see swelling. *Initial: ____*
+- lead to scratching or head shaking afterwards. An ear flap can also swell. We cannot tell you why; a vet can. If you see swelling, see a vet the same day. *Initial: ____*
 
 **Your choice today.**
 - [ ] Clip short as needed to remove all matting.

@@ -54,7 +54,7 @@ These are early-stage rulings, not final judgments, and so far the named defenda
 
 ## What to set up
 
-1. **Announce at the very start, before the caller says anything substantive.** Combine the AI disclosure and the recording notice in one sentence (wording in [compliance-checklist.md](compliance-checklist.md)). Staying on the line after a clear notice is generally treated as consent (model knowledge).
+1. **Announce at the very start, before the caller says anything substantive.** Combine the AI disclosure and the recording notice in one sentence (wording in [compliance-checklist.md](compliance-checklist.md)). Staying on the line after a clear notice is generally treated as consent (model knowledge). In Washington the notice itself must be on the recording, so start recording before the greeting plays.
 2. **Mention the AI service, not just "recorded".** Say that an AI assistant is handling and transcribing the call. This addresses the "nobody told me a tech company was listening" argument.
 3. **Outbound calls and callbacks need the notice too.** The announcement on your main line does not cover a call your agent or staff place.
 4. **Voicemail-to-text and call-tracking numbers** (the numbers ad platforms and marketing agencies give you) often record by default. Google Ads call recording is now on by default for eligible US and Canadian accounts, with a short automated notice ([Google](https://support.google.com/google-ads/answer/16913427)). Find the setting and add the announcement or turn recording off.

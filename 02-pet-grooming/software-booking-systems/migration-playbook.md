@@ -18,7 +18,7 @@ Switching software is a six-week project with one dangerous day. The danger is n
 
 ## What actually moves, and what does not
 
-Vendor import guides are specific about limits. MoeGo's guides for switchers from Gingr and DaySmart Pet say the import typically takes about 8 calendar days after you send your data file to an onboarding specialist; clients, pets, services, appointments and staff are listed as transferable; signed forms, vaccine records and photos move only if the old system can export them; and payment data transfers only if it is available for export ([MoeGo: migrating from Gingr](https://help.moego.pet/en/articles/13240603-data-migration-guide-gingr), [MoeGo: migrating from DaySmart](https://help.moego.pet/en/articles/13222029-data-migration-guide-daysmart), search excerpts, pages not opened).
+Import limits differ by vendor. MoeGo's blog says a move can take a few days to a week ([Apr 2026](https://www.moego.pet/blog/switching-pet-business-software)). An older search excerpt said about 8 days, and we could not confirm it, so get the date in writing. MoeGo lists clients, pets, services, staff and future appointments as importable ([MoeGo help](https://help.moego.pet/en/articles/12703366-importing-your-data-into-moego-what-you-need-to-know)). It does not mention signed forms, so download your own as PDFs first, along with vaccine records and photos. Ask whether saved cards can move.
 
 | Data | Usually moves | Usual problem | What to do |
 |---|---|---|---|

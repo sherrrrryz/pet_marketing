@@ -50,7 +50,7 @@ These are my readings of a handful of reports, not findings.
 
 **Instead of "she was old and overweight":**
 
-> "We are so sorry for the loss of this family's dog. We don't yet know the cause and won't guess. We have saved our video for the county." [Only if the insurer has approved it: "We have offered to pay for a veterinary examination."]
+> "We have seen the reports. We can't discuss any client or pet in public. We are helping the county, and our video is saved." [Say anything about paying for an examination to the family in private, and only if the insurer has approved it.]
 
 Use either only if every sentence is true, and after your insurer has seen it.
 

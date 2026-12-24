@@ -40,7 +40,7 @@ A dog left overnight is not abandoned in the legal sense. You cannot give it awa
 
 **4. Who may collect.** We release pets only to you, your second authorized adult, or a person you name to us by text or email from your number on file. Photo ID may be requested.
 
-**5. Unpaid charges.** Grooming and care charges are due at collection. [If your state gives you a lien, state it here on your attorney's advice.]
+**5. Unpaid charges.** Charges are due at collection. We never hold a pet over an unpaid bill.
 
 **6. Abandonment.** If your pet is not collected and we cannot reach you, we will send written notice to your last known address. A pet not collected within the period set by the law of [State/Province: insert the period and when it starts] is considered abandoned, and we may place it in a new home or transfer it to an animal shelter or rescue as the law allows. You remain responsible for all charges up to that date.
 
@@ -74,7 +74,7 @@ Statute text read in December 2026. "Groomers named" means the text refers to gr
 
 What the table shows: periods run from **7 to 30 days**, most want **written notice by certified or registered mail** (California instead relies on the posted or printed warning), and four (California, Minnesota, Iowa, New Hampshire) require you to **warn customers in advance**. Only California, Maine and Iowa clearly reach grooming salons; elsewhere, get a lawyer's answer before you rely on the statute. None lets a groomer rehome a pet the same night.
 
-States not in the table were not researched to the statute; that does not mean they have no law. **Canada:** no provincial equivalent was verified in this research. Canadian groomers should call the provincial SPCA or humane society and municipal animal services, and get legal advice before rehoming; check locally ([../licensing-regulation/canada-provinces.md](../licensing-regulation/canada-provinces.md)).
+States not in the table were not researched to the statute; that does not mean they have no law. **Canada (read December 24, 2026):** in British Columbia, an animal left with someone who agreed to care for it counts as abandoned if it is not collected within 4 days after that agreement ends; an authorized agent may then take it (Prevention of Cruelty to Animals Act, section 10.1). In Alberta, the limit is 5 days past the expected pickup, with someone paid to stable, board or care for the animal; a peace officer may then take it (Animal Protection Act, section 4.1; a 2026 change is not yet in force, and whether a groom counts as care is unclear). For Ontario we found only guidance for shelters, and we did not check the other provinces. We found nothing that lets a groomer give the pet away. Call the BC SPCA, the Alberta SPCA or your municipal animal services, and ask a lawyer before you give up, sell or rehome a pet; check locally ([../licensing-regulation/canada-provinces.md](../licensing-regulation/canada-provinces.md)).
 
 ## Procedure when a pet is really left
 

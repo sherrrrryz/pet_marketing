@@ -80,7 +80,7 @@ Say it by phone, or in reply when they ask, before the first visit and never at 
 
 ## Calls to the seller's old number
 
-Ask to have it forwarded for at least 180 days, with the seller's agreement in writing. Have a person answer it for the first month ([why](first-180-days.md)). After that, give any phone agent this line: "You've reached [Business]. We're looking after [Seller]'s clients now. You're speaking with an automated assistant, and this call is recorded. If your pet is hurt or unwell, please hang up and call your vet, or [emergency vet] at [number], now." (Drop the recording words only if nothing is recorded.) Someone who does not know you may be upset. Give them a person.
+Ask to have it forwarded for at least 180 days, with the seller's agreement in writing. Have a person answer it for the first month ([why](first-180-days.md)). After that, give any phone agent this line: "You've reached [Business]. We're looking after [Seller]'s clients now. You're speaking with an AI assistant, and this call is recorded. If your pet is hurt or unwell, please hang up and call your vet, or [emergency vet] at [number], now." (Drop the recording words only if nothing is recorded.) Someone who does not know you may be upset. Give them a person.
 
 ## If you are the one stopping
 

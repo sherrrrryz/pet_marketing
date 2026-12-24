@@ -41,7 +41,7 @@ A true interlock (one door cannot open until the other is shut) is better than a
 ## Handoff rules (where most escapes happen)
 
 1. **Check-in:** the owner hands over the dog on the owner's leash; staff put the salon slip lead on before the owner's leash or harness comes off, inside the gated area.
-2. **Check-out:** payment and conversation first, dog second. The dog comes out on the salon lead, the owner clips their own leash on, then the salon lead comes off, with the lobby gate closed.
+2. **Check-out:** talk and take payment while the dog is still in the back, to keep doors shut. If they cannot pay, bring the dog out anyway and send the bill. The dog comes out on the salon lead, the owner clips their own leash on, then the salon lead comes off, with the lobby gate closed.
 3. **One family through the door at a time** during rush pickup; a sign and a doorbell lock (buzz-in) if the lobby is small.
 4. **Kennel to table:** lead on before the kennel door opens more than a hand's width.
 5. **Children** do not open gates. Say so.
@@ -111,6 +111,6 @@ Owner call script (say only what is true at that moment):
 
 - Spend roughly $500 to $1,500 (unsourced estimate) on self-closing hardware, a lobby gate and 30 slip leads. Fix the self-closers first.
 - Confirm your policy includes animal bailee / care-custody-control cover with a per-animal limit that matches the dogs you groom; in one reported case a groomer's policy had an animal bailee endorsement that still excluded injury to a pet while it was being groomed, so ask for wording that covers injury during grooming ([WCPO](https://www.wcpo.com/news/our-community/pets/dog-owner-forced-to-pay-hundreds-of-dollars-in-medical-bills-after-groomer-cut-off-part-of-her-pets-tail)). See [../insurance-liability/coverage-types.md](../insurance-liability/coverage-types.md).
-- Train the payment-first, dog-second checkout. It also gives you the owner's full attention for rebooking ([../recurring-revenue-programs/prebooking-system.md](../recurring-revenue-programs/prebooking-system.md)).
+- Train the checkout above: talk and pay while the dog is in the back, and never hold a dog over a bill. It also gives you the owner's full attention for rebooking ([../recurring-revenue-programs/prebooking-system.md](../recurring-revenue-programs/prebooking-system.md)).
 - Run the monthly audit and keep the sheets; documented routine care is useful evidence if a claim is ever made.
 - Show new clients the gate and the leash handoff on their first visit. It takes 20 seconds.

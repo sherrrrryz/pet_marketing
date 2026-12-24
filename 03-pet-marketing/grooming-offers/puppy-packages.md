@@ -41,7 +41,7 @@ Published examples vary widely. Good Dog, with two locations in the Port Moody a
 |---|---|---|---|---|
 | 1. Intro | 12-16 weeks | Meet the dryer and clippers (sound and vibration only), warm bath, nails, face-feet-sanitary tidy, treats | 30-40 min | $45 |
 | 2. Mini groom | 3-4 weeks later | Bath, blow dry, nails, ears, face-feet-sanitary trim, light body tidy | 45-60 min | $55 |
-| 3. First full groom | 4 weeks later | First full haircut or full breed-appropriate groom | 75-100 min | $75 |
+| 3. First full groom | 4 weeks later, only once the puppy stays calm for the bath, dryer and table; if not, repeat visit two | First full haircut or full breed-appropriate groom | 75-100 min | $75 |
 | Total at list | | | | $175 |
 | **Package price, prepaid** | | | | **$150** (14% off) |
 
@@ -113,5 +113,5 @@ Prepaid service packages may be treated like gift certificates or prepaid contra
 1. Publish a three-visit prepaid package this month at roughly 85% of the list total; put it on the website, the GBP services list and a printed card.
 2. Deliver ten cards each to two vets, one trainer and any local breeder of coated breeds.
 3. Use Design C as the fallback, always converting to the package at checkout.
-4. Book visit 2 and 3 at purchase; book visit 4 at graduation using the script.
+4. Book visit 2 at purchase, and visit 3 only once the puppy stays calm for the bath, dryer and table; if not, repeat visit two; book visit 4 at graduation using the script.
 5. Math: 30 packages a year in a salon is $4,500 in prepaid cash (keep it aside; it is owed until each visit is done), and at 70% conversion to a $90, six-visit-a-year routine, about 21 new cycle clients worth roughly $11,300 a year in recurring revenue (21 x 6 x $90). Many would have stayed without a package: the extra is about $6,750 of revenue in year one, $2,700 of it kept. The incremental model is in [revenue-impact.md](revenue-impact.md).
